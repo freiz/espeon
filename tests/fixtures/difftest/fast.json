@@ -1,0 +1,42 @@
+{
+ "belief_truth": {
+  "#compared": 1095,
+  "@specs": {}
+ },
+ "engine_chain": {
+  "#compared": 720,
+  "@specs": {}
+ },
+ "engine_dist": {
+  "#compared": 483,
+  "#skipped: a hidden length drawn": 10,
+  "#skipped: a sleep's length drawn": 9,
+  "@specs": {}
+ },
+ "engine_step": {
+  "#compared": 1799,
+  "#skipped: not a turn start": 326,
+  "@specs": {}
+ },
+ "state_chain": {
+  "#compared": 978,
+  "@specs": {}
+ },
+ "state_facts": {
+  "#compared": 16946,
+  "@specs": {}
+ },
+ "state_live": {
+  "#compared": 2833,
+  "@specs": {}
+ },
+ "state_replay": {
+  "#compared": 2833,
+  "@specs": {}
+ },
+ "tree_history": {
+  "#compared": 1292,
+  "#skipped: no log step": 5,
+  "@specs": {}
+ }
+}

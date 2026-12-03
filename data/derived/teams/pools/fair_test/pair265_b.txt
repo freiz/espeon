@@ -1,0 +1,59 @@
+Typhlosion-Hisui @ Choice Scarf  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Eruption  
+- Flamethrower  
+- Shadow Ball  
+- Overheat  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Calm Nature  
+- Psychic Noise  
+- Healing Wish  
+- Nuzzle  
+- Calm Mind  
+
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def  
+Bold Nature  
+- Lava Plume  
+- Clear Smog  
+- Earth Power  
+- Rapid Spin  
+
+Lilligant-Hisui @ Focus Sash  
+Ability: Chlorophyll  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Solar Blade  
+- Triple Axel  
+- Close Combat  
+- Ice Spinner  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Ghost  
+EVs: 252 HP / 220 Def / 36 Spe  
+Impish Nature  
+- Earthquake  
+- U-turn  
+- Smack Down  
+- Earth Power  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Roost  
+- Iron Head  
+- Dragon Dance

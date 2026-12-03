@@ -1,0 +1,59 @@
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 24 Def / 232 SpD  
+Sassy Nature  
+- Flip Turn  
+- Mirror Coat  
+- Aqua Jet  
+- Wish  
+
+Rillaboom @ Life Orb  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Grassy Glide  
+- U-turn  
+- Knock Off  
+- Swords Dance  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Draco Meteor  
+- Dragon Pulse  
+- Thunderclap  
+- Solar Beam  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Make It Rain  
+- Thunder Wave  
+- Hex  
+- Trick  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 248 HP / 60 Def / 188 SpD / 12 Spe  
+Calm Nature  
+- Roost  
+- Flamethrower  
+- U-turn  
+- Roar

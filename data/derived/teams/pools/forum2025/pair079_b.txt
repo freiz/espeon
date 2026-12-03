@@ -1,0 +1,68 @@
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Shiny: Yes  
+Tera Type: Fighting  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Psycho Boost  
+- Focus Blast  
+- Shadow Ball  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Level: 99  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 8 HP / 248 Def / 252 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Wish  
+- Protect  
+- Flip Turn  
+- Mirror Coat  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Shiny: Yes  
+Tera Type: Dragon  
+EVs: 248 HP / 200 Def / 60 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Brave Bird  
+- Defog  
+- U-turn  
+- Roost  
+
+Iron Hands @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 144 HP / 252 Atk / 112 SpD  
+Adamant Nature  
+- Earthquake  
+- Supercell Slam  
+- Drain Punch  
+- Ice Punch  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 252 HP / 200 Def / 56 Spe  
+Impish Nature  
+- U-turn  
+- Stealth Rock  
+- Earthquake  
+- Taunt  
+
+Gholdengo @ Leftovers  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 252 HP / 196 SpD / 60 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Thunder Wave  
+- Hex  
+- Recover  
+- Make It Rain

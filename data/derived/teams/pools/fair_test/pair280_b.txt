@@ -1,0 +1,59 @@
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Flamethrower  
+- Encore  
+- Healing Wish  
+
+Comfey @ Life Orb  
+Ability: Triage  
+Tera Type: Fairy  
+EVs: 228 HP / 120 SpA / 160 SpD  
+Calm Nature  
+- Draining Kiss  
+- Calm Mind  
+- Synthesis  
+- Leech Seed  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 180 Def / 56 SpD / 20 Spe  
+Calm Nature  
+- Ice Beam  
+- Thunder Wave  
+- Lunar Dance  
+- Calm Mind  
+
+Roaring Moon @ Loaded Dice  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Adamant Nature  
+- U-turn  
+- Knock Off  
+- Taunt  
+- Jaw Lock  
+
+Walking Wake @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flip Turn  
+- Dragon Pulse  
+- Weather Ball  
+
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 248 HP / 228 Def / 32 Spe  
+Impish Nature  
+- Ice Spinner  
+- Close Combat  
+- Head Smash  
+- Knock Off

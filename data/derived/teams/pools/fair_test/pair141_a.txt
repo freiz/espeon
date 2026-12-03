@@ -1,0 +1,59 @@
+Suicune @ Leftovers  
+Ability: Pressure  
+Tera Type: Electric  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Substitute  
+- Calm Mind  
+- Roar  
+- Rest  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Fairy  
+EVs: 252 HP / 160 Def / 96 Spe  
+Bold Nature  
+- Strength Sap  
+- Calm Mind  
+- Shadow Ball  
+- Matcha Gotcha  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Ice Beam  
+- Sludge Bomb  
+- Thunder Wave  
+
+Iron Treads @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 156 HP / 64 Atk / 96 SpD / 192 Spe  
+Jolly Nature  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+- Electro Ball  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 20 Def / 236 SpD  
+Sassy Nature  
+- Ruination  
+- Heavy Slam  
+- Earthquake  
+- Stealth Rock  
+
+Arcanine-Hisui @ Heavy-Duty Boots  
+Ability: Rock Head  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Head Smash  
+- Flare Blitz  
+- Close Combat  
+- Double-Edge

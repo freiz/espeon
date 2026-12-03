@@ -1,0 +1,59 @@
+Blissey @ Choice Specs  
+Ability: Natural Cure  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Fire Blast  
+- Trick  
+- Seismic Toss  
+- Shadow Ball  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Iron Defense  
+- U-turn  
+- Roost  
+- Body Press  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Gunk Shot  
+- Sucker Punch  
+- Court Change  
+- Pyro Ball  
+
+Dondozo @ Rocky Helmet  
+Ability: Unaware  
+Tera Type: Poison  
+EVs: 248 HP / 216 Def / 44 SpD  
+Impish Nature  
+- Wave Crash  
+- Sleep Talk  
+- Curse  
+- Waterfall  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 252 HP / 8 Def / 152 SpA / 96 SpD  
+Modest Nature  
+- Future Sight  
+- Sludge Bomb  
+- Chilly Reception  
+- Ice Beam  
+
+Toxapex @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 SpD  
+Calm Nature  
+- Toxic  
+- Recover  
+- Infestation  
+- Haze

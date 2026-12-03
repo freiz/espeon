@@ -1,0 +1,59 @@
+Zamazenta @ Heavy-Duty Boots  
+Ability: Dauntless Shield  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Roar  
+- Crunch  
+- Iron Defense  
+- Body Press  
+
+Weavile @ Choice Band  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ice Shard  
+- Beat Up  
+- Triple Axel  
+
+Slowking-Galar @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 152 HP / 104 SpA / 252 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Trick  
+- Sludge Bomb  
+- Psychic Noise  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- U-turn  
+- Earthquake  
+- Stealth Rock  
+- Rock Slide  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Knock Off  
+- Close Combat  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 252 Spe  
+Naive Nature  
+- Calm Mind  
+- Knock Off  
+- Encore  
+- Energy Ball

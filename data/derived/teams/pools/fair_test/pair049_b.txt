@@ -1,0 +1,59 @@
+Cresselia @ Mental Herb  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Psyshock  
+- Calm Mind  
+- Moonblast  
+- Ice Beam  
+
+Samurott-Hisui @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Razor Shell  
+- Aqua Cutter  
+- Aqua Jet  
+
+Toxapex @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 248 HP / 152 Def / 108 SpD  
+Bold Nature  
+- Sludge Bomb  
+- Surf  
+- Chilling Water  
+- Hydro Pump  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 168 Atk / 88 SpA / 252 Spe  
+Hasty Nature  
+- Protect  
+- Freeze-Dry  
+- Earth Power  
+- Ice Beam  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Headlong Rush  
+- Rapid Spin  
+- Bulk Up  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 248 HP / 8 Atk / 16 Def / 4 SpD / 232 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Court Change  
+- Pyro Ball  
+- Sucker Punch

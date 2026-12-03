@@ -1,0 +1,62 @@
+Gliscor (M) @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+IVs: 25 Spe  
+- Earthquake  
+- Toxic  
+- U-turn  
+- Protect  
+
+Heatran (M) @ Air Balloon  
+Ability: Flash Fire  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Magma Storm  
+- Earth Power  
+- Stealth Rock  
+- Will-O-Wisp  
+
+Weezing-Galar (M) @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Sludge Bomb  
+- Will-O-Wisp  
+- Defog  
+- Pain Split  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 248 HP / 104 SpD / 156 Spe  
+Jolly Nature  
+- Substitute  
+- Iron Defense  
+- Body Press  
+- Crunch  
+
+Ogerpon (F) @ Choice Band  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Knock Off  
+- Low Kick  
+
+Samurott-Hisui (M) @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+- Knock Off

@@ -1,0 +1,59 @@
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Dragon Darts  
+- U-turn  
+- Flamethrower  
+- Shadow Ball  
+
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- U-turn  
+- Taunt  
+- Grass Knot  
+- Earth Power  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Poison  
+EVs: 252 HP / 4 Def / 252 SpA  
+Quiet Nature  
+- Draining Kiss  
+- Psychic Noise  
+- Surf  
+- Ice Beam  
+
+Enamorus @ Choice Scarf  
+Ability: Cute Charm  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Earth Power  
+- Superpower  
+- Moonblast  
+- Zen Headbutt  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Pyro Ball  
+- U-turn  
+- Swords Dance  
+
+Zarude @ Leftovers  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 24 HP / 252 Atk / 232 Spe  
+Jolly Nature  
+- Synthesis  
+- Power Whip  
+- Jungle Healing  
+- Knock Off

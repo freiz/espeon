@@ -1,0 +1,62 @@
+Squawkabilly (F) @ Flame Orb  
+Ability: Guts  
+Shiny: Yes  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Facade  
+- Brave Bird  
+- Lash Out  
+- Quick Attack  
+
+Blissey @ Rocky Helmet  
+Ability: Serene Grace  
+Tera Type: Fire  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+- Ice Beam  
+- Flamethrower  
+- Body Slam  
+- Soft-Boiled  
+
+Gliscor (F) @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Dragon  
+EVs: 244 HP / 252 Def / 12 SpD  
+Impish Nature  
+IVs: 24 Spe  
+- Tailwind  
+- U-turn  
+- Stealth Rock  
+- Toxic Spikes  
+
+Araquanid @ Grip Claw  
+Ability: Water Absorb  
+Tera Type: Fire  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Sticky Web  
+- Chilling Water  
+- Body Slam  
+- Infestation  
+
+Corviknight (F) @ Lagging Tail  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- U-turn  
+- Tailwind  
+- Body Slam  
+- Roost  
+
+Brambleghast @ Life Orb  
+Ability: Wind Rider  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Def / 252 Spe  
+Impish Nature  
+- Rapid Spin  
+- Spikes  
+- Bullet Seed  
+- Leech Seed

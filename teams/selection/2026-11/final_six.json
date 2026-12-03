@@ -1,0 +1,79 @@
+{
+ "decided": "2026-11-13, the user: the card's best and the round robin's best, with diversity",
+ "pool": "teams/pools/ladder_robust",
+ "records_since": "2026-11-13T00:00:00",
+ "teams": [
+  {
+   "file": "team_007_1",
+   "team": "Corviknight|Great Tusk|Kingambit|Ogerpon-Wellspring|Slowking-Galar|Zamazenta",
+   "style": "balance",
+   "card_overall": 0.7845,
+   "card_score_eps15": 0.7612,
+   "card_rank": 1,
+   "card_worst_tag": "stall",
+   "rr_score": 0.5,
+   "rr_bt_elo": -0.1,
+   "export": "Zamazenta @ Expert Belt  \nAbility: Dauntless Shield  \nTera Type: Dark  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nJolly Nature  \n- Close Combat  \n- Crunch  \n- Stone Edge  \n- Ice Fang  \n\nOgerpon-Wellspring (F) @ Wellspring Mask  \nAbility: Water Absorb  \nTera Type: Water  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nJolly Nature  \n- Ivy Cudgel  \n- Power Whip  \n- Knock Off  \n- U-turn  \n\nSlowking-Galar @ Assault Vest  \nAbility: Regenerator  \nTera Type: Water  \nEVs: 216 HP / 212 SpA / 80 SpD  \nModest Nature  \nIVs: 0 Atk  \n- Psyshock  \n- Flamethrower  \n- Sludge Bomb  \n- Ice Beam  \n\nGreat Tusk @ Rocky Helmet  \nAbility: Protosynthesis  \nShiny: Yes  \nTera Type: Fire  \nEVs: 252 Atk / 4 Def / 252 Spe  \nJolly Nature  \n- Headlong Rush  \n- Ice Spinner  \n- Rapid Spin  \n- Stealth Rock  \n\nKingambit (M) @ Leftovers  \nAbility: Supreme Overlord  \nTera Type: Ghost  \nEVs: 212 HP / 252 Atk / 44 Spe  \nAdamant Nature  \n- Kowtow Cleave  \n- Sucker Punch  \n- Low Kick  \n- Swords Dance  \n\nCorviknight @ Rocky Helmet  \nAbility: Pressure  \nTera Type: Dragon  \nEVs: 248 HP / 252 Def / 8 SpD  \nImpish Nature  \n- Brave Bird  \n- U-turn  \n- Defog  \n- Roost\n"
+  },
+  {
+   "file": "team_012",
+   "team": "Corviknight|Dragapult|Dragonite|Great Tusk|Kingambit|Meowscarada",
+   "style": "balance",
+   "card_overall": 0.7221,
+   "card_score_eps15": 0.6976,
+   "card_rank": 7,
+   "card_worst_tag": "stall",
+   "rr_score": 0.6306,
+   "rr_bt_elo": 85.0,
+   "export": "Dragonite @ Choice Band  \nAbility: Multiscale  \nShiny: Yes  \nTera Type: Normal  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nAdamant Nature  \n- Extreme Speed  \n- Earthquake  \n- Fire Punch  \n- Outrage  \n\nDragapult @ Choice Specs  \nAbility: Infiltrator  \nTera Type: Ghost  \nEVs: 12 Def / 244 SpA / 252 Spe  \nModest Nature  \n- Draco Meteor  \n- Shadow Ball  \n- U-turn  \n- Flamethrower  \n\nMeowscarada @ Choice Band  \nAbility: Protean  \nTera Type: Grass  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nJolly Nature  \n- Knock Off  \n- Sucker Punch  \n- U-turn  \n- Flower Trick  \n\nGreat Tusk @ Rocky Helmet  \nAbility: Protosynthesis  \nTera Type: Fire  \nEVs: 248 HP / 12 Atk / 192 Def / 56 Spe  \nImpish Nature  \n- Earthquake  \n- Stealth Rock  \n- Knock Off  \n- Rapid Spin  \n\nCorviknight @ Leftovers  \nAbility: Pressure  \nTera Type: Water  \nEVs: 248 HP / 164 Def / 96 SpD  \nSassy Nature  \nIVs: 0 Spe  \n- Brave Bird  \n- Body Press  \n- U-turn  \n- Roost  \n\nKingambit @ Leftovers  \nAbility: Supreme Overlord  \nTera Type: Fire  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nAdamant Nature  \n- Kowtow Cleave  \n- Sucker Punch  \n- Iron Head  \n- Swords Dance\n"
+  },
+  {
+   "file": "team_024_2",
+   "team": "Cinderace|Corviknight|Ogerpon-Wellspring|Raging Bolt|Slowking-Galar|Ting-Lu",
+   "style": "balance",
+   "card_overall": 0.7098,
+   "card_score_eps15": 0.7014,
+   "card_rank": 6,
+   "card_worst_tag": "stall",
+   "rr_score": 0.6222,
+   "rr_bt_elo": 79.4,
+   "export": "Ting-Lu @ Leftovers  \nAbility: Vessel of Ruin  \nTera Type: Fairy  \nEVs: 252 HP / 4 Def / 252 SpD  \nCareful Nature  \n- Earthquake  \n- Ruination  \n- Stealth Rock  \n- Whirlwind  \n\nSlowking-Galar (M) @ Heavy-Duty Boots  \nAbility: Regenerator  \nTera Type: Fairy  \nEVs: 248 HP / 252 Def / 8 SpD  \nRelaxed Nature  \nIVs: 0 Atk / 0 Spe  \n- Psychic Noise  \n- Sludge Bomb  \n- Ice Beam  \n- Chilly Reception  \n\nCorviknight (M) @ Rocky Helmet  \nAbility: Pressure  \nTera Type: Dragon  \nEVs: 248 HP / 252 Def / 8 SpD  \nRelaxed Nature  \nIVs: 0 Spe  \n- Body Press  \n- Defog  \n- Roost  \n- U-turn  \n\nCinderace (M) @ Heavy-Duty Boots  \nAbility: Libero  \nTera Type: Fire  \nEVs: 252 Atk / 4 Def / 252 Spe  \nJolly Nature  \n- Pyro Ball  \n- Sucker Punch  \n- U-turn  \n- Court Change  \n\nOgerpon-Wellspring (F) @ Wellspring Mask  \nAbility: Water Absorb  \nTera Type: Water  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nJolly Nature  \n- Ivy Cudgel  \n- Knock Off  \n- U-turn  \n- Encore  \n\nRaging Bolt @ Choice Specs  \nAbility: Protosynthesis  \nTera Type: Fairy  \nEVs: 112 HP / 252 SpA / 144 Spe  \nModest Nature  \nIVs: 20 Atk  \n- Volt Switch  \n- Draco Meteor  \n- Thunderbolt  \n- Thunderclap\n"
+  },
+  {
+   "file": "team_011",
+   "team": "Corviknight|Kyurem|Ting-Lu|Toxapex|Weezing-Galar|Zamazenta",
+   "style": "balance",
+   "card_overall": 0.7439,
+   "card_score_eps15": 0.7359,
+   "card_rank": 3,
+   "card_worst_tag": "hazard stack",
+   "rr_score": 0.4917,
+   "rr_bt_elo": -5.4,
+   "export": "Kyurem @ Leftovers  \nAbility: Pressure  \nShiny: Yes  \nTera Type: Ground  \nEVs: 56 HP / 200 SpA / 252 Spe  \nTimid Nature  \nIVs: 0 Atk  \n- Substitute  \n- Protect  \n- Freeze-Dry  \n- Earth Power  \n\nTing-Lu @ Leftovers  \nAbility: Vessel of Ruin  \nTera Type: Fairy  \nEVs: 248 HP / 8 Def / 252 SpD  \nCareful Nature  \n- Stealth Rock  \n- Rest  \n- Ruination  \n- Earthquake  \n\nCorviknight (M) @ Rocky Helmet  \nAbility: Pressure  \nShiny: Yes  \nTera Type: Water  \nEVs: 248 HP / 252 Def / 8 SpD  \nRelaxed Nature  \nIVs: 0 Spe  \n- Roost  \n- Brave Bird  \n- U-turn  \n- Iron Defense  \n\nWeezing-Galar (M) @ Heavy-Duty Boots  \nAbility: Neutralizing Gas  \nShiny: Yes  \nTera Type: Fairy  \nEVs: 248 HP / 252 Def / 8 SpD  \nBold Nature  \nIVs: 0 Atk  \n- Will-O-Wisp  \n- Strange Steam  \n- Defog  \n- Pain Split  \n\nZamazenta @ Choice Band  \nAbility: Dauntless Shield  \nShiny: Yes  \nTera Type: Fighting  \nEVs: 252 Atk / 4 Def / 252 Spe  \nJolly Nature  \n- Close Combat  \n- Stone Edge  \n- Heavy Slam  \n- Crunch  \n\nToxapex (M) @ Assault Vest  \nAbility: Regenerator  \nShiny: Yes  \nTera Type: Water  \nEVs: 248 HP / 8 Def / 252 SpA  \nModest Nature  \nIVs: 0 Atk  \n- Surf  \n- Sludge Bomb  \n- Ice Beam  \n- Acid Spray\n"
+  },
+  {
+   "file": "team_018",
+   "team": "Excadrill|Houndstone|Ogerpon-Wellspring|Tyranitar|Zamazenta|Zapdos",
+   "style": "balance",
+   "card_overall": 0.7594,
+   "card_score_eps15": 0.7354,
+   "card_rank": 4,
+   "card_worst_tag": "stall",
+   "rr_score": 0.4722,
+   "rr_bt_elo": -17.8,
+   "export": "Excadrill @ Air Balloon  \nAbility: Sand Rush  \nTera Type: Ground  \nEVs: 252 Atk / 4 Def / 252 Spe  \nAdamant Nature  \n- Rapid Spin  \n- Rock Slide  \n- Earthquake  \n- Swords Dance  \n\nHoundstone @ Choice Band  \nAbility: Sand Rush  \nTera Type: Dark  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nAdamant Nature  \n- Poltergeist  \n- Trick  \n- Play Rough  \n- Shadow Sneak  \n\nOgerpon-Wellspring @ Wellspring Mask  \nAbility: Water Absorb  \nTera Type: Water  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nJolly Nature  \n- Ivy Cudgel  \n- Power Whip  \n- Play Rough  \n- Encore  \n\nTyranitar @ Smooth Rock  \nAbility: Sand Stream  \nTera Type: Poison  \nEVs: 252 HP / 16 Def / 240 SpD  \nSassy Nature  \n- Stealth Rock  \n- Knock Off  \n- Roar  \n- Ice Beam  \n\nZamazenta @ Leftovers  \nAbility: Dauntless Shield  \nTera Type: Fighting  \nEVs: 104 HP / 252 Def / 152 Spe  \nJolly Nature  \n- Iron Defense  \n- Body Press  \n- Roar  \n- Crunch  \n\nZapdos @ Rocky Helmet  \nAbility: Static  \nTera Type: Steel  \nEVs: 252 HP / 252 Def / 4 Spe  \nBold Nature  \nIVs: 0 Atk  \n- Volt Switch  \n- Roost  \n- Thunder Wave  \n- Hurricane\n"
+  },
+  {
+   "file": "team_026",
+   "team": "Alomomola|Great Tusk|Iron Crown|Sinistcha|Ting-Lu|Zamazenta",
+   "style": "balance",
+   "card_overall": 0.743,
+   "card_score_eps15": 0.7372,
+   "card_rank": 2,
+   "card_worst_tag": "hazard stack",
+   "rr_score": 0.375,
+   "rr_bt_elo": -81.3,
+   "export": "Ting-Lu @ Leftovers  \nAbility: Vessel of Ruin  \nTera Type: Ghost  \nEVs: 252 HP / 4 Atk / 252 SpD  \nImpish Nature  \n- Spikes  \n- Stealth Rock  \n- Whirlwind  \n- Earthquake  \n\nSinistcha @ Heavy-Duty Boots  \nAbility: Heatproof  \nTera Type: Fairy  \nEVs: 252 HP / 252 Def / 4 SpD  \nBold Nature  \nIVs: 0 Atk  \n- Strength Sap  \n- Matcha Gotcha  \n- Shadow Ball  \n- Calm Mind  \n\nZamazenta @ Choice Band  \nAbility: Dauntless Shield  \nTera Type: Fire  \nEVs: 252 Atk / 4 SpD / 252 Spe  \nJolly Nature  \n- Close Combat  \n- Crunch  \n- Ice Fang  \n- Stone Edge  \n\nAlomomola @ Heavy-Duty Boots  \nAbility: Regenerator  \nTera Type: Fairy  \nEVs: 252 HP / 252 Def / 4 SpD  \nRelaxed Nature  \n- Wish  \n- Flip Turn  \n- Play Rough  \n- Scald  \n\nIron Crown @ Choice Specs  \nAbility: Quark Drive  \nTera Type: Steel  \nEVs: 252 SpA / 4 SpD / 252 Spe  \nTimid Nature  \nIVs: 20 Atk  \n- Tachyon Cutter  \n- Volt Switch  \n- Psyshock  \n- Focus Blast  \n\nGreat Tusk @ Heavy-Duty Boots  \nAbility: Protosynthesis  \nTera Type: Steel  \nEVs: 4 HP / 252 Atk / 252 Spe  \nJolly Nature  \n- Rapid Spin  \n- Headlong Rush  \n- Head Smash  \n- Ice Spinner\n"
+  }
+ ]
+}

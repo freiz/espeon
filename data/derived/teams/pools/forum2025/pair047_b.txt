@@ -1,0 +1,61 @@
+Gholdengo @ Metal Coat  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 108 HP / 252 SpA / 148 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Recover  
+
+Pecharunt @ Air Balloon  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Malignant Chain  
+- Shadow Ball  
+- Recover  
+- Parting Shot  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 128 HP / 228 Def / 152 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Crunch  
+- Heavy Slam  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 252 HP / 144 SpD / 112 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Earthquake  
+- Knock Off  
+- Stealth Rock  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 HP / 240 Atk / 16 Spe  
+Adamant Nature  
+- Dragon Tail  
+- Extreme Speed  
+- Earthquake  
+- Roost  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Fire  
+EVs: 216 HP / 84 Atk / 124 SpD / 84 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+- Knock Off

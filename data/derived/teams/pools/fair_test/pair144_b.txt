@@ -1,0 +1,59 @@
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Extreme Speed  
+- Earthquake  
+- Roost  
+- Encore  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Court Change  
+- U-turn  
+- Pyro Ball  
+- Gunk Shot  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Calm Mind  
+- Thunder Wave  
+- Moonblast  
+- Stored Power  
+
+Jolteon @ Heavy-Duty Boots  
+Ability: Volt Absorb  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Alluring Voice  
+- Thunder Wave  
+- Thunderbolt  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Taunt  
+- Earth Power  
+- U-turn  
+- Earthquake  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Flip Turn  
+- Surf  
+- Draco Meteor

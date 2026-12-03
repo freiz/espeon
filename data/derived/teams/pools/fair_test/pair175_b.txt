@@ -1,0 +1,59 @@
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 52 Def / 204 SpD  
+Careful Nature  
+- Stealth Rock  
+- Protect  
+- Salt Cure  
+- Recover  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Flying  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Court Change  
+- Pyro Ball  
+- Sucker Punch  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 104 HP / 124 Atk / 64 Def / 24 SpD / 192 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Close Combat  
+- Stealth Rock  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 96 HP / 160 SpA / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Focus Blast  
+- Psychic Noise  
+- Expanding Force  
+
+Tornadus-Therian @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Timid Nature  
+- U-turn  
+- Knock Off  
+- Bleakwind Storm  
+- Weather Ball  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Moonblast  
+- Vacuum Wave  
+- Encore

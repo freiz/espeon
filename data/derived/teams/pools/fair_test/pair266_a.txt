@@ -1,0 +1,59 @@
+Gallade @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Dark  
+EVs: 252 HP / 128 Atk / 128 SpD  
+Brave Nature  
+- Sacred Sword  
+- Agility  
+- Psycho Cut  
+- Triple Axel  
+
+Entei @ Weakness Policy  
+Ability: Inner Focus  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swagger  
+- Double-Edge  
+- Stomping Tantrum  
+- Extreme Speed  
+
+Krookodile @ Leftovers  
+Ability: Intimidate  
+Tera Type: Poison  
+EVs: 252 Atk / 252 Def / 4 SpD  
+Hardy Nature  
+- Knock Off  
+- Stealth Rock  
+- Dragon Tail  
+- Stone Edge  
+
+Corviknight @ Rocky Helmet  
+Ability: Mirror Armor  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Defog  
+- Roost  
+- U-turn  
+- Brave Bird  
+
+Venusaur @ Wise Glasses  
+Ability: Chlorophyll  
+Tera Type: Ground  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Knock Off  
+- Earth Power  
+- Giga Drain  
+- Weather Ball  
+
+Greninja @ Choice Specs  
+Ability: Battle Bond  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Sludge Wave  
+- Weather Ball  
+- U-turn  
+- Dark Pulse

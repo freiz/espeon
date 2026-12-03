@@ -1,0 +1,235 @@
+{
+ "team_000": {
+  "style": "balance",
+  "features": [
+   "volt-turn"
+  ]
+ },
+ "team_001": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_002": {
+  "style": "balance",
+  "features": []
+ },
+ "team_003": {
+  "style": "bulky offense",
+  "features": [
+   "sun"
+  ]
+ },
+ "team_004": {
+  "style": "balance",
+  "features": []
+ },
+ "team_005": {
+  "style": "bulky offense",
+  "features": [
+   "sun"
+  ]
+ },
+ "team_006": {
+  "style": "balance",
+  "features": []
+ },
+ "team_007": {
+  "style": "balance",
+  "features": []
+ },
+ "team_008": {
+  "style": "balance",
+  "features": [
+   "volt-turn"
+  ]
+ },
+ "team_009": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_010": {
+  "style": "hyper offense",
+  "features": []
+ },
+ "team_011": {
+  "style": "balance",
+  "features": []
+ },
+ "team_012": {
+  "style": "balance",
+  "features": [
+   "volt-turn"
+  ]
+ },
+ "team_013": {
+  "style": "balance",
+  "features": [
+   "volt-turn"
+  ]
+ },
+ "team_014": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_015": {
+  "style": "balance",
+  "features": []
+ },
+ "team_016": {
+  "style": "balance",
+  "features": []
+ },
+ "team_017": {
+  "style": "bulky offense",
+  "features": [
+   "sun"
+  ]
+ },
+ "team_018": {
+  "style": "balance",
+  "features": [
+   "sand"
+  ]
+ },
+ "team_019": {
+  "style": "bulky offense",
+  "features": []
+ },
+ "team_020": {
+  "style": "balance",
+  "features": []
+ },
+ "team_021": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_022": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_023": {
+  "style": "hyper offense",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_024": {
+  "style": "balance",
+  "features": [
+   "volt-turn"
+  ]
+ },
+ "team_025": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_026": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_027": {
+  "style": "bulky offense",
+  "features": []
+ },
+ "team_028": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_029": {
+  "style": "bulky offense",
+  "features": []
+ },
+ "team_030": {
+  "style": "balance",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_031": {
+  "style": "stall",
+  "features": [
+   "hazard stack",
+   "sand"
+  ]
+ },
+ "team_032": {
+  "style": "balance",
+  "features": [
+   "hazard stack",
+   "volt-turn"
+  ]
+ },
+ "team_033": {
+  "style": "balance",
+  "features": [
+   "sand"
+  ]
+ },
+ "team_034": {
+  "style": "balance",
+  "features": []
+ },
+ "team_035": {
+  "style": "bulky offense",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_036": {
+  "style": "hyper offense",
+  "features": []
+ },
+ "team_037": {
+  "style": "balance",
+  "features": [
+   "hazard stack",
+   "volt-turn"
+  ]
+ },
+ "team_038": {
+  "style": "hyper offense",
+  "features": [
+   "screens"
+  ]
+ },
+ "team_039": {
+  "style": "balance",
+  "features": [
+   "rain"
+  ]
+ },
+ "team_040": {
+  "style": "balance",
+  "features": [
+   "volt-turn"
+  ]
+ },
+ "team_041": {
+  "style": "hyper offense",
+  "features": [
+   "hazard stack"
+  ]
+ },
+ "team_042": {
+  "style": "hyper offense",
+  "features": [
+   "hazard stack"
+  ]
+ }
+}

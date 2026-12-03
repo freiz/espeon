@@ -1,0 +1,60 @@
+Hydrapple @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Fickle Beam  
+- Earth Power  
+- Giga Drain  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- U-turn  
+- Will-O-Wisp  
+- Roost  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 248 HP / 252 SpD / 8 Spe  
+Careful Nature  
+- Earthquake  
+- Ice Spinner  
+- Rapid Spin  
+- Stealth Rock  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Steel  
+EVs: 252 HP / 208 SpA / 48 SpD  
+Modest Nature  
+- Surf  
+- Moonblast  
+- Psychic Noise  
+- Flip Turn  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pickpocket  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ice Shard  
+- Triple Axel  
+- Knock Off  
+
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Crunch  
+- Stone Edge  
+- Heavy Slam

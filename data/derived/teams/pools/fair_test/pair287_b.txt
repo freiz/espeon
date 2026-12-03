@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Substitute  
+- Pain Split  
+- Encore  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Bug  
+EVs: 252 HP / 244 SpD / 12 Spe  
+Careful Nature  
+- Taunt  
+- Bulk Up  
+- Bitter Blade  
+- Shadow Sneak  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Fiery Dance  
+- Energy Ball  
+- Discharge  
+- Sludge Wave  
+
+Slither Wing @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 160 HP / 244 Atk / 96 Def / 8 Spe  
+Adamant Nature  
+- Stun Spore  
+- Bulk Up  
+- Close Combat  
+- Earthquake  
+
+Mandibuzz @ Heavy-Duty Boots  
+Ability: Big Pecks  
+Tera Type: Steel  
+EVs: 248 HP / 168 Def / 92 Spe  
+Bold Nature  
+- Foul Play  
+- Roost  
+- Toxic  
+- Defog  
+
+Latios @ Life Orb  
+Ability: Levitate  
+Tera Type: Dragon  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Psychic Noise  
+- Trick  
+- Weather Ball  
+- Ice Beam

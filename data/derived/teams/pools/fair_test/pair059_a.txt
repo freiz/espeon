@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Earthquake  
+- Roost  
+- Outrage  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Atk / 8 Def  
+Adamant Nature  
+- Low Kick  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Fairy  
+EVs: 252 HP / 212 Def / 44 Spe  
+Bold Nature  
+- Parting Shot  
+- Recover  
+- Toxic  
+- Shadow Ball  
+
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Ghost  
+EVs: 248 HP / 12 Def / 248 Spe  
+Timid Nature  
+- Stealth Rock  
+- Stone Edge  
+- U-turn  
+- Earthquake  
+
+Volcanion @ Shuca Berry  
+Ability: Water Absorb  
+Tera Type: Fairy  
+EVs: 160 HP / 252 SpA / 96 Spe  
+Modest Nature  
+- Fire Spin  
+- Will-O-Wisp  
+- Steam Eruption  
+- Earth Power  
+
+Zamazenta @ Heavy-Duty Boots  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 104 Def / 152 Spe  
+Jolly Nature  
+- Body Press  
+- Stone Edge  
+- Substitute  
+- Close Combat

@@ -1,0 +1,59 @@
+Volcanion @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Taunt  
+- Steam Eruption  
+- Fire Spin  
+- Body Press  
+
+Maushold-Four @ Wide Lens  
+Ability: Technician  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Encore  
+- Tidy Up  
+- Bite  
+- Protect  
+
+Hatterene @ Custap Berry  
+Ability: Magic Bounce  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Quiet Nature  
+- Psychic Noise  
+- Healing Wish  
+- Trick Room  
+- Calm Mind  
+
+Ogerpon @ Choice Band  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Knock Off  
+- Low Kick  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 116 HP / 252 Atk / 140 Spe  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave  
+- Sucker Punch  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Earthquake  
+- Stealth Rock  
+- U-turn  
+- Taunt

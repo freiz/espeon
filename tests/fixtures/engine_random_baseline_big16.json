@@ -1,0 +1,9 @@
+{
+"setup": {
+"battles": 2900,
+"max_turns": 60,
+"teams": "08c1709bdd1f3dfd",
+"seed_offset": 1160000
+},
+"mismatches": {}
+}

@@ -1,0 +1,59 @@
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Earthquake  
+- Outrage  
+- Acrobatics  
+
+Walking Wake @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Draco Meteor  
+- Hydro Steam  
+- Knock Off  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Thunderbolt  
+- Thunder  
+- Dragon Pulse  
+- Calm Mind  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Overheat  
+- Encore  
+- Shadow Ball  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Headlong Rush  
+- Head Smash  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Calm Mind  
+- Encore  
+- Destiny Bond

@@ -1,0 +1,59 @@
+Mamoswine @ Choice Band  
+Ability: Thick Fat  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Knock Off  
+- Icicle Crash  
+- Icicle Spear  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+- Roar  
+- Flamethrower  
+- U-turn  
+- Scorching Sands  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Parting Shot  
+- Toxic  
+- Shadow Ball  
+- Nasty Plot  
+
+Meloetta @ Choice Scarf  
+Ability: Serene Grace  
+Tera Type: Electric  
+EVs: 4 HP / 252 SpA / 252 SpD  
+Modest Nature  
+- Alluring Voice  
+- Relic Song  
+- Hyper Voice  
+- U-turn  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Def  
+Brave Nature  
+- Iron Defense  
+- Defog  
+- Roost  
+- U-turn  
+
+Primarina @ Choice Specs  
+Ability: Torrent  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Draining Kiss  
+- Sparkling Aria  
+- Flip Turn  
+- Hyper Voice

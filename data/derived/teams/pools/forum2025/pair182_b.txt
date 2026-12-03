@@ -1,0 +1,60 @@
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Moonblast  
+- Psyshock  
+- Shadow Ball  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Rock  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Meteor Beam  
+- Mortal Spin  
+- Earth Power  
+- Stealth Rock  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Dragon Tail  
+- Extreme Speed  
+- Earthquake  
+- Roost  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 28 HP / 252 SpA / 4 SpD / 224 Spe  
+Modest Nature  
+- Nasty Plot  
+- Dazzling Gleam  
+- Recover  
+- Shadow Ball  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Knock Off  
+- Low Kick  
+- Ice Shard  
+
+Scizor @ Sitrus Berry  
+Ability: Technician  
+Tera Type: Bug  
+EVs: 252 HP / 124 Atk / 68 SpA / 64 SpD  
+Adamant Nature  
+- Acrobatics  
+- Knock Off  
+- U-turn  
+- Bullet Punch

@@ -1,0 +1,59 @@
+Empoleon @ Heavy-Duty Boots  
+Ability: Competitive  
+Tera Type: Bug  
+EVs: 252 HP / 96 SpA / 160 SpD  
+Modest Nature  
+- Roost  
+- Knock Off  
+- Stealth Rock  
+- Surf  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 172 HP / 228 Atk / 108 Spe  
+Adamant Nature  
+- Toxic  
+- Spikes  
+- Protect  
+- Knock Off  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Nasty Plot  
+- Draco Meteor  
+- Giga Drain  
+- Fickle Beam  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 4 Atk / 252 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Brick Break  
+- Stone Edge  
+- Crunch  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Knock Off  
+- Triple Axel  
+- Ice Shard  
+
+Palossand @ Heavy-Duty Boots  
+Ability: Water Compaction  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Shore Up  
+- Shadow Ball  
+- Energy Ball  
+- Hex

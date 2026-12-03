@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 36 HP / 220 Atk / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Roost  
+- Earthquake  
+- Knock Off  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Grass Knot  
+- Earthquake  
+- U-turn  
+
+Meowscarada @ Choice Scarf  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Hardy Nature  
+- Knock Off  
+- Triple Axel  
+- U-turn  
+- Flower Trick  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 96 HP / 252 Atk / 160 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Low Kick  
+- Iron Head  
+- Swords Dance  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Fairy  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Moonblast  
+- Psychic Noise  
+- Flip Turn  
+- Draining Kiss  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 52 HP / 252 Atk / 204 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Stealth Rock  
+- Headlong Rush

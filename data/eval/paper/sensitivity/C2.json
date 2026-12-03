@@ -1,0 +1,67 @@
+{
+ "run": "C2",
+ "pairs": 300,
+ "primary": {
+  "pairs": 300,
+  "score": 0.8583,
+  "ci95": 0.0264,
+  "interval": [
+   0.832,
+   0.8847
+  ],
+  "bootstrap95": [
+   0.8317,
+   0.8834
+  ],
+  "pair_sd": 0.233,
+  "elo": 313.0,
+  "elo95": [
+   277.9,
+   354.0
+  ],
+  "advantage": true
+ },
+ "weighted": {
+  "score": 0.8475,
+  "bootstrap95": [
+   0.8076,
+   0.8865
+  ],
+  "kish_n": 139.2,
+  "assigned_games": 1205,
+  "reading": "inside the unweighted interval"
+ },
+ "rated_1500": {
+  "pairs": 119,
+  "score": 0.8824,
+  "ci95": 0.04,
+  "interval": [
+   0.8423,
+   0.9224
+  ],
+  "bootstrap95": [
+   0.8403,
+   0.9202
+  ],
+  "pair_sd": 0.2227,
+  "elo": 350.0,
+  "elo95": [
+   291.1,
+   429.9
+  ],
+  "advantage": true,
+  "of": 119
+ },
+ "clustered": {
+  "components": 195,
+  "bootstrap95": [
+   0.8313,
+   0.8842
+  ]
+ },
+ "outcomes": {
+  "2-0": 217,
+  "1-1": 81,
+  "0-2": 2
+ }
+}

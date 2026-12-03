@@ -1,0 +1,59 @@
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Amnesia  
+- Earthquake  
+- Poison Jab  
+- Recover  
+
+Toxapex @ Eject Button  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Toxic Spikes  
+- Baneful Bunker  
+- Recover  
+- Toxic  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Protect  
+- Defog  
+- Brave Bird  
+- Power Trip  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Avalanche  
+- Crunch  
+- Wave Crash  
+- Curse  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Moonblast  
+- Calm Mind  
+- Thunder Wave  
+- Flamethrower  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 12 Def / 252 SpD  
+Careful Nature  
+- Substitute  
+- Knock Off  
+- Toxic  
+- Protect

@@ -1,0 +1,59 @@
+Ambipom @ Life Orb  
+Ability: Technician  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Fake Out  
+- Triple Axel  
+- Knock Off  
+- Low Kick  
+
+Hoopa-Unbound @ Custap Berry  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Lonely Nature  
+- Drain Punch  
+- Psychic Noise  
+- Gunk Shot  
+- Zen Headbutt  
+
+Okidogi @ Leftovers  
+Ability: Guard Dog  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Ice Punch  
+- Gunk Shot  
+- Drain Punch  
+- Bulk Up  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Taunt  
+- Earth Power  
+- Earthquake  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Scald  
+- Flip Turn  
+- Aqua Jet  
+- Mirror Coat  
+
+Iron Treads @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Steel Beam  
+- Ice Spinner  
+- Knock Off

@@ -1,0 +1,59 @@
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Flip Turn  
+- Scald  
+- Mirror Coat  
+- Wish  
+
+Arcanine-Hisui @ Choice Band  
+Ability: Rock Head  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Extreme Speed  
+- Flare Blitz  
+- Head Smash  
+- Close Combat  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Earth Power  
+- Draco Meteor  
+- Fickle Beam  
+- Giga Drain  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Stealth Rock  
+- Close Combat  
+
+Hatterene @ Rocky Helmet  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 120 Def / 140 Spe  
+Bold Nature  
+- Psychic Noise  
+- Draining Kiss  
+- Pain Split  
+- Nuzzle  
+
+Meowscarada @ Expert Belt  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Flower Trick  
+- Play Rough  
+- Triple Axel

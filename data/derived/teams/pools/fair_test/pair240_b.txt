@@ -1,0 +1,59 @@
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Thunderbolt  
+- Vacuum Wave  
+- Shadow Ball  
+
+Scizor @ Sitrus Berry  
+Ability: Technician  
+Tera Type: Bug  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Knock Off  
+- Defog  
+- Close Combat  
+- Bullet Punch  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 156 HP / 252 Def / 88 SpA / 12 Spe  
+Impish Nature  
+- Wish  
+- Aqua Jet  
+- Mirror Coat  
+- Body Slam  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Matcha Gotcha  
+- Shadow Ball  
+- Strength Sap  
+- Calm Mind  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 196 HP / 56 Def / 252 SpD / 4 Spe  
+Careful Nature  
+- Whirlwind  
+- Heavy Slam  
+- Stealth Rock  
+- Earthquake  
+
+Latios @ Soul Dew  
+Ability: Levitate  
+Tera Type: Dragon  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Aura Sphere  
+- Luster Purge  
+- Air Slash

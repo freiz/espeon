@@ -1,0 +1,59 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 12 Def / 252 SpD  
+Careful Nature  
+- Spikes  
+- Toxic  
+- Swords Dance  
+- Earthquake  
+
+Corviknight @ Leftovers  
+Ability: Mirror Armor  
+Tera Type: Dragon  
+EVs: 248 HP / 8 Atk / 252 SpD  
+Careful Nature  
+- Roost  
+- Defog  
+- U-turn  
+- Iron Head  
+
+Noivern @ Choice Specs  
+Ability: Frisk  
+Tera Type: Normal  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Flamethrower  
+- U-turn  
+- Draco Meteor  
+- Boomburst  
+
+Maushold @ Wide Lens  
+Ability: Technician  
+Tera Type: Dark  
+EVs: 8 HP / 252 Atk / 248 Spe  
+Jolly Nature  
+- Encore  
+- Tidy Up  
+- Low Kick  
+- Population Bomb  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 252 Atk / 4 SpA  
+Brave Nature  
+- Protect  
+- Stealth Rock  
+- Recover  
+- Iron Defense  
+
+Arcanine-Hisui @ Choice Scarf  
+Ability: Rock Head  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Wild Charge  
+- Flare Blitz  
+- Extreme Speed  
+- Close Combat

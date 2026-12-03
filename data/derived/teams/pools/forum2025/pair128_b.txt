@@ -1,0 +1,61 @@
+Typhlosion-Hisui @ Choice Scarf  
+Ability: Frisk  
+Tera Type: Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Eruption  
+- Flamethrower  
+- Shadow Ball  
+- Extrasensory  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Steel  
+EVs: 80 HP / 140 Def / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Psychic Noise  
+- Whirlpool  
+- Draining Kiss  
+
+Rillaboom @ Assault Vest  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 204 HP / 252 Atk / 52 Spe  
+- Grassy Glide  
+- Knock Off  
+- U-turn  
+- Low Kick  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 20 Atk  
+- Thunderbolt  
+- Thunderclap  
+- Dragon Pulse  
+- Volt Switch  
+
+Scizor @ Life Orb  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Bullet Punch  
+- U-turn  
+- Knock Off  
+- Close Combat  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+- Ice Spinner

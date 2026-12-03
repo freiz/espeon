@@ -1,0 +1,59 @@
+Hatterene @ Focus Sash  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 152 Def / 32 SpA / 72 SpD  
+Bold Nature  
+- Trick Room  
+- Healing Wish  
+- Draining Kiss  
+- Psychic Noise  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 252 HP / 4 Def / 252 Spe  
+Adamant Nature  
+- Fire Punch  
+- Facade  
+- Headlong Rush  
+- Swords Dance  
+
+Cresselia @ Eject Button  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Light Screen  
+- Reflect  
+- Trick Room  
+- Lunar Dance  
+
+Raging Bolt @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Thunderclap  
+- Weather Ball  
+- Dragon Pulse  
+- Thunderbolt  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Encore  
+- Scorching Sands  
+- Healing Wish  
+- Will-O-Wisp  
+
+Roaring Moon @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Iron Head  
+- Acrobatics  
+- Earthquake

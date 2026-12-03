@@ -1,0 +1,59 @@
+Sandy Shocks @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Discharge  
+- Earth Power  
+- Stealth Rock  
+- Spikes  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- U-turn  
+- Knock Off  
+
+Latios @ Soul Dew  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Psychic Noise  
+- Recover  
+- Flip Turn  
+- Psyshock  
+
+Scizor @ Sitrus Berry  
+Ability: Technician  
+Tera Type: Water  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Swords Dance  
+- Bullet Punch  
+- Close Combat  
+- Knock Off  
+
+Manaphy @ Sitrus Berry  
+Ability: Hydration  
+Tera Type: Psychic  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Tail Glow  
+- Surf  
+- Energy Ball  
+- Scald  
+
+Iron Jugulis @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Hurricane  
+- Earth Power  
+- Dark Pulse  
+- Air Slash

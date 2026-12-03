@@ -1,0 +1,59 @@
+Cresselia @ Eject Button  
+Ability: Levitate  
+Tera Type: Bug  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Light Screen  
+- Lunar Dance  
+- Moonblast  
+- Psychic  
+
+Vaporeon @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Calm Mind  
+- Wish  
+- Scald  
+- Ice Beam  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Water  
+EVs: 136 HP / 252 Def / 120 Spe  
+Bold Nature  
+- Defog  
+- Iron Defense  
+- Iron Head  
+- U-turn  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Earthquake  
+- Stealth Rock  
+- Ruination  
+- Sleep Talk  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Bug  
+EVs: 252 HP / 216 SpD / 40 Spe  
+Calm Nature  
+- Flash Cannon  
+- Overheat  
+- Lava Plume  
+- Will-O-Wisp  
+
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Flower Trick  
+- Thunder Punch  
+- Triple Axel

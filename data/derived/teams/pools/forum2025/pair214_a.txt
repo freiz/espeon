@@ -1,0 +1,63 @@
+Latios @ Leftovers  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Substitute  
+- Shadow Ball  
+- Luster Purge  
+- Aura Sphere  
+
+Toxapex (F) @ Leftovers  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Toxic  
+- Haze  
+- Recover  
+- Surf  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Ice Beam  
+- Dark Pulse  
+- Focus Blast  
+- Sludge Bomb  
+
+Corviknight (F) @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+IVs: 29 Spe  
+- U-turn  
+- Iron Defense  
+- Body Press  
+- Roost  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Knock Off  
+- Earthquake  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 244 HP / 248 Def / 16 SpD  
+Impish Nature  
+- Earthquake  
+- Spikes  
+- Protect  
+- Knock Off

@@ -1,0 +1,66 @@
+Iron Valiant @ Choice Scarf  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Close Combat  
+- Shadow Ball  
+- Trick  
+
+Samurott-Hisui (F) @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 40 Def / 216 Spe  
+Adamant Nature  
+IVs: 0 SpA  
+- Aqua Cutter  
+- Ceaseless Edge  
+- Knock Off  
+- Sucker Punch  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 248 HP / 232 Def / 28 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Make It Rain  
+- Hex  
+- Thunder Wave  
+- Recover  
+
+Weavile (F) @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+IVs: 0 SpA  
+- Knock Off  
+- Triple Axel  
+- Ice Shard  
+- Swords Dance  
+
+Landorus-Therian @ Soft Sand  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+IVs: 0 SpA  
+- Earthquake  
+- Stone Edge  
+- Taunt  
+- Stealth Rock  
+
+Kingambit (F) @ Air Balloon  
+Ability: Supreme Overlord  
+Shiny: Yes  
+Tera Type: Fire  
+EVs: 88 HP / 252 Atk / 168 Spe  
+Adamant Nature  
+IVs: 0 SpA  
+- Kowtow Cleave  
+- Iron Head  
+- Sucker Punch  
+- Swords Dance

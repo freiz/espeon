@@ -1,0 +1,63 @@
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Fire  
+EVs: 232 HP / 32 Atk / 184 SpD / 60 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sacred Sword  
+- Knock Off  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 248 HP / 4 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Stealth Rock  
+
+Slowking-Galar @ Shuca Berry  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 248 HP / 176 Def / 84 SpD  
+Relaxed Nature  
+IVs: 0 Atk / 0 Spe  
+- Future Sight  
+- Chilly Reception  
+- Sludge Bomb  
+- Ice Beam  
+
+Volcanion @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Bug  
+EVs: 160 HP / 252 SpA / 96 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Steam Eruption  
+- Will-O-Wisp  
+- Flamethrower  
+- Sludge Wave  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 120 HP / 164 SpA / 224 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+- Recover  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 248 HP / 240 Def / 8 SpD / 12 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Fickle Beam  
+- Giga Drain  
+- Earth Power

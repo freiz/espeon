@@ -1,0 +1,59 @@
+Kingambit @ Red Card  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Destiny Bond  
+- Encore  
+- Knock Off  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 88 HP / 168 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Taunt  
+- U-turn  
+- Stone Edge  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 36 HP / 252 SpA / 220 Spe  
+Modest Nature  
+- Psycho Boost  
+- Expanding Force  
+- Knock Off  
+- Spikes  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Fire  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Ceaseless Edge  
+- Sucker Punch  
+- Sacred Sword  
+- Aqua Cutter  
+
+Gholdengo @ Metal Coat  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Trick

@@ -1,0 +1,59 @@
+Mandibuzz @ Rocky Helmet  
+Ability: Overcoat  
+Tera Type: Ghost  
+EVs: 212 HP / 240 Def / 8 SpD / 48 Spe  
+Bold Nature  
+- Knock Off  
+- Roost  
+- Defog  
+- U-turn  
+
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Poison Jab  
+- Spikes  
+- Recover  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Fire  
+EVs: 252 HP / 136 SpA / 120 SpD  
+Calm Nature  
+- Stealth Rock  
+- Rest  
+- Earth Power  
+- Will-O-Wisp  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Fickle Beam  
+- Giga Drain  
+- Recover  
+- Draco Meteor  
+
+Lokix @ Life Orb  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Leech Life  
+- U-turn  
+- Sucker Punch  
+
+Keldeo @ Leftovers  
+Ability: Justified  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Surf  
+- Substitute  
+- Calm Mind  
+- Secret Sword

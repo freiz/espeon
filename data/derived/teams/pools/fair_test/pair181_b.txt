@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+- Low Kick  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 28 HP / 228 Atk / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Knock Off  
+- Outrage  
+- Roost  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Shadow Ball  
+- Calm Mind  
+- Vacuum Wave  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Scale Shot  
+- Extreme Speed  
+- Earthquake  
+
+Deoxys-Speed @ Focus Sash  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Taunt  
+- Stealth Rock  
+- Skill Swap  
+- Nasty Plot  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Energy Ball  
+- Discharge  
+- Sludge Wave

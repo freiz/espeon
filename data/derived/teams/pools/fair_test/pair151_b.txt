@@ -1,0 +1,59 @@
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Substitute  
+- Iron Defense  
+- Body Press  
+- Close Combat  
+
+Indeedee @ Terrain Extender  
+Ability: Psychic Surge  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Expanding Force  
+- Healing Wish  
+- Trick Room  
+- Trick  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Expanding Force  
+- Shadow Ball  
+- Superpower  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+- Agility  
+- Expanding Force  
+- Focus Blast  
+- Volt Switch  
+
+Iron Boulder @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Mighty Cleave  
+- Close Combat  
+- Swords Dance  
+- Psycho Cut  
+
+Dragonite @ Choice Band  
+Ability: Inner Focus  
+Tera Type: Ground  
+EVs: 252 HP / 240 Atk / 16 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Fire Punch  
+- Extreme Speed  
+- Outrage

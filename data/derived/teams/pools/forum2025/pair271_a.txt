@@ -1,0 +1,61 @@
+Tyranitar  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+- Stealth Rock  
+- Knock Off  
+- Ice Beam  
+- Dragon Tail  
+
+Keldeo  
+Ability: Justified  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Surf  
+- Aura Sphere  
+- Vacuum Wave  
+- Flip Turn  
+
+Excadrill  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Earthquake  
+- Iron Head  
+- Rapid Spin  
+
+Slowking-Galar  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 16 Def / 144 SpA / 96 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Psychic Noise  
+- Sludge Bomb  
+- Flamethrower  
+- Ice Beam  
+
+Sinistcha  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 160 Def / 96 Spe  
+Bold Nature  
+- Matcha Gotcha  
+- Hex  
+- Strength Sap  
+- Foul Play  
+
+Skarmory  
+Ability: Sturdy  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Body Press  
+- Whirlwind  
+- Roost  
+- Spikes

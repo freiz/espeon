@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Encore  
+- Aurora Veil  
+- Freeze-Dry  
+- Moonblast  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Sucker Punch  
+- Trick  
+- Ice Punch  
+- Taunt  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Sludge Bomb  
+- Toxic  
+- Spiky Shield  
+- Earth Power  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Electric  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Heat Wave  
+- Volt Switch  
+- Roost  
+- Hurricane  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Dragon  
+EVs: 32 HP / 224 Def / 252 SpD  
+Careful Nature  
+- Curse  
+- Wave Crash  
+- Waterfall  
+- Sleep Talk  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Ground  
+EVs: 252 HP / 208 SpA / 48 SpD  
+Modest Nature  
+- Moonblast  
+- Hyper Voice  
+- Psychic Noise  
+- Surf

@@ -1,0 +1,59 @@
+Crawdaunt @ Choice Band  
+Ability: Adaptability  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Crabhammer  
+- Knock Off  
+- Aqua Jet  
+- Crunch  
+
+Slowking-Galar @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Chilly Reception  
+- Sludge Bomb  
+- Future Sight  
+- Ice Beam  
+
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 152 HP / 252 Atk / 4 SpD / 100 Spe  
+Adamant Nature  
+- Blizzard  
+- Freeze-Dry  
+- Flash Cannon  
+- Earth Power  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Pyro Ball  
+- Will-O-Wisp  
+- High Jump Kick  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Volt Switch  
+- Hurricane  
+- Heat Wave  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rapid Spin  
+- Ice Spinner  
+- Knock Off

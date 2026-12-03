@@ -1,0 +1,59 @@
+Suicune @ Leftovers  
+Ability: Pressure  
+Tera Type: Bug  
+EVs: 252 HP / 200 SpD / 56 Spe  
+Calm Nature  
+- Protect  
+- Calm Mind  
+- Roar  
+- Substitute  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Strength Sap  
+- Matcha Gotcha  
+- Shadow Ball  
+- Calm Mind  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+- Toxic Spikes  
+- U-turn  
+- Knock Off  
+- Earthquake  
+
+Iron Treads @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 248 HP / 252 SpD / 8 Spe  
+Calm Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Rapid Spin  
+- High Horsepower  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 248 HP / 252 Atk / 8 Def  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Sucker Punch  
+- Brick Break  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Focus Blast  
+- Psyshock

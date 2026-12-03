@@ -1,0 +1,61 @@
+Glimmora @ Choice Scarf  
+Ability: Toxic Debris  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Power Gem  
+- Sludge Wave  
+- Earth Power  
+- Dazzling Gleam  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ivy Cudgel  
+- Power Whip  
+- Knock Off  
+- U-turn  
+
+Kingambit @ Lum Berry  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 112 HP / 252 Atk / 4 SpD / 140 Spe  
+Adamant Nature  
+- Swords Dance  
+- Kowtow Cleave  
+- Iron Head  
+- Sucker Punch  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 32 Def / 252 SpA / 224 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Dazzling Gleam  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 28 Def / 232 Spe  
+Timid Nature  
+- Stealth Rock  
+- Earth Power  
+- Taunt  
+- U-turn  
+
+Araquanid @ Custap Berry  
+Ability: Water Bubble  
+Tera Type: Ghost  
+EVs: 248 HP / 192 SpD / 68 Spe  
+Careful Nature  
+- Sticky Web  
+- Liquidation  
+- Lunge  
+- Mirror Coat

@@ -1,0 +1,59 @@
+Samurott-Hisui @ Black Glasses  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 240 HP / 84 Atk / 124 SpD / 60 Spe  
+Adamant Nature  
+- Swords Dance  
+- Ceaseless Edge  
+- Sucker Punch  
+- Razor Shell  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ice Spinner  
+- Stealth Rock  
+- Volt Switch  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 232 HP / 252 SpA / 24 Spe  
+Hardy Nature  
+- Earth Power  
+- Meteor Beam  
+- Sludge Bomb  
+- Spikes  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Fighting  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Naive Nature  
+- Ice Beam  
+- Sludge Bomb  
+- Dark Pulse  
+- Focus Blast  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 120 HP / 132 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Psychic  
+- Energy Ball  
+- Substitute  
+
+Ribombee @ Focus Sash  
+Ability: Shield Dust  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Sticky Web  
+- Stun Spore  
+- Skill Swap

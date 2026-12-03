@@ -1,0 +1,59 @@
+Amoonguss @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 248 HP / 244 Def / 16 SpD  
+Bold Nature  
+- Stomping Tantrum  
+- Synthesis  
+- Sludge Bomb  
+- Energy Ball  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Toxic  
+- Haze  
+- Chilling Water  
+- Toxic Spikes  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Electric  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Defog  
+- Iron Defense  
+- Body Press  
+- Roost  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 240 HP / 252 Def / 16 SpD  
+Impish Nature  
+- Waterfall  
+- Rest  
+- Liquidation  
+- Curse  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 252 Def / 252 SpD / 4 Spe  
+Calm Nature  
+- Calm Mind  
+- Seismic Toss  
+- Soft-Boiled  
+- Shadow Ball  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Protect  
+- Knock Off  
+- Toxic  
+- Stealth Rock

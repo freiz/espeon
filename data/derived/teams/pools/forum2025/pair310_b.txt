@@ -1,0 +1,61 @@
+Gengar @ Leftovers  
+Ability: Cursed Body  
+Tera Type: Normal  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Substitute  
+- Disable  
+- Will-O-Wisp  
+- Hex  
+
+Hydreigon @ Leftovers  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 252 HP / 66 SpA / 140 SpD / 50 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Dark Pulse  
+- Taunt  
+- Draco Meteor  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Brave Bird  
+- Body Press  
+- Defog  
+- Roost  
+
+Slowking-Galar @ Black Sludge  
+Ability: Regenerator  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+IVs: 0 Atk / 0 Spe  
+- Eerie Spell  
+- Sludge Bomb  
+- Flamethrower  
+- Slack Off  
+
+Toxapex @ Leftovers  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 252 HP / 100 Def / 156 SpD  
+Impish Nature  
+- Liquidation  
+- Toxic Spikes  
+- Haze  
+- Recover  
+
+Conkeldurr (M) @ Assault Vest  
+Ability: Guts  
+Tera Type: Steel  
+EVs: 216 HP / 252 Atk / 40 SpD  
+Adamant Nature  
+- Drain Punch  
+- Ice Punch  
+- Knock Off  
+- Mach Punch

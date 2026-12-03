@@ -1,0 +1,59 @@
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 88 HP / 252 Atk / 4 SpD / 164 Spe  
+Adamant Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Close Combat  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Draco Meteor  
+- Earth Power  
+- Flash Cannon  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Bleakwind Storm  
+- Heat Wave  
+- Grass Knot  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Pyro Ball  
+- Sucker Punch  
+- Court Change  
+- U-turn  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Bug  
+EVs: 252 HP / 252 Atk / 4 Def  
+Brave Nature  
+- Low Kick  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head  
+
+Clodsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Recover  
+- Toxic  
+- Protect

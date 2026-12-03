@@ -1,0 +1,59 @@
+Muk-Alola @ Assault Vest  
+Ability: Poison Touch  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Poison Jab  
+- Drain Punch  
+- Knock Off  
+- Shadow Sneak  
+
+Okidogi @ Leftovers  
+Ability: Guard Dog  
+Tera Type: Water  
+EVs: 248 HP / 40 Def / 220 Spe  
+Impish Nature  
+- Bulk Up  
+- Gunk Shot  
+- Drain Punch  
+- Knock Off  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 HP / 40 Atk / 216 Spe  
+Adamant Nature  
+- Earthquake  
+- Roost  
+- Low Kick  
+- Dragon Claw  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Taunt  
+- Stealth Rock  
+- Earthquake  
+- Grass Knot  
+
+Hatterene @ Red Card  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 192 Def / 64 Spe  
+Bold Nature  
+- Calm Mind  
+- Healing Wish  
+- Nuzzle  
+- Psychic Noise  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 212 SpD / 40 Spe  
+Calm Nature  
+- Magma Storm  
+- Protect  
+- Lava Plume  
+- Stealth Rock

@@ -1,0 +1,59 @@
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Thunder Wave  
+- Recover  
+- Hex  
+- Nasty Plot  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Draco Meteor  
+- Hex  
+- Thunder Wave  
+- U-turn  
+
+Zarude @ Covert Cloak  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 144 HP / 152 Atk / 80 Def / 132 SpA  
+Hardy Nature  
+- Knock Off  
+- Power Whip  
+- Swords Dance  
+- Jungle Healing  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Poison  
+EVs: 248 HP / 248 SpA / 8 SpD / 4 Spe  
+Modest Nature  
+- Flip Turn  
+- Hyper Voice  
+- Draining Kiss  
+- Ice Beam  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Roost  
+- Roar  
+- Flamethrower  
+- Overheat  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Dragon Tail  
+- Spikes  
+- Earthquake

@@ -1,0 +1,59 @@
+Volcanion @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Ground  
+EVs: 248 HP / 144 Def / 8 SpA / 108 Spe  
+Bold Nature  
+- Body Press  
+- Earth Power  
+- Steam Eruption  
+- Flamethrower  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 SpA  
+Relaxed Nature  
+- Roost  
+- Hurricane  
+- U-turn  
+- Weather Ball  
+
+Barraskewda @ Mystic Water  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Close Combat  
+- Liquidation  
+- Aqua Jet  
+- Flip Turn  
+
+Kyurem @ Choice Scarf  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Ice Beam  
+- Freeze-Dry  
+- Earth Power  
+- Scale Shot  
+
+Corviknight @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Roost  
+- Bulk Up  
+- Brave Bird  
+- U-turn  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Stealth Rock  
+- Spikes  
+- Whirlwind  
+- Ruination

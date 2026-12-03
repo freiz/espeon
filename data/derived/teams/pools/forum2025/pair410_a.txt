@@ -1,0 +1,63 @@
+Hoopa-Unbound @ Choice Scarf  
+Ability: Magician  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Hasty Nature  
+- Knock Off  
+- Psychic Noise  
+- Gunk Shot  
+- Trick  
+
+Hydrapple @ Rocky Helmet  
+Ability: Regenerator  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 240 HP / 148 Def / 120 SpA  
+Modest Nature  
+IVs: 0 Atk  
+- Fickle Beam  
+- Giga Drain  
+- Earth Power  
+- Nasty Plot  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Earthquake  
+- Spikes  
+- Toxic  
+- Protect  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Ghost  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Spe  
+- Flip Turn  
+- Scald  
+- Mirror Coat  
+- Body Slam  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Thunder Wave  
+- Hex  
+- Recover  
+- Make It Rain

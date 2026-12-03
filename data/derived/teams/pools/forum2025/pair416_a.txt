@@ -1,0 +1,60 @@
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 168 HP / 140 Atk / 116 SpD / 84 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+- Knock Off  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 248 HP / 76 Atk / 24 SpD / 160 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Synthesis  
+- U-turn  
+- Knock Off  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Thunderbolt  
+- Calm Mind  
+- Psyshock  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Shadow Ball  
+- Flamethrower  
+- U-turn  
+
+Iron Treads @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 248 HP / 68 SpD / 192 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Earthquake  
+- Volt Switch  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- U-turn  
+- Roar  
+- Roost

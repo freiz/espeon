@@ -1,0 +1,60 @@
+Appletun (F) @ Leftovers  
+Ability: Thick Fat  
+Tera Type: Steel  
+EVs: 252 HP / 36 SpA / 220 SpD  
+Quiet Nature  
+IVs: 0 Atk  
+- Apple Acid  
+- Draco Meteor  
+- Giga Drain  
+- Recover  
+
+Corviknight @ Heavy-Duty Boots  
+Ability: Mirror Armor  
+Tera Type: Fighting  
+EVs: 248 HP / 8 Atk / 252 Def  
+Impish Nature  
+- Tailwind  
+- Defog  
+- Brave Bird  
+- Body Press  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Bitter Blade  
+- Swords Dance  
+- Poltergeist  
+
+Garganacl @ Leftovers  
+Ability: Sturdy  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Salt Cure  
+- Stealth Rock  
+- Protect  
+- Recover  
+
+Primarina @ Throat Spray  
+Ability: Liquid Voice  
+Tera Type: Steel  
+EVs: 252 HP / 216 SpA / 40 SpD  
+Modest Nature  
+- Moonblast  
+- Psychic  
+- Flip Turn  
+- Sparkling Aria  
+
+Okidogi @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Bulk Up  
+- Drain Punch  
+- Knock Off  
+- Gunk Shot

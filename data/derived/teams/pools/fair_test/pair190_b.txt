@@ -1,0 +1,59 @@
+Chesnaught @ Leftovers  
+Ability: Bulletproof  
+Tera Type: Steel  
+EVs: 252 Atk / 148 Def / 108 SpD  
+Impish Nature  
+- Iron Defense  
+- Knock Off  
+- Body Press  
+- Leech Seed  
+
+Gastrodon @ Leftovers  
+Ability: Storm Drain  
+Tera Type: Fairy  
+EVs: 180 HP / 4 Def / 252 SpA / 72 SpD  
+Modest Nature  
+- Earth Power  
+- Ice Beam  
+- Spikes  
+- Sludge Bomb  
+
+Kilowattrel @ Heavy-Duty Boots  
+Ability: Volt Absorb  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Thunder Wave  
+- Air Slash  
+- Thunderbolt  
+- Thunder  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Grass  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Mortal Spin  
+- Venoshock  
+- Spikes  
+- Sludge Wave  
+
+Ceruledge @ Heavy-Duty Boots  
+Ability: Flash Fire  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Shadow Sneak  
+- Bulk Up  
+- Bitter Blade  
+- Poltergeist  
+
+Goodra-Hisui @ Assault Vest  
+Ability: Sap Sipper  
+Tera Type: Flying  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Knock Off  
+- Dragon Tail  
+- Earthquake  
+- Flash Cannon

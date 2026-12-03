@@ -1,0 +1,332 @@
+{
+ "runs": {
+  "C5": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-22 01:31:51",
+   "log": "data/eval/paper/C5/20261122-013151_g_ma_vs_p_mb_fair_test.jsonl",
+   "finished": "2026-11-22 01:56:42"
+  },
+  "C7": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-22 01:56:42",
+   "log": "data/eval/paper/C7/20261122-015642_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-22 02:31:40"
+  },
+  "C8": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-22 02:31:40",
+   "log": "data/eval/paper/C8/20261122-023140_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-22 03:07:41"
+  },
+  "C9": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-22 03:07:41",
+   "log": "data/eval/paper/C9/20261122-030741_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-22 03:47:55"
+  },
+  "C6": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-22 03:47:55",
+   "log": "data/eval/paper/C6/20261122-034755_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-22 04:22:23"
+  },
+  "C2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-22 04:22:25",
+   "log": "data/eval/paper/C2/20261122-042225_s_ismcts_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-22 05:55:04"
+  },
+  "C1": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-22 05:55:04",
+   "log": "data/eval/paper/C1/20261122-055504_s_ismcts_ma_vs_foulplay1000x4.jsonl",
+   "finished": "2026-11-22 13:44:20"
+  },
+  "C3": {
+   "status": "done",
+   "invocations": 2,
+   "started": "2026-11-22 13:44:21",
+   "log": "data/eval/paper/C3/20261122-134421_s_ismcts_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-23 04:54:20"
+  },
+  "C4": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-23 04:56:57",
+   "log": "data/eval/paper/C4/20261123-045657_s_ismcts_ma_vs_foulplay7000x4.jsonl",
+   "finished": "2026-11-24 07:20:34"
+  },
+  "E4-leaf": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 07:20:34",
+   "log": "data/eval/paper/E4-leaf/20261124-072034_s_ismcts_vs_s_ismcts_ma_fair_test.jsonl",
+   "finished": "2026-11-24 13:46:46"
+  },
+  "E4-leaf-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 13:46:46",
+   "log": "data/eval/paper/E4-leaf-r2/20261124-134646_s_ismcts_vs_s_ismcts_ma_fair_test.jsonl",
+   "finished": "2026-11-24 20:21:05"
+  },
+  "C5-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 20:21:05",
+   "log": "data/eval/paper/C5-r2/20261124-202106_g_ma_vs_p_mb_fair_test.jsonl",
+   "finished": "2026-11-24 20:47:22"
+  },
+  "C7-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 20:47:22",
+   "log": "data/eval/paper/C7-r2/20261124-204722_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-24 21:22:56"
+  },
+  "C8-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 21:22:56",
+   "log": "data/eval/paper/C8-r2/20261124-212256_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-24 21:58:46"
+  },
+  "C9-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 21:58:46",
+   "log": "data/eval/paper/C9-r2/20261124-215846_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-24 22:42:12"
+  },
+  "C6-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 22:42:12",
+   "log": "data/eval/paper/C6-r2/20261124-224212_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-24 23:18:51"
+  },
+  "C7-r3": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 23:18:51",
+   "log": "data/eval/paper/C7-r3/20261124-231851_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-24 23:54:40"
+  },
+  "C8-r3": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-24 23:54:40",
+   "log": "data/eval/paper/C8-r3/20261124-235440_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 00:31:30"
+  },
+  "C9-r3": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 00:31:30",
+   "log": "data/eval/paper/C9-r3/20261125-003130_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 01:12:38"
+  },
+  "C6-r3": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 01:12:38",
+   "log": "data/eval/paper/C6-r3/20261125-011238_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 01:48:13"
+  },
+  "C7-r4": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 01:48:13",
+   "log": "data/eval/paper/C7-r4/20261125-014813_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 02:24:15"
+  },
+  "C8-r4": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 02:24:15",
+   "log": "data/eval/paper/C8-r4/20261125-022415_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 03:00:26"
+  },
+  "C9-r4": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 03:00:26",
+   "log": "data/eval/paper/C9-r4/20261125-030026_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 03:41:12"
+  },
+  "C6-r4": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 03:41:12",
+   "log": "data/eval/paper/C6-r4/20261125-034112_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 04:15:06"
+  },
+  "C11": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 04:15:06",
+   "log": "data/eval/paper/C11/20261125-041506_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 06:02:48"
+  },
+  "C11-r2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-25 06:02:48",
+   "log": "data/eval/paper/C11-r2/20261125-060248_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-25 07:48:38"
+  },
+  "C4-ext": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-25 07:48:38",
+   "log": "data/eval/paper/C4/20261123-045657_s_ismcts_ma_vs_foulplay7000x4.jsonl",
+   "finished": "2026-11-26 07:18:32"
+  },
+  "E15-kakuna": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-26 07:18:34",
+   "log": "data/eval/paper/E15-kakuna/20261126-071834_s_ismcts_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-26 08:55:10"
+  },
+  "E15-foulplay": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-26 08:55:11",
+   "log": "data/eval/paper/E15-foulplay/20261126-085511_s_ismcts_ma_vs_foulplay1000x4.jsonl",
+   "finished": "2026-11-26 23:17:44"
+  },
+  "E2-metamon": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-26 23:17:46",
+   "log": "data/eval/paper/E2-metamon/20261126-231746_s_ismcts_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-27 00:53:12"
+  },
+  "E11-ref": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 00:53:13",
+   "log": "data/eval/paper/E11-ref/20261127-005313_g_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-27 02:22:01"
+  },
+  "E11-pol": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 02:22:02",
+   "log": "data/eval/paper/E11-pol/20261127-022202_p_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-27 02:33:10"
+  },
+  "E11-sl": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 02:33:11",
+   "log": "data/eval/paper/E11-sl/20261127-023311_g_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-27 04:12:38"
+  },
+  "E11-det": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 04:12:40",
+   "log": "data/eval/paper/E11-det/20261127-041240_g_ma_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-27 04:31:21"
+  },
+  "E11-leaf": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 04:31:22",
+   "log": "data/eval/paper/E11-leaf/20261127-043122_s_ismcts_vs_metamon_Kakuna.jsonl",
+   "finished": "2026-11-27 06:12:03"
+  },
+  "E12": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 06:12:03",
+   "log": "data/eval/paper/E12/20261127-061203_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 08:04:59"
+  },
+  "E3-w32": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 08:04:59",
+   "log": "data/eval/paper/E3-w32/20261127-080459_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 08:44:12"
+  },
+  "E3-n4-6400": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 08:44:12",
+   "log": "data/eval/paper/E3-n4-6400/20261127-084412_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 10:37:19"
+  },
+  "E5": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 10:37:19",
+   "log": "data/eval/paper/E5/20261127-103719_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 11:08:36"
+  },
+  "E4-lcb": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 11:08:36",
+   "log": "data/eval/paper/E4-lcb/20261127-110836_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 11:42:37"
+  },
+  "E4-lead": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 11:42:37",
+   "log": "data/eval/paper/E4-lead/20261127-114237_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 12:22:08"
+  },
+  "E4-budget-400": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 12:22:08",
+   "log": "data/eval/paper/E4-budget-400/20261127-122208_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 12:52:27"
+  },
+  "E4-budget-6400": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 12:52:27",
+   "log": "data/eval/paper/E4-budget-6400/20261127-125227_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-27 14:16:59"
+  },
+  "E14": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-27 14:17:02",
+   "log": "data/eval/paper/E14/20261127-141702_metamon_Kakuna_vs_foulplay1000x4.jsonl",
+   "finished": "2026-11-27 21:34:01"
+  }
+ },
+ "pool": {
+  "path": "data/derived/teams/pools/fair_test",
+  "meta_sha256": "01168e7fb0e147951575b1fd7531ab85479ce8793424b0ae4cd794400c3ee893"
+ },
+ "frozen": {
+  "data/train/v75/runs/r2-gen1-spall/best.safetensors": "65f8e9055df4e8560a8b18a66c965d214deb79d9cd59ded6504bd51648feeb69",
+  "data/train/v75/runs/r2-gen1-spall/best.pt": "236e16b82ed3541b6f575eb2aa49b48cc8d32438fceda8659432bd9c1e7ba0fd",
+  "data/train/v75/runs/r2-gen1-spall/config.json": "9bbfe498bc7c2fd38289d182367023a55e47cc2152eece3535ce95802c23574f",
+  "setmodel": "ba44549ecc5ea91ab5cf7fe10729e69e8b0707ce775e8891abbec9a7ce0b46b5",
+  "belief/belief_model.pkl": "59b67e4ecbc5115707eec915f30421ef7c13e7c97c9229fe8db9dfeaf89de56e",
+  "belief/reveal_model.pkl": "9ae5984ab6ce8e41bc388d479388be8b144707987552ae2bd2d217f17f91f706",
+  "setmodel/reveal_rates.json": "45d2c9307d2eef6c5442cff651e144d4823d9c230ef57a716e5ee5d50feecbf5",
+  "data/train/v75/runs/v6arch-pp-v75/best.safetensors": "1c3440d1d7c76bb840b3fbf817046627c800b552f699cc5ddc664834f529c92d",
+  "data/train/v75/runs/v6arch-pp-v75/best.pt": "b2fb9f83c5abe33d49b800f60965925f52b7decf3edf725fe02370066dbb2c08",
+  "data/train/v75/runs/v6arch-pp-v75/config.json": "8e8740402520b2a0b3329877d3549e2c03de67e09a32542b5cc45c46a5b39671"
+ },
+ "run_pools": {
+  "E15-kakuna": "210310342d9d000ba9b71fbd4ba9b18dd33ce488e0e0f0485de0347932658e7e",
+  "E15-foulplay": "210310342d9d000ba9b71fbd4ba9b18dd33ce488e0e0f0485de0347932658e7e"
+ }
+}

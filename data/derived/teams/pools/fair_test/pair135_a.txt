@@ -1,0 +1,59 @@
+Conkeldurr @ Assault Vest  
+Ability: Guts  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Mach Punch  
+- Ice Punch  
+- Facade  
+- Drain Punch  
+
+Amoonguss @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Toxic  
+- Giga Drain  
+- Sludge Bomb  
+- Stomping Tantrum  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 128 HP / 24 Atk / 212 Def / 144 Spe  
+Adamant Nature  
+- Knock Off  
+- Earthquake  
+- Acrobatics  
+- Breaking Swipe  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 248 HP / 252 Def / 8 Spe  
+Impish Nature  
+- Rest  
+- Sleep Talk  
+- Waterfall  
+- Crunch  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 20 HP / 236 Def / 252 SpD  
+Sassy Nature  
+- Scald  
+- Wish  
+- Tickle  
+- Aqua Jet  
+
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+- Calm Mind  
+- Stored Power  
+- Ice Beam  
+- Soft-Boiled

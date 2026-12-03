@@ -1,0 +1,59 @@
+Keldeo-Resolute @ Heavy-Duty Boots  
+Ability: Justified  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Surf  
+- Flip Turn  
+- Secret Sword  
+- Calm Mind  
+
+Wo-Chien @ Covert Cloak  
+Ability: Tablets of Ruin  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Foul Play  
+- Giga Drain  
+- Leech Seed  
+- Ruination  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 116 HP / 140 Atk / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Pyro Ball  
+- Court Change  
+- U-turn  
+
+Darkrai @ Rocky Helmet  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Dark Pulse  
+- Focus Blast  
+- Ice Beam  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- U-turn  
+- Earthquake  
+- Stone Edge  
+- Scorching Sands  
+
+Slowking-Galar @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 SpD  
+Sassy Nature  
+- Trick  
+- Psyshock  
+- Sludge Bomb  
+- Flamethrower

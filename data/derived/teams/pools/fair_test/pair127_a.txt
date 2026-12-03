@@ -1,0 +1,59 @@
+Hoopa-Unbound @ Choice Specs  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 40 HP / 252 Atk / 216 Spe  
+Adamant Nature  
+- Knock Off  
+- Hyperspace Fury  
+- Zen Headbutt  
+- Trick  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Thunderbolt  
+- Focus Blast  
+- Encore  
+- Knock Off  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Stone Edge  
+- Outrage  
+- Earthquake  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Pyro Ball  
+- Sucker Punch  
+- Court Change  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 20 HP / 236 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Wish  
+- Play Rough  
+- Body Slam  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Recover  
+- Shadow Ball  
+- Nasty Plot  
+- Parting Shot

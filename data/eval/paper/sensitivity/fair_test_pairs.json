@@ -1,0 +1,1952 @@
+[
+{
+"pair": 0,
+"weight": 5,
+"rated_1500": true,
+"component": 0,
+"component_150": 0
+},
+{
+"pair": 1,
+"weight": 14,
+"rated_1500": true,
+"component": 1,
+"component_150": 1
+},
+{
+"pair": 2,
+"weight": 1,
+"rated_1500": false,
+"component": 2,
+"component_150": 2
+},
+{
+"pair": 3,
+"weight": 12,
+"rated_1500": false,
+"component": 3,
+"component_150": 3
+},
+{
+"pair": 4,
+"weight": 1,
+"rated_1500": false,
+"component": 4,
+"component_150": 4
+},
+{
+"pair": 5,
+"weight": 19,
+"rated_1500": false,
+"component": 5,
+"component_150": 5
+},
+{
+"pair": 6,
+"weight": 42,
+"rated_1500": true,
+"component": 6,
+"component_150": 6
+},
+{
+"pair": 7,
+"weight": 11,
+"rated_1500": false,
+"component": 7,
+"component_150": 7
+},
+{
+"pair": 8,
+"weight": 3,
+"rated_1500": false,
+"component": 8,
+"component_150": 8
+},
+{
+"pair": 9,
+"weight": 1,
+"rated_1500": true,
+"component": 9,
+"component_150": 9
+},
+{
+"pair": 10,
+"weight": 1,
+"rated_1500": false,
+"component": 10,
+"component_150": 10
+},
+{
+"pair": 11,
+"weight": 23,
+"rated_1500": true,
+"component": 11,
+"component_150": 11
+},
+{
+"pair": 12,
+"weight": 4,
+"rated_1500": true,
+"component": 12,
+"component_150": 12
+},
+{
+"pair": 13,
+"weight": 5,
+"rated_1500": true,
+"component": 13,
+"component_150": 13
+},
+{
+"pair": 14,
+"weight": 10,
+"rated_1500": true,
+"component": 14,
+"component_150": 14
+},
+{
+"pair": 15,
+"weight": 17,
+"rated_1500": false,
+"component": 15,
+"component_150": 15
+},
+{
+"pair": 16,
+"weight": 7,
+"rated_1500": false,
+"component": 16,
+"component_150": 16
+},
+{
+"pair": 17,
+"weight": 2,
+"rated_1500": true,
+"component": 17,
+"component_150": 17
+},
+{
+"pair": 18,
+"weight": 15,
+"rated_1500": false,
+"component": 18,
+"component_150": 18
+},
+{
+"pair": 19,
+"weight": 15,
+"rated_1500": true,
+"component": 19,
+"component_150": 19
+},
+{
+"pair": 20,
+"weight": 4,
+"rated_1500": false,
+"component": 20,
+"component_150": 20
+},
+{
+"pair": 21,
+"weight": 8,
+"rated_1500": false,
+"component": 21,
+"component_150": 21
+},
+{
+"pair": 22,
+"weight": 3,
+"rated_1500": false,
+"component": 22,
+"component_150": 22
+},
+{
+"pair": 23,
+"weight": 2,
+"rated_1500": true,
+"component": 23,
+"component_150": 23
+},
+{
+"pair": 24,
+"weight": 4,
+"rated_1500": true,
+"component": 24,
+"component_150": 24
+},
+{
+"pair": 25,
+"weight": 9,
+"rated_1500": false,
+"component": 25,
+"component_150": 25
+},
+{
+"pair": 26,
+"weight": 6,
+"rated_1500": false,
+"component": 26,
+"component_150": 26
+},
+{
+"pair": 27,
+"weight": 6,
+"rated_1500": false,
+"component": 27,
+"component_150": 27
+},
+{
+"pair": 28,
+"weight": 33,
+"rated_1500": true,
+"component": 28,
+"component_150": 28
+},
+{
+"pair": 29,
+"weight": 1,
+"rated_1500": false,
+"component": 29,
+"component_150": 29
+},
+{
+"pair": 30,
+"weight": 3,
+"rated_1500": false,
+"component": 8,
+"component_150": 8
+},
+{
+"pair": 31,
+"weight": 8,
+"rated_1500": false,
+"component": 10,
+"component_150": 10
+},
+{
+"pair": 32,
+"weight": 7,
+"rated_1500": true,
+"component": 30,
+"component_150": 30
+},
+{
+"pair": 33,
+"weight": 9,
+"rated_1500": true,
+"component": 31,
+"component_150": 31
+},
+{
+"pair": 34,
+"weight": 2,
+"rated_1500": false,
+"component": 1,
+"component_150": 1
+},
+{
+"pair": 35,
+"weight": 23,
+"rated_1500": true,
+"component": 5,
+"component_150": 5
+},
+{
+"pair": 36,
+"weight": 6,
+"rated_1500": true,
+"component": 32,
+"component_150": 32
+},
+{
+"pair": 37,
+"weight": 22,
+"rated_1500": true,
+"component": 33,
+"component_150": 33
+},
+{
+"pair": 38,
+"weight": 1,
+"rated_1500": false,
+"component": 34,
+"component_150": 34
+},
+{
+"pair": 39,
+"weight": 7,
+"rated_1500": false,
+"component": 35,
+"component_150": 35
+},
+{
+"pair": 40,
+"weight": 15,
+"rated_1500": true,
+"component": 36,
+"component_150": 36
+},
+{
+"pair": 41,
+"weight": 9,
+"rated_1500": true,
+"component": 37,
+"component_150": 37
+},
+{
+"pair": 42,
+"weight": 18,
+"rated_1500": false,
+"component": 38,
+"component_150": 38
+},
+{
+"pair": 43,
+"weight": 7,
+"rated_1500": true,
+"component": 39,
+"component_150": 39
+},
+{
+"pair": 44,
+"weight": 10,
+"rated_1500": false,
+"component": 40,
+"component_150": 40
+},
+{
+"pair": 45,
+"weight": 4,
+"rated_1500": true,
+"component": 41,
+"component_150": 41
+},
+{
+"pair": 46,
+"weight": 5,
+"rated_1500": false,
+"component": 42,
+"component_150": 42
+},
+{
+"pair": 47,
+"weight": 5,
+"rated_1500": false,
+"component": 43,
+"component_150": 43
+},
+{
+"pair": 48,
+"weight": 2,
+"rated_1500": true,
+"component": 44,
+"component_150": 44
+},
+{
+"pair": 49,
+"weight": 17,
+"rated_1500": true,
+"component": 5,
+"component_150": 5
+},
+{
+"pair": 50,
+"weight": 1,
+"rated_1500": false,
+"component": 45,
+"component_150": 45
+},
+{
+"pair": 51,
+"weight": 4,
+"rated_1500": false,
+"component": 46,
+"component_150": 46
+},
+{
+"pair": 52,
+"weight": 12,
+"rated_1500": true,
+"component": 9,
+"component_150": 9
+},
+{
+"pair": 53,
+"weight": 7,
+"rated_1500": true,
+"component": 47,
+"component_150": 47
+},
+{
+"pair": 54,
+"weight": 3,
+"rated_1500": false,
+"component": 48,
+"component_150": 48
+},
+{
+"pair": 55,
+"weight": 6,
+"rated_1500": false,
+"component": 49,
+"component_150": 49
+},
+{
+"pair": 56,
+"weight": 19,
+"rated_1500": true,
+"component": 50,
+"component_150": 50
+},
+{
+"pair": 57,
+"weight": 2,
+"rated_1500": false,
+"component": 51,
+"component_150": 51
+},
+{
+"pair": 58,
+"weight": 9,
+"rated_1500": true,
+"component": 52,
+"component_150": 52
+},
+{
+"pair": 59,
+"weight": 5,
+"rated_1500": true,
+"component": 27,
+"component_150": 53
+},
+{
+"pair": 60,
+"weight": 25,
+"rated_1500": false,
+"component": 5,
+"component_150": 5
+},
+{
+"pair": 61,
+"weight": 1,
+"rated_1500": false,
+"component": 53,
+"component_150": 54
+},
+{
+"pair": 62,
+"weight": 2,
+"rated_1500": false,
+"component": 54,
+"component_150": 55
+},
+{
+"pair": 63,
+"weight": 8,
+"rated_1500": true,
+"component": 55,
+"component_150": 56
+},
+{
+"pair": 64,
+"weight": 2,
+"rated_1500": true,
+"component": 56,
+"component_150": 57
+},
+{
+"pair": 65,
+"weight": 19,
+"rated_1500": true,
+"component": 57,
+"component_150": 58
+},
+{
+"pair": 66,
+"weight": 2,
+"rated_1500": false,
+"component": 58,
+"component_150": 59
+},
+{
+"pair": 67,
+"weight": 7,
+"rated_1500": true,
+"component": 9,
+"component_150": 9
+},
+{
+"pair": 68,
+"weight": 6,
+"rated_1500": false,
+"component": 59,
+"component_150": 60
+},
+{
+"pair": 69,
+"weight": 6,
+"rated_1500": false,
+"component": 60,
+"component_150": 61
+},
+{
+"pair": 70,
+"weight": 12,
+"rated_1500": true,
+"component": 21,
+"component_150": 21
+},
+{
+"pair": 71,
+"weight": 3,
+"rated_1500": false,
+"component": 60,
+"component_150": 61
+},
+{
+"pair": 72,
+"weight": 1,
+"rated_1500": false,
+"component": 61,
+"component_150": 62
+},
+{
+"pair": 73,
+"weight": 2,
+"rated_1500": false,
+"component": 16,
+"component_150": 16
+},
+{
+"pair": 74,
+"weight": 9,
+"rated_1500": true,
+"component": 62,
+"component_150": 63
+},
+{
+"pair": 75,
+"weight": 1,
+"rated_1500": false,
+"component": 63,
+"component_150": 64
+},
+{
+"pair": 76,
+"weight": 4,
+"rated_1500": false,
+"component": 64,
+"component_150": 65
+},
+{
+"pair": 77,
+"weight": 3,
+"rated_1500": false,
+"component": 65,
+"component_150": 66
+},
+{
+"pair": 78,
+"weight": 1,
+"rated_1500": false,
+"component": 66,
+"component_150": 67
+},
+{
+"pair": 79,
+"weight": 4,
+"rated_1500": false,
+"component": 67,
+"component_150": 68
+},
+{
+"pair": 80,
+"weight": 5,
+"rated_1500": false,
+"component": 68,
+"component_150": 69
+},
+{
+"pair": 81,
+"weight": 5,
+"rated_1500": false,
+"component": 60,
+"component_150": 61
+},
+{
+"pair": 82,
+"weight": 1,
+"rated_1500": true,
+"component": 69,
+"component_150": 70
+},
+{
+"pair": 83,
+"weight": 1,
+"rated_1500": true,
+"component": 70,
+"component_150": 71
+},
+{
+"pair": 84,
+"weight": 2,
+"rated_1500": false,
+"component": 71,
+"component_150": 72
+},
+{
+"pair": 85,
+"weight": 1,
+"rated_1500": false,
+"component": 72,
+"component_150": 73
+},
+{
+"pair": 86,
+"weight": 12,
+"rated_1500": true,
+"component": 73,
+"component_150": 74
+},
+{
+"pair": 87,
+"weight": 3,
+"rated_1500": false,
+"component": 74,
+"component_150": 75
+},
+{
+"pair": 88,
+"weight": 7,
+"rated_1500": true,
+"component": 75,
+"component_150": 76
+},
+{
+"pair": 89,
+"weight": 4,
+"rated_1500": false,
+"component": 76,
+"component_150": 77
+},
+{
+"pair": 90,
+"weight": 23,
+"rated_1500": false,
+"component": 77,
+"component_150": 78
+},
+{
+"pair": 91,
+"weight": 6,
+"rated_1500": false,
+"component": 78,
+"component_150": 79
+},
+{
+"pair": 92,
+"weight": 7,
+"rated_1500": false,
+"component": 79,
+"component_150": 80
+},
+{
+"pair": 93,
+"weight": 3,
+"rated_1500": true,
+"component": 80,
+"component_150": 81
+},
+{
+"pair": 94,
+"weight": 3,
+"rated_1500": false,
+"component": 81,
+"component_150": 82
+},
+{
+"pair": 95,
+"weight": 6,
+"rated_1500": false,
+"component": 82,
+"component_150": 83
+},
+{
+"pair": 96,
+"weight": 7,
+"rated_1500": false,
+"component": 83,
+"component_150": 84
+},
+{
+"pair": 97,
+"weight": 3,
+"rated_1500": false,
+"component": 74,
+"component_150": 75
+},
+{
+"pair": 98,
+"weight": 6,
+"rated_1500": true,
+"component": 9,
+"component_150": 9
+},
+{
+"pair": 99,
+"weight": 8,
+"rated_1500": true,
+"component": 27,
+"component_150": 53
+},
+{
+"pair": 100,
+"weight": 3,
+"rated_1500": false,
+"component": 84,
+"component_150": 85
+},
+{
+"pair": 101,
+"weight": 3,
+"rated_1500": true,
+"component": 85,
+"component_150": 86
+},
+{
+"pair": 102,
+"weight": 6,
+"rated_1500": true,
+"component": 86,
+"component_150": 87
+},
+{
+"pair": 103,
+"weight": 3,
+"rated_1500": true,
+"component": 70,
+"component_150": 71
+},
+{
+"pair": 104,
+"weight": 3,
+"rated_1500": false,
+"component": 87,
+"component_150": 88
+},
+{
+"pair": 105,
+"weight": 4,
+"rated_1500": false,
+"component": 21,
+"component_150": 21
+},
+{
+"pair": 106,
+"weight": 6,
+"rated_1500": false,
+"component": 88,
+"component_150": 89
+},
+{
+"pair": 107,
+"weight": 2,
+"rated_1500": false,
+"component": 89,
+"component_150": 90
+},
+{
+"pair": 108,
+"weight": 6,
+"rated_1500": true,
+"component": 19,
+"component_150": 19
+},
+{
+"pair": 109,
+"weight": 13,
+"rated_1500": true,
+"component": 90,
+"component_150": 91
+},
+{
+"pair": 110,
+"weight": 1,
+"rated_1500": false,
+"component": 60,
+"component_150": 61
+},
+{
+"pair": 111,
+"weight": 5,
+"rated_1500": false,
+"component": 91,
+"component_150": 92
+},
+{
+"pair": 112,
+"weight": 25,
+"rated_1500": false,
+"component": 92,
+"component_150": 93
+},
+{
+"pair": 113,
+"weight": 5,
+"rated_1500": false,
+"component": 93,
+"component_150": 94
+},
+{
+"pair": 114,
+"weight": 14,
+"rated_1500": true,
+"component": 61,
+"component_150": 95
+},
+{
+"pair": 115,
+"weight": 29,
+"rated_1500": true,
+"component": 94,
+"component_150": 96
+},
+{
+"pair": 116,
+"weight": 10,
+"rated_1500": false,
+"component": 95,
+"component_150": 97
+},
+{
+"pair": 117,
+"weight": 1,
+"rated_1500": true,
+"component": 96,
+"component_150": 98
+},
+{
+"pair": 118,
+"weight": 2,
+"rated_1500": false,
+"component": 97,
+"component_150": 99
+},
+{
+"pair": 119,
+"weight": 5,
+"rated_1500": false,
+"component": 1,
+"component_150": 1
+},
+{
+"pair": 120,
+"weight": 2,
+"rated_1500": false,
+"component": 98,
+"component_150": 100
+},
+{
+"pair": 121,
+"weight": 2,
+"rated_1500": false,
+"component": 77,
+"component_150": 101
+},
+{
+"pair": 122,
+"weight": 6,
+"rated_1500": true,
+"component": 96,
+"component_150": 98
+},
+{
+"pair": 123,
+"weight": 4,
+"rated_1500": false,
+"component": 99,
+"component_150": 102
+},
+{
+"pair": 124,
+"weight": 1,
+"rated_1500": false,
+"component": 100,
+"component_150": 103
+},
+{
+"pair": 125,
+"weight": 6,
+"rated_1500": false,
+"component": 101,
+"component_150": 104
+},
+{
+"pair": 126,
+"weight": 2,
+"rated_1500": true,
+"component": 19,
+"component_150": 19
+},
+{
+"pair": 127,
+"weight": 6,
+"rated_1500": true,
+"component": 102,
+"component_150": 105
+},
+{
+"pair": 128,
+"weight": 4,
+"rated_1500": false,
+"component": 103,
+"component_150": 106
+},
+{
+"pair": 129,
+"weight": 4,
+"rated_1500": true,
+"component": 104,
+"component_150": 107
+},
+{
+"pair": 130,
+"weight": 7,
+"rated_1500": true,
+"component": 105,
+"component_150": 108
+},
+{
+"pair": 131,
+"weight": 11,
+"rated_1500": false,
+"component": 106,
+"component_150": 109
+},
+{
+"pair": 132,
+"weight": 7,
+"rated_1500": true,
+"component": 107,
+"component_150": 110
+},
+{
+"pair": 133,
+"weight": 6,
+"rated_1500": true,
+"component": 61,
+"component_150": 62
+},
+{
+"pair": 134,
+"weight": 4,
+"rated_1500": true,
+"component": 98,
+"component_150": 100
+},
+{
+"pair": 135,
+"weight": 2,
+"rated_1500": false,
+"component": 63,
+"component_150": 64
+},
+{
+"pair": 136,
+"weight": 7,
+"rated_1500": true,
+"component": 70,
+"component_150": 71
+},
+{
+"pair": 137,
+"weight": 2,
+"rated_1500": false,
+"component": 31,
+"component_150": 31
+},
+{
+"pair": 138,
+"weight": 1,
+"rated_1500": false,
+"component": 108,
+"component_150": 111
+},
+{
+"pair": 139,
+"weight": 2,
+"rated_1500": true,
+"component": 109,
+"component_150": 112
+},
+{
+"pair": 140,
+"weight": 6,
+"rated_1500": true,
+"component": 110,
+"component_150": 113
+},
+{
+"pair": 141,
+"weight": 3,
+"rated_1500": false,
+"component": 77,
+"component_150": 101
+},
+{
+"pair": 142,
+"weight": 2,
+"rated_1500": false,
+"component": 111,
+"component_150": 114
+},
+{
+"pair": 143,
+"weight": 1,
+"rated_1500": false,
+"component": 112,
+"component_150": 115
+},
+{
+"pair": 144,
+"weight": 2,
+"rated_1500": false,
+"component": 47,
+"component_150": 47
+},
+{
+"pair": 145,
+"weight": 1,
+"rated_1500": true,
+"component": 79,
+"component_150": 80
+},
+{
+"pair": 146,
+"weight": 1,
+"rated_1500": true,
+"component": 44,
+"component_150": 44
+},
+{
+"pair": 147,
+"weight": 1,
+"rated_1500": false,
+"component": 113,
+"component_150": 116
+},
+{
+"pair": 148,
+"weight": 6,
+"rated_1500": false,
+"component": 114,
+"component_150": 117
+},
+{
+"pair": 149,
+"weight": 2,
+"rated_1500": false,
+"component": 115,
+"component_150": 118
+},
+{
+"pair": 150,
+"weight": 1,
+"rated_1500": false,
+"component": 116
+},
+{
+"pair": 151,
+"weight": 2,
+"rated_1500": true,
+"component": 1
+},
+{
+"pair": 152,
+"weight": 3,
+"rated_1500": true,
+"component": 115
+},
+{
+"pair": 153,
+"weight": 3,
+"rated_1500": true,
+"component": 117
+},
+{
+"pair": 154,
+"weight": 3,
+"rated_1500": false,
+"component": 118
+},
+{
+"pair": 155,
+"weight": 1,
+"rated_1500": false,
+"component": 119
+},
+{
+"pair": 156,
+"weight": 2,
+"rated_1500": false,
+"component": 120
+},
+{
+"pair": 157,
+"weight": 7,
+"rated_1500": true,
+"component": 29
+},
+{
+"pair": 158,
+"weight": 3,
+"rated_1500": false,
+"component": 121
+},
+{
+"pair": 159,
+"weight": 4,
+"rated_1500": false,
+"component": 89
+},
+{
+"pair": 160,
+"weight": 4,
+"rated_1500": false,
+"component": 122
+},
+{
+"pair": 161,
+"weight": 6,
+"rated_1500": false,
+"component": 77
+},
+{
+"pair": 162,
+"weight": 1,
+"rated_1500": true,
+"component": 123
+},
+{
+"pair": 163,
+"weight": 2,
+"rated_1500": false,
+"component": 124
+},
+{
+"pair": 164,
+"weight": 3,
+"rated_1500": false,
+"component": 46
+},
+{
+"pair": 165,
+"weight": 3,
+"rated_1500": false,
+"component": 125
+},
+{
+"pair": 166,
+"weight": 2,
+"rated_1500": false,
+"component": 126
+},
+{
+"pair": 167,
+"weight": 1,
+"rated_1500": true,
+"component": 127
+},
+{
+"pair": 168,
+"weight": 4,
+"rated_1500": true,
+"component": 128
+},
+{
+"pair": 169,
+"weight": 8,
+"rated_1500": true,
+"component": 98
+},
+{
+"pair": 170,
+"weight": 2,
+"rated_1500": false,
+"component": 129
+},
+{
+"pair": 171,
+"weight": 4,
+"rated_1500": false,
+"component": 130
+},
+{
+"pair": 172,
+"weight": 1,
+"rated_1500": false,
+"component": 60
+},
+{
+"pair": 173,
+"weight": 5,
+"rated_1500": false,
+"component": 131
+},
+{
+"pair": 174,
+"weight": 6,
+"rated_1500": false,
+"component": 132
+},
+{
+"pair": 175,
+"weight": 6,
+"rated_1500": true,
+"component": 133
+},
+{
+"pair": 176,
+"weight": 2,
+"rated_1500": true,
+"component": 134
+},
+{
+"pair": 177,
+"weight": 1,
+"rated_1500": false,
+"component": 135
+},
+{
+"pair": 178,
+"weight": 2,
+"rated_1500": false,
+"component": 31
+},
+{
+"pair": 179,
+"weight": 3,
+"rated_1500": false,
+"component": 136
+},
+{
+"pair": 180,
+"weight": 7,
+"rated_1500": true,
+"component": 137
+},
+{
+"pair": 181,
+"weight": 3,
+"rated_1500": true,
+"component": 138
+},
+{
+"pair": 182,
+"weight": 5,
+"rated_1500": true,
+"component": 139
+},
+{
+"pair": 183,
+"weight": 9,
+"rated_1500": true,
+"component": 10
+},
+{
+"pair": 184,
+"weight": 4,
+"rated_1500": false,
+"component": 82
+},
+{
+"pair": 185,
+"weight": 10,
+"rated_1500": true,
+"component": 140
+},
+{
+"pair": 186,
+"weight": 6,
+"rated_1500": false,
+"component": 29
+},
+{
+"pair": 187,
+"weight": 6,
+"rated_1500": true,
+"component": 141
+},
+{
+"pair": 188,
+"weight": 14,
+"rated_1500": true,
+"component": 142
+},
+{
+"pair": 189,
+"weight": 2,
+"rated_1500": false,
+"component": 77
+},
+{
+"pair": 190,
+"weight": 1,
+"rated_1500": false,
+"component": 143
+},
+{
+"pair": 191,
+"weight": 8,
+"rated_1500": true,
+"component": 75
+},
+{
+"pair": 192,
+"weight": 4,
+"rated_1500": false,
+"component": 144
+},
+{
+"pair": 193,
+"weight": 1,
+"rated_1500": false,
+"component": 145
+},
+{
+"pair": 194,
+"weight": 1,
+"rated_1500": false,
+"component": 146
+},
+{
+"pair": 195,
+"weight": 1,
+"rated_1500": false,
+"component": 59
+},
+{
+"pair": 196,
+"weight": 6,
+"rated_1500": true,
+"component": 147
+},
+{
+"pair": 197,
+"weight": 4,
+"rated_1500": true,
+"component": 61
+},
+{
+"pair": 198,
+"weight": 3,
+"rated_1500": false,
+"component": 65
+},
+{
+"pair": 199,
+"weight": 4,
+"rated_1500": false,
+"component": 23
+},
+{
+"pair": 200,
+"weight": 9,
+"rated_1500": false,
+"component": 148
+},
+{
+"pair": 201,
+"weight": 1,
+"rated_1500": false,
+"component": 66
+},
+{
+"pair": 202,
+"weight": 1,
+"rated_1500": true,
+"component": 141
+},
+{
+"pair": 203,
+"weight": 1,
+"rated_1500": true,
+"component": 149
+},
+{
+"pair": 204,
+"weight": 3,
+"rated_1500": true,
+"component": 56
+},
+{
+"pair": 205,
+"weight": 2,
+"rated_1500": true,
+"component": 150
+},
+{
+"pair": 206,
+"weight": 2,
+"rated_1500": false,
+"component": 151
+},
+{
+"pair": 207,
+"weight": 1,
+"rated_1500": false,
+"component": 152
+},
+{
+"pair": 208,
+"weight": 5,
+"rated_1500": true,
+"component": 153
+},
+{
+"pair": 209,
+"weight": 5,
+"rated_1500": true,
+"component": 53
+},
+{
+"pair": 210,
+"weight": 3,
+"rated_1500": false,
+"component": 154
+},
+{
+"pair": 211,
+"weight": 2,
+"rated_1500": false,
+"component": 155
+},
+{
+"pair": 212,
+"weight": 4,
+"rated_1500": false,
+"component": 156
+},
+{
+"pair": 213,
+"weight": 1,
+"rated_1500": true,
+"component": 155
+},
+{
+"pair": 214,
+"weight": 3,
+"rated_1500": true,
+"component": 26
+},
+{
+"pair": 215,
+"weight": 1,
+"rated_1500": true,
+"component": 157
+},
+{
+"pair": 216,
+"weight": 2,
+"rated_1500": false,
+"component": 19
+},
+{
+"pair": 217,
+"weight": 7,
+"rated_1500": false,
+"component": 158
+},
+{
+"pair": 218,
+"weight": 6,
+"rated_1500": false,
+"component": 59
+},
+{
+"pair": 219,
+"weight": 3,
+"rated_1500": true,
+"component": 18
+},
+{
+"pair": 220,
+"weight": 2,
+"rated_1500": false,
+"component": 159
+},
+{
+"pair": 221,
+"weight": 2,
+"rated_1500": true,
+"component": 160
+},
+{
+"pair": 222,
+"weight": 5,
+"rated_1500": false,
+"component": 161
+},
+{
+"pair": 223,
+"weight": 1,
+"rated_1500": false,
+"component": 29
+},
+{
+"pair": 224,
+"weight": 2,
+"rated_1500": false,
+"component": 162
+},
+{
+"pair": 225,
+"weight": 3,
+"rated_1500": false,
+"component": 117
+},
+{
+"pair": 226,
+"weight": 4,
+"rated_1500": true,
+"component": 44
+},
+{
+"pair": 227,
+"weight": 4,
+"rated_1500": false,
+"component": 163
+},
+{
+"pair": 228,
+"weight": 1,
+"rated_1500": true,
+"component": 67
+},
+{
+"pair": 229,
+"weight": 2,
+"rated_1500": false,
+"component": 164
+},
+{
+"pair": 230,
+"weight": 1,
+"rated_1500": false,
+"component": 165
+},
+{
+"pair": 231,
+"weight": 5,
+"rated_1500": true,
+"component": 166
+},
+{
+"pair": 232,
+"weight": 3,
+"rated_1500": false,
+"component": 167
+},
+{
+"pair": 233,
+"weight": 2,
+"rated_1500": true,
+"component": 168
+},
+{
+"pair": 234,
+"weight": 8,
+"rated_1500": false,
+"component": 19
+},
+{
+"pair": 235,
+"weight": 3,
+"rated_1500": true,
+"component": 124
+},
+{
+"pair": 236,
+"weight": 2,
+"rated_1500": false,
+"component": 169
+},
+{
+"pair": 237,
+"weight": 2,
+"rated_1500": false,
+"component": 170
+},
+{
+"pair": 238,
+"weight": 2,
+"rated_1500": false,
+"component": 95
+},
+{
+"pair": 239,
+"weight": 3,
+"rated_1500": false,
+"component": 95
+},
+{
+"pair": 240,
+"weight": 4,
+"rated_1500": false,
+"component": 171
+},
+{
+"pair": 241,
+"weight": 1,
+"rated_1500": false,
+"component": 72
+},
+{
+"pair": 242,
+"weight": 2,
+"rated_1500": false,
+"component": 89
+},
+{
+"pair": 243,
+"weight": 5,
+"rated_1500": false,
+"component": 172
+},
+{
+"pair": 244,
+"weight": 1,
+"rated_1500": false,
+"component": 11
+},
+{
+"pair": 245,
+"weight": 4,
+"rated_1500": true,
+"component": 54
+},
+{
+"pair": 246,
+"weight": 2,
+"rated_1500": true,
+"component": 126
+},
+{
+"pair": 247,
+"weight": 2,
+"rated_1500": false,
+"component": 21
+},
+{
+"pair": 248,
+"weight": 1,
+"rated_1500": true,
+"component": 67
+},
+{
+"pair": 249,
+"weight": 4,
+"rated_1500": false,
+"component": 77
+},
+{
+"pair": 250,
+"weight": 1,
+"rated_1500": true,
+"component": 83
+},
+{
+"pair": 251,
+"weight": 7,
+"rated_1500": true,
+"component": 19
+},
+{
+"pair": 252,
+"weight": 2,
+"rated_1500": true,
+"component": 110
+},
+{
+"pair": 253,
+"weight": 5,
+"rated_1500": true,
+"component": 68
+},
+{
+"pair": 254,
+"weight": 4,
+"rated_1500": true,
+"component": 173
+},
+{
+"pair": 255,
+"weight": 1,
+"rated_1500": false,
+"component": 95
+},
+{
+"pair": 256,
+"weight": 4,
+"rated_1500": false,
+"component": 174
+},
+{
+"pair": 257,
+"weight": 2,
+"rated_1500": false,
+"component": 175
+},
+{
+"pair": 258,
+"weight": 3,
+"rated_1500": false,
+"component": 176
+},
+{
+"pair": 259,
+"weight": 3,
+"rated_1500": false,
+"component": 177
+},
+{
+"pair": 260,
+"weight": 3,
+"rated_1500": false,
+"component": 178
+},
+{
+"pair": 261,
+"weight": 4,
+"rated_1500": false,
+"component": 156
+},
+{
+"pair": 262,
+"weight": 3,
+"rated_1500": false,
+"component": 179
+},
+{
+"pair": 263,
+"weight": 6,
+"rated_1500": false,
+"component": 180
+},
+{
+"pair": 264,
+"weight": 3,
+"rated_1500": false,
+"component": 181
+},
+{
+"pair": 265,
+"weight": 9,
+"rated_1500": true,
+"component": 36
+},
+{
+"pair": 266,
+"weight": 5,
+"rated_1500": true,
+"component": 146
+},
+{
+"pair": 267,
+"weight": 2,
+"rated_1500": false,
+"component": 98
+},
+{
+"pair": 268,
+"weight": 2,
+"rated_1500": false,
+"component": 61
+},
+{
+"pair": 269,
+"weight": 2,
+"rated_1500": true,
+"component": 182
+},
+{
+"pair": 270,
+"weight": 1,
+"rated_1500": false,
+"component": 183
+},
+{
+"pair": 271,
+"weight": 5,
+"rated_1500": false,
+"component": 93
+},
+{
+"pair": 272,
+"weight": 2,
+"rated_1500": false,
+"component": 61
+},
+{
+"pair": 273,
+"weight": 1,
+"rated_1500": false,
+"component": 3
+},
+{
+"pair": 274,
+"weight": 1,
+"rated_1500": false,
+"component": 184
+},
+{
+"pair": 275,
+"weight": 2,
+"rated_1500": true,
+"component": 115
+},
+{
+"pair": 276,
+"weight": 4,
+"rated_1500": true,
+"component": 27
+},
+{
+"pair": 277,
+"weight": 2,
+"rated_1500": false,
+"component": 29
+},
+{
+"pair": 278,
+"weight": 3,
+"rated_1500": false,
+"component": 185
+},
+{
+"pair": 279,
+"weight": 1,
+"rated_1500": false,
+"component": 186
+},
+{
+"pair": 280,
+"weight": 3,
+"rated_1500": false,
+"component": 114
+},
+{
+"pair": 281,
+"weight": 1,
+"rated_1500": false,
+"component": 44
+},
+{
+"pair": 282,
+"weight": 1,
+"rated_1500": true,
+"component": 185
+},
+{
+"pair": 283,
+"weight": 3,
+"rated_1500": false,
+"component": 4
+},
+{
+"pair": 284,
+"weight": 1,
+"rated_1500": true,
+"component": 41
+},
+{
+"pair": 285,
+"weight": 1,
+"rated_1500": false,
+"component": 187
+},
+{
+"pair": 286,
+"weight": 3,
+"rated_1500": false,
+"component": 26
+},
+{
+"pair": 287,
+"weight": 4,
+"rated_1500": false,
+"component": 188
+},
+{
+"pair": 288,
+"weight": 1,
+"rated_1500": true,
+"component": 189
+},
+{
+"pair": 289,
+"weight": 7,
+"rated_1500": true,
+"component": 108
+},
+{
+"pair": 290,
+"weight": 3,
+"rated_1500": true,
+"component": 27
+},
+{
+"pair": 291,
+"weight": 5,
+"rated_1500": false,
+"component": 190
+},
+{
+"pair": 292,
+"weight": 2,
+"rated_1500": false,
+"component": 59
+},
+{
+"pair": 293,
+"weight": 1,
+"rated_1500": false,
+"component": 191
+},
+{
+"pair": 294,
+"weight": 1,
+"rated_1500": false,
+"component": 184
+},
+{
+"pair": 295,
+"weight": 6,
+"rated_1500": false,
+"component": 192
+},
+{
+"pair": 296,
+"weight": 5,
+"rated_1500": false,
+"component": 193
+},
+{
+"pair": 297,
+"weight": 1,
+"rated_1500": false,
+"component": 110
+},
+{
+"pair": 298,
+"weight": 2,
+"rated_1500": true,
+"component": 194
+},
+{
+"pair": 299,
+"weight": 2,
+"rated_1500": true,
+"component": 52
+}
+]

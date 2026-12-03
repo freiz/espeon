@@ -1,0 +1,59 @@
+Ribombee @ Choice Scarf  
+Ability: Shield Dust  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Switcheroo  
+- Trick  
+- Bug Buzz  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Thunderbolt  
+- Calm Mind  
+- Thunderclap  
+- Draco Meteor  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Taunt  
+- Ice Spinner  
+- Stealth Rock  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 112 HP / 176 Atk / 4 Def / 216 Spe  
+Adamant Nature  
+- Poltergeist  
+- Swords Dance  
+- Bitter Blade  
+- Shadow Sneak  
+
+Gholdengo @ Grassy Seed  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Nasty Plot  
+- Hex  
+- Make It Rain  
+
+Darkrai @ Life Orb  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Sludge Bomb  
+- Dark Pulse  
+- Ice Beam

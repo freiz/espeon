@@ -1,0 +1,61 @@
+Glimmora (F) @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Mortal Spin  
+- Power Gem  
+- Earth Power  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Calm Mind  
+- Draining Kiss  
+- Psyshock  
+- Mystical Fire  
+
+Meowscarada (F) @ Heavy-Duty Boots  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Flower Trick  
+- Triple Axel  
+- U-turn  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Shiny: Yes  
+Tera Type: Fire  
+EVs: 252 Atk / 88 Def / 168 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Crunch  
+- Stone Edge  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 248 HP / 244 Def / 16 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Volt Switch  
+- Thunder Wave  
+- Roost  
+
+Kingambit (M) @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Kowtow Cleave  
+- Iron Head

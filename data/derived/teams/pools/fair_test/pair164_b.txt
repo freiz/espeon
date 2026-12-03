@@ -1,0 +1,59 @@
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 248 HP / 12 Def / 248 Spe  
+Timid Nature  
+- U-turn  
+- Earth Power  
+- Stone Edge  
+- Grass Knot  
+
+Cinderace @ Choice Band  
+Ability: Blaze  
+Tera Type: Flying  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- High Jump Kick  
+- U-turn  
+- Pyro Ball  
+- Sucker Punch  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Close Combat  
+- Knock Off  
+
+Heatran @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Magma Storm  
+- Stealth Rock  
+- Flash Cannon  
+- Earth Power  
+
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Dark  
+EVs: 252 HP / 128 Def / 128 SpD  
+Careful Nature  
+- Stealth Rock  
+- Earthquake  
+- Toxic  
+- Recover  
+
+Armarouge @ Weakness Policy  
+Ability: Weak Armor  
+Tera Type: Psychic  
+EVs: 200 HP / 252 SpA / 56 Spe  
+Modest Nature  
+- Armor Cannon  
+- Psychic Terrain  
+- Endure  
+- Energy Ball

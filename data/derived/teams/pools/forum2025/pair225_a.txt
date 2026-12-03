@@ -1,0 +1,63 @@
+Ribombee (F) @ Focus Sash  
+Ability: Shield Dust  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Sticky Web  
+- Struggle Bug  
+- Moonblast  
+- U-turn  
+
+Meowscarada (F) @ Heavy-Duty Boots  
+Ability: Protean  
+Shiny: Yes  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Flower Trick  
+- Knock Off  
+- Triple Axel  
+- U-turn  
+
+Kingambit (F) @ Leftovers  
+Ability: Supreme Overlord  
+Shiny: Yes  
+Tera Type: Flying  
+EVs: 56 HP / 252 Atk / 200 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Horn Leech  
+- Swords Dance  
+- Play Rough  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Fiery Dance  
+- Energy Ball  
+- Sludge Wave  
+- Substitute  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Vacuum Wave  
+- Calm Mind

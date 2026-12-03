@@ -1,0 +1,1042 @@
+{
+ "_doc": "The paper's registered runs (paper repository experiments.md; issues #68-#77, #94-#100) in queue order, for scripts/paper/paper_queue.py. The queue re-reads this file before each run: a run with a non-null 'hold' is skipped until the hold is removed (the reason says what is to be decided). 'env' is added to 'common' (+ 'gpu' for the batched bots); a null value unsets a variable. Every ALPHA_* of the queue's own environment is dropped first. The lead (registry 'The lead (team preview)', 2026-11-13): outside-agent runs (C1-C4, E2) search it at the move budget (ALPHA_LEAD_SEARCH_MS); the GPU analysis runs (C5-C8, E3, E4, E5) use the rule's lead on both sides (no ALPHA_LEAD_SEARCH_MS_A/B); the resolved settings per lane are in <log>.players.jsonl (lead_ms). Replicates (registry 2026-11-14): '<id>-r<i>' = run <id> again on the same pairs with fresh randomness; pooled by scripts/paper/paper_results.py --group. Order (registry 2026-11-14, the review of the whole plan): one replicate each of C5, C7, C8, C9, C6 (the shared-code smoke), C2, C1, C3, C4 (the strength; they gate arXiv v1), C10 (E4-leaf) and its replicate, the remaining replicates and C11, then the exploratory runs, E13 and E14 last. Dropped first if time runs short: the exploratory runs from the end, then C11-r2, then the fourth replicates.",
+ "common": {
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "PYTHONHASHSEED": "0"
+ },
+ "gpu": {
+  "_why": "the batched bots read the moves-left term per side only (eval.bots: ALPHA_ML_A / _B; ALPHA_ML is the CPU search's): without these the reference's moves-left term is off on the GPU",
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_SEARCH_ITERATIONS": "1600"
+ },
+ "runs": [
+  {
+   "id": "C5",
+   "issue": 72,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "p_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_POLICY_WORLDS_B": "32",
+    "ALPHA_POLICY_TAU_B": "0"
+   },
+   "hold": null
+  },
+  {
+   "id": "C7",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "sets"
+   },
+   "hold": null
+  },
+  {
+   "id": "C8",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "moves"
+   },
+   "hold": null
+  },
+  {
+   "id": "C9",
+   "issue": 79,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_MODEL_B": "data/train/v75/runs/v6arch-pp-v75"
+   },
+   "hold": null
+  },
+  {
+   "id": "C6",
+   "issue": 73,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32"
+   },
+   "hold": null
+  },
+  {
+   "id": "C2",
+   "issue": 69,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: Kakuna on the real flash_attn (prebuilt flash_attn 2.8.3+cu130torch2.14 cp310, mjun0812/flash-attention-prebuild-wheels v0.10.0, sha256 df988d42...; --attention flash: Metamon's evaluate_seq.py asserts it, no stand-in); flash vs the stand-in on 121 decisions of 4 games: max |dp| 0.0071, mean 0.00017, argmax the same in all"
+  },
+  {
+   "id": "C1",
+   "issue": 68,
+   "kind": "foulplay",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--ports",
+    "8000",
+    "8001",
+    "--search-ms",
+    "1000",
+    "--parallelism",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000"
+   },
+   "hold": "registry 2026-11-14 morning (#68): once the pool exists, every species in it is checked against Foul Play's frozen 2026-10 statistics; pairs with a species absent from them are excluded from the primary estimate and reported separately (scripts/paper/paper_results.py --exclude-pairs); release once the check has run and its list is filed (a released hold does not trip the code guard)",
+   "_note": "the user, 2026-11-13: Foul Play's statistics 2026-10 (gen9ou-0 chaos; cache refreshed with setup_foul_play.py cache, sha256 b077ff17...; the smoke game that crashed on 2026-09's, C1 pair 0 on fair_nov2000, replayed: both games natural)"
+  },
+  {
+   "id": "C3",
+   "issue": 70,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--ports",
+    "8000",
+    "8001",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "7000",
+    "ALPHA_SEARCH_MIN_MS": "3000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "7000"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: Kakuna on the real flash_attn (prebuilt flash_attn 2.8.3+cu130torch2.14 cp310, mjun0812/flash-attention-prebuild-wheels v0.10.0, sha256 df988d42...; --attention flash: Metamon's evaluate_seq.py asserts it, no stand-in); flash vs the stand-in on 121 decisions of 4 games: max |dp| 0.0071, mean 0.00017, argmax the same in all"
+  },
+  {
+   "id": "C4",
+   "issue": 71,
+   "kind": "foulplay",
+   "pairs": 150,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--ports",
+    "8000",
+    "8001",
+    "--search-ms",
+    "7000",
+    "--parallelism",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "7000",
+    "ALPHA_SEARCH_MIN_MS": "3000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "7000"
+   },
+   "hold": "registry 2026-11-14 morning (#68): once the pool exists, every species in it is checked against Foul Play's frozen 2026-10 statistics; pairs with a species absent from them are excluded from the primary estimate and reported separately (scripts/paper/paper_results.py --exclude-pairs); release once the check has run and its list is filed (a released hold does not trip the code guard)",
+   "_note": "the user, 2026-11-13: Foul Play's statistics 2026-10 (gen9ou-0 chaos; cache refreshed with setup_foul_play.py cache, sha256 b077ff17...; the smoke game that crashed on 2026-09's, C1 pair 0 on fair_nov2000, replayed: both games natural) | registry 2026-11-14 (the user): C4 in two pre-declared parts: pairs 0-149 here (v1 reports these 150); C4-ext completes the same log to 300 (v2 reports all 300 whatever the first part showed)"
+  },
+  {
+   "id": "E4-leaf",
+   "issue": 96,
+   "kind": "eval_pairs",
+   "pairs": 300,
+   "args": [
+    "s_ismcts",
+    "s_ismcts_ma",
+    "--procs",
+    "2",
+    "--lanes",
+    "1"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: the handcrafted leaf (A: s_ismcts) vs the network (B: s_ismcts_ma) at 1 s x 4 on both sides, the rule's lead on both"
+  },
+  {
+   "id": "E4-leaf-r2",
+   "issue": 96,
+   "kind": "eval_pairs",
+   "pairs": 300,
+   "args": [
+    "s_ismcts",
+    "s_ismcts_ma",
+    "--procs",
+    "2",
+    "--lanes",
+    "1"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 2 of C10 (runs as E4-leaf)"
+  },
+  {
+   "id": "C5-r2",
+   "issue": 72,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "p_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_POLICY_WORLDS_B": "32",
+    "ALPHA_POLICY_TAU_B": "0"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 2 of C5 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C7-r2",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "sets"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 4 of C7 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C8-r2",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "moves"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 4 of C8 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C9-r2",
+   "issue": 79,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_MODEL_B": "data/train/v75/runs/v6arch-pp-v75"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 4 of C9 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C6-r2",
+   "issue": 73,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 4 of C6 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C7-r3",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "sets"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 3 of 4 of C7 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C8-r3",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "moves"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 3 of 4 of C8 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C9-r3",
+   "issue": 79,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_MODEL_B": "data/train/v75/runs/v6arch-pp-v75"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 3 of 4 of C9 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C6-r3",
+   "issue": 73,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 3 of 4 of C6 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C7-r4",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "sets"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 4 of 4 of C7 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C8-r4",
+   "issue": 74,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "moves"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 4 of 4 of C8 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C9-r4",
+   "issue": 79,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_MODEL_B": "data/train/v75/runs/v6arch-pp-v75"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 4 of 4 of C9 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C6-r4",
+   "issue": 73,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 4 of 4 of C6 (the same pairs, fresh randomness)"
+  },
+  {
+   "id": "C11",
+   "issue": 94,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_ITERATIONS": "6400",
+    "ALPHA_DETERMINIZE_B": "32"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: C6 at 6,400 iterations; B = 32 trees x 200 (player.py share = iters // worlds)"
+  },
+  {
+   "id": "C11-r2",
+   "issue": 94,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_ITERATIONS": "6400",
+    "ALPHA_DETERMINIZE_B": "32"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: replicate 2 of 2 of C11"
+  },
+  {
+   "id": "C4-ext",
+   "issue": 71,
+   "kind": "foulplay",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--ports",
+    "8000",
+    "8001",
+    "--search-ms",
+    "7000",
+    "--parallelism",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "7000",
+    "ALPHA_SEARCH_MIN_MS": "3000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "7000"
+   },
+   "hold": "registry 2026-11-14: C4's second part (pairs 150-299, same log); released with C4's species hold (#68) and never before C4 is done",
+   "_note": "registry 2026-11-14 (the user): the pre-declared extension of C4 to 300 pairs, for v2; continues C4's log (paper_queue 'extends')",
+   "extends": "C4"
+  },
+  {
+   "id": "E15-kakuna",
+   "issue": 105,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000"
+   },
+   "pool": "data/derived/teams/pools/forum2025",
+   "hold": null,
+   "_note": "registry 2026-11-14 morning: E15, C2's settings on the forum teams (forum2025's first 300 pairs); read only as the difference-in-differences with E15-foulplay, C2 and C1"
+  },
+  {
+   "id": "E15-foulplay",
+   "issue": 105,
+   "kind": "foulplay",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--ports",
+    "8000",
+    "8001",
+    "--search-ms",
+    "1000",
+    "--parallelism",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000"
+   },
+   "pool": "data/derived/teams/pools/forum2025",
+   "hold": "registry 2026-11-14 morning (#68): forum2025, every species in it is checked against Foul Play's frozen 2026-10 statistics; pairs with a species absent from them are excluded from the primary estimate and reported separately (scripts/paper/paper_results.py --exclude-pairs); release once the check has run and its list is filed (a released hold does not trip the code guard)",
+   "_note": "registry 2026-11-14 morning: E15, C1's settings on the forum teams (forum2025's first 300 pairs); read only as the difference-in-differences with E15-kakuna, C2 and C1"
+  },
+  {
+   "id": "E2-metamon",
+   "issue": 75,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000",
+    "ALPHA_OPP_MIX_A": "0.5"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: Kakuna on the real flash_attn (prebuilt flash_attn 2.8.3+cu130torch2.14 cp310, mjun0812/flash-attention-prebuild-wheels v0.10.0, sha256 df988d42...; --attention flash: Metamon's evaluate_seq.py asserts it, no stand-in); flash vs the stand-in on 121 decisions of 4 games: max |dp| 0.0071, mean 0.00017, argmax the same in all"
+  },
+  {
+   "id": "E11-ref",
+   "issue": 97,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {},
+   "hold": null,
+   "_note": "registry 2026-11-14: E11's GPU block reference: EI-2's search at 1,600 iterations, the rule's lead, vs Kakuna",
+   "gpu": true
+  },
+  {
+   "id": "E11-pol",
+   "issue": 97,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "p_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_POLICY_WORLDS_A": "32",
+    "ALPHA_POLICY_TAU_A": "0"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: E11, the policy only (C5's B) vs Kakuna",
+   "gpu": true
+  },
+  {
+   "id": "E11-sl",
+   "issue": 97,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/v6arch-pp-v75"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: E11, SL + search (C9's B) vs Kakuna",
+   "gpu": true
+  },
+  {
+   "id": "E11-det",
+   "issue": 97,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_A": "32"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: E11, 32 determinized trees (C6's B) vs Kakuna",
+   "gpu": true
+  },
+  {
+   "id": "E11-leaf",
+   "issue": 97,
+   "kind": "metamon",
+   "pairs": 300,
+   "args": [
+    "s_ismcts",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "Kakuna",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: E11, the handcrafted leaf (C10's B) at 1 s x 4 vs Kakuna, read against C2 on the same pairs"
+  },
+  {
+   "id": "E12",
+   "issue": 98,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_ORACLE_A": "sets",
+    "ALPHA_SEARCH_ITERATIONS": "6400"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-14: C7 at 6,400 iterations (oracle vs reference, both 6,400), k=1"
+  },
+  {
+   "id": "E3-w32",
+   "issue": 76,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_BELIEF": null,
+    "ALPHA_BELIEF_A": "setmodel",
+    "ALPHA_WORLDS_A": "32",
+    "ALPHA_WORLDS_B": "32"
+   },
+   "hold": null,
+   "_note": "the play part; 'the belief' = B without the set model (no global ALPHA_BELIEF); the per-decision coverage records (true key moves in the worlds, their mass, root action changes) are an offline analysis of the replays, still to build"
+  },
+  {
+   "id": "E3-n4-6400",
+   "issue": 86,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_WORLDS_A": "4",
+    "ALPHA_SEARCH_ITERATIONS": "6400"
+   },
+   "hold": null,
+   "_note": "registry 2026-11-13 (E3 extended): 4 vs 32 worlds, 6,400 iterations on both sides"
+  },
+  {
+   "id": "E5",
+   "issue": 73,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "8"
+   },
+   "hold": null
+  },
+  {
+   "id": "E4-lcb",
+   "issue": 77,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4"
+   ],
+   "env": {
+    "ALPHA_LCB_A": "1",
+    "ALPHA_LCB_B": "0"
+   },
+   "hold": null,
+   "_lcb": "registry 2026-11-19: protocol v8's default is the most visited action; A pinned to LCB so that E4-lcb compares LCB with the most visited, as registered"
+  },
+  {
+   "id": "E4-lead",
+   "issue": 77,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4"
+   ],
+   "env": {
+    "ALPHA_LEAD_SEARCH_MS_A": "1000",
+    "ALPHA_SEARCH_THREADS": "4"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: A searches the lead 1 s on the CPU (4 threads, as C1's lead search), B the rule's lead"
+  },
+  {
+   "id": "E4-budget-400",
+   "issue": 77,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4"
+   ],
+   "env": {
+    "ALPHA_SEARCH_ITERATIONS_A": "400"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: each step (A) against the reference at 1,600 iterations (B); 25,600 on the first 100 pairs"
+  },
+  {
+   "id": "E4-budget-6400",
+   "issue": 77,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4"
+   ],
+   "env": {
+    "ALPHA_SEARCH_ITERATIONS_A": "6400"
+   },
+   "hold": null,
+   "_note": "the user, 2026-11-13: each step (A) against the reference at 1,600 iterations (B); 25,600 on the first 100 pairs"
+  },
+  {
+   "id": "E13",
+   "issue": 99,
+   "kind": "foulplay",
+   "pairs": 50,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "1",
+    "--ports",
+    "8000",
+    "--search-ms",
+    "7000",
+    "--parallelism",
+    "8",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "7000",
+    "ALPHA_SEARCH_MIN_MS": "3000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "7000"
+   },
+   "hold": "Foul Play's species check of C1 / C4 (#68); and a condition (the user, 2026-11-14): E13 runs only if C4's 150-pair 95% lower bound is below 60%; otherwise it is reported as registered and not run (condition not met). (Its one-pair smoke: done, v8 acceptance 20261120-0828.)",
+   "_note": "registry 2026-11-14: Foul Play 7 s x 8 (its author's advice) vs ours 7 s x 4, one lane, the first 50 pairs; 100 if C4 < 62% (a new tag)"
+  },
+  {
+   "id": "E14",
+   "issue": 100,
+   "kind": "outside",
+   "pairs": 300,
+   "args": [
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--port",
+    "8010",
+    "--agent",
+    "Kakuna",
+    "--attention",
+    "flash",
+    "--search-ms",
+    "1000",
+    "--parallelism",
+    "4"
+   ],
+   "env": {},
+   "hold": "Foul Play's species check (#68) as C1's. (Its one-pair smoke: done, v8 acceptance 20261120-0828.)",
+   "_note": "registry 2026-11-14 / 2026-11-19: Kakuna (A, C2's settings) vs Foul Play (B, C1's), 1 s, both seats, scored from the logging server's battle logs (eval.outside_pair); a calibration of the harness"
+  },
+  {
+   "id": "E16",
+   "issue": 106,
+   "kind": "metamon",
+   "pairs": 150,
+   "args": [
+    "s_ismcts_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "4",
+    "--ports",
+    "8000",
+    "8001",
+    "8002",
+    "8003",
+    "--agent",
+    "PastaMittens",
+    "--replays",
+    "--attention",
+    "flash"
+   ],
+   "env": {
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_LEAD_SEARCH_MS": "1000"
+   },
+   "hold": "needs v8: optional, v2 (registry 2026-11-14 morning); the ensemble's setup is unchecked (its registration in our Metamon wrapper, the member checkpoints, its inference cost, Gen 9 OU support), then a one-pair smoke",
+   "_note": "registry 2026-11-14 morning: E16, PastaMittens (Metamon's maintained Kakuna-family ensemble) at C2's settings, 150 pairs, exploratory"
+  }
+ ]
+}

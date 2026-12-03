@@ -1,0 +1,59 @@
+Pelipper @ Choice Scarf  
+Ability: Drizzle  
+Tera Type: Poison  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Surf  
+- Hydro Pump  
+- Fling  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Poison Jab  
+- Liquidation  
+- Close Combat  
+- Aqua Jet  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 64 HP / 28 Def / 252 SpA / 164 Spe  
+Modest Nature  
+- Thunderbolt  
+- Thunderclap  
+- Dragon Pulse  
+- Volt Switch  
+
+Golduck @ Life Orb  
+Ability: Swift Swim  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Nasty Plot  
+- Hydro Pump  
+- Ice Beam  
+- Psychic  
+
+Pawmot @ Leppa Berry  
+Ability: Iron Fist  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Revival Blessing  
+- Nuzzle  
+- Close Combat  
+- Ice Punch  
+
+Tentacruel @ Heavy-Duty Boots  
+Ability: Rain Dish  
+Tera Type: Flying  
+EVs: 252 Def / 252 SpD  
+Careful Nature  
+- Mirror Coat  
+- Flip Turn  
+- Toxic Spikes  
+- Sludge Bomb

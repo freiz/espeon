@@ -1,0 +1,59 @@
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Headlong Rush  
+- Ice Spinner  
+- Close Combat  
+
+Moltres @ Rocky Helmet  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 248 HP / 8 SpA / 252 SpD  
+Calm Nature  
+- Roost  
+- U-turn  
+- Flamethrower  
+- Will-O-Wisp  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Knock Off  
+- Iron Head  
+- Rapid Spin  
+
+Gholdengo @ Metal Coat  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 192 HP / 252 SpA / 64 Spe  
+Modest Nature  
+- Nasty Plot  
+- Recover  
+- Shadow Ball  
+- Thunder Wave  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Moonblast  
+- Freeze-Dry  
+- Nasty Plot  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 76 HP / 212 Atk / 208 Spe  
+Naughty Nature  
+- Aqua Cutter  
+- Flip Turn  
+- Ceaseless Edge  
+- Sacred Sword

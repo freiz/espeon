@@ -1,0 +1,59 @@
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Icicle Crash  
+- Ice Shard  
+- Triple Axel  
+
+Chesnaught @ Rocky Helmet  
+Ability: Bulletproof  
+Tera Type: Ghost  
+EVs: 252 HP / 220 Def / 36 Spe  
+Bold Nature  
+- Synthesis  
+- Spikes  
+- Leech Seed  
+- Knock Off  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 236 Def / 12 SpD / 16 Spe  
+Impish Nature  
+- Knock Off  
+- Facade  
+- U-turn  
+- Earthquake  
+
+Mandibuzz @ Heavy-Duty Boots  
+Ability: Overcoat  
+Tera Type: Poison  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- U-turn  
+- Defog  
+- Roost  
+- Foul Play  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+- Thunder Wave  
+- Toxic  
+- Future Sight  
+- Sludge Bomb  
+
+Empoleon @ Heavy-Duty Boots  
+Ability: Competitive  
+Tera Type: Fairy  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Stealth Rock  
+- Ice Beam  
+- Grass Knot  
+- Flash Cannon

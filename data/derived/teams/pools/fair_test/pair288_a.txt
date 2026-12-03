@@ -1,0 +1,59 @@
+Hydrapple @ Leftovers  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 240 Def / 16 Spe  
+Bold Nature  
+- Nasty Plot  
+- Earth Power  
+- Leaf Storm  
+- Giga Drain  
+
+Meloetta @ Assault Vest  
+Ability: Serene Grace  
+Tera Type: Dark  
+EVs: 112 HP / 252 SpA / 144 Spe  
+Modest Nature  
+- Trick  
+- Psychic  
+- Knock Off  
+- Psyshock  
+
+Quagsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Protect  
+- Toxic  
+- Earthquake  
+- Whirlpool  
+
+Toxapex @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 248 HP / 132 Def / 120 SpD / 8 Spe  
+Bold Nature  
+- Infestation  
+- Baneful Bunker  
+- Toxic  
+- Recover  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Levitate  
+Tera Type: Fire  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Will-O-Wisp  
+- Pain Split  
+- Taunt  
+- Explosion  
+
+Reuniclus @ Choice Specs  
+Ability: Magic Guard  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA  
+Modest Nature  
+- Psychic Noise  
+- Knock Off  
+- Focus Blast  
+- Energy Ball

@@ -1,0 +1,59 @@
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 20 HP / 252 Def / 236 SpD  
+Calm Nature  
+- Calm Mind  
+- Seismic Toss  
+- Soft-Boiled  
+- Heal Bell  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 248 HP / 8 Def / 252 SpD  
+Relaxed Nature  
+- Protect  
+- Flip Turn  
+- Healing Wish  
+- Wish  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Knock Off  
+- Swords Dance  
+- Toxic  
+
+Skarmory @ Heavy-Duty Boots  
+Ability: Sturdy  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+- Stealth Rock  
+- Body Press  
+- Spikes  
+- Brave Bird  
+
+Kingambit @ Black Glasses  
+Ability: Pressure  
+Tera Type: Bug  
+EVs: 244 HP / 252 Atk / 12 Spe  
+Adamant Nature  
+- Protect  
+- Poison Jab  
+- Sucker Punch  
+- Swords Dance  
+
+Venusaur @ Focus Sash  
+Ability: Chlorophyll  
+Tera Type: Fire  
+EVs: 196 HP / 252 SpA / 60 Spe  
+Modest Nature  
+- Toxic  
+- Synthesis  
+- Earth Power  
+- Earthquake

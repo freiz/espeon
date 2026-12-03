@@ -1,0 +1,59 @@
+Zamazenta @ Expert Belt  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 24 HP / 96 Atk / 136 Def / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Heavy Slam  
+- Iron Defense  
+- Close Combat  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Ruination  
+- Protect  
+- Sleep Talk  
+- Whirlwind  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Fire  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Timid Nature  
+- Bleakwind Storm  
+- U-turn  
+- Icy Wind  
+- Grass Knot  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Earthquake  
+- Knock Off  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Extreme Speed  
+- Fire Punch  
+- Roost  
+- Dragon Dance  
+
+Gholdengo @ Shuca Berry  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Trick  
+- Make It Rain  
+- Recover

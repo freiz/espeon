@@ -1,0 +1,59 @@
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Fire  
+EVs: 248 HP / 216 Def / 44 Spe  
+Impish Nature  
+- Stealth Rock  
+- Dragon Tail  
+- Spikes  
+- Fire Fang  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Sucker Punch  
+- Aqua Jet  
+- Razor Shell  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Calm Mind  
+- Shadow Ball  
+- Strength Sap  
+- Matcha Gotcha  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- U-turn  
+- Hex  
+- Thunder Wave  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- U-turn  
+- Protect  
+- Roost  
+- Brave Bird  
+
+Excadrill @ Choice Band  
+Ability: Mold Breaker  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Rapid Spin  
+- Earthquake  
+- Rock Slide

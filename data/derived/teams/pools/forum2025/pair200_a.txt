@@ -1,0 +1,62 @@
+Samurott-Hisui (F) @ Covert Cloak  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 248 HP / 176 Atk / 84 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Swords Dance  
+- Aqua Cutter  
+- Aqua Jet  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 64 SpD / 192 Spe  
+Adamant Nature  
+- Knock Off  
+- Earthquake  
+- Ice Spinner  
+- Rapid Spin  
+
+Alomomola (F) @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 4 Atk / 252 Def / 252 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Scald  
+- Flip Turn  
+- Wish  
+- Protect  
+
+Duraludon (F) @ Rocky Helmet  
+Ability: Light Metal  
+Tera Type: Fighting  
+EVs: 248 HP / 208 Def / 52 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Body Press  
+- Foul Play  
+- Draco Meteor  
+
+Dragapult (F) @ Air Balloon  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 60 Atk / 196 SpA / 252 Spe  
+Naive Nature  
+- Will-O-Wisp  
+- Hex  
+- Thunder Wave  
+- Dragon Darts  
+
+Iron Crown @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 20 Atk  
+- Tachyon Cutter  
+- Psyshock  
+- Volt Switch  
+- Focus Blast

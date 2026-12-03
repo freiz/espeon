@@ -1,0 +1,59 @@
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Leech Life  
+- First Impression  
+- Knock Off  
+- Sucker Punch  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Freeze-Dry  
+- Earth Power  
+- Ice Beam  
+- Dragon Dance  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Water  
+EVs: 248 HP / 244 Def / 16 Spe  
+Bold Nature  
+- Volt Switch  
+- Roost  
+- Thunderbolt  
+- Hurricane  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Heavy Slam  
+- Iron Defense  
+- Substitute  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 52 HP / 252 Atk / 204 Spe  
+Adamant Nature  
+- Earthquake  
+- Smart Strike  
+- Ice Spinner  
+- Rapid Spin  
+
+Cinderace @ Choice Band  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 148 HP / 252 Atk / 108 Spe  
+Adamant Nature  
+- U-turn  
+- Sucker Punch  
+- Gunk Shot  
+- Pyro Ball

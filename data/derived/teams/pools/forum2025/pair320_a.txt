@@ -1,0 +1,61 @@
+Incineroar (M) @ Weakness Policy  
+Ability: Intimidate  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Power Trip  
+- Drain Punch  
+- Flame Charge  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Reflect  
+- Light Screen  
+- Spirit Break  
+- Parting Shot  
+
+Magnezone @ Leftovers  
+Ability: Magnet Pull  
+Tera Type: Fighting  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Thunderbolt  
+- Body Press  
+- Iron Defense  
+- Substitute  
+
+Tentacruel (M) @ Heavy-Duty Boots  
+Ability: Liquid Ooze  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Rapid Spin  
+- Knock Off  
+- Surf  
+- Sludge Bomb  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Poison  
+EVs: 252 HP / 180 Def / 76 SpA  
+Quiet Nature  
+- Psychic Noise  
+- Knock Off  
+- Drain Punch  
+- Gunk Shot  
+
+Corviknight (M) @ Rocky Helmet  
+Ability: Mirror Armor  
+Shiny: Yes  
+Tera Type: Fighting  
+EVs: 248 HP / 8 Atk / 252 SpD  
+Careful Nature  
+- Iron Defense  
+- Roost  
+- Body Press  
+- Brave Bird

@@ -1,0 +1,59 @@
+Sinistcha-Masterpiece @ Colbur Berry  
+Ability: Heatproof  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Strength Sap  
+- Matcha Gotcha  
+- Shadow Ball  
+- Calm Mind  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 248 HP / 84 Atk / 124 SpD / 52 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Flip Turn  
+- Sacred Sword  
+- Razor Shell  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Earthquake  
+- Earth Power  
+- Stealth Rock  
+
+Iron Valiant @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Knock Off  
+- Vacuum Wave  
+- Encore  
+- Thunder Wave  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 32 Def / 4 SpD / 220 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Earthquake  
+- Fire Punch  
+- Encore  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 248 HP / 176 Def / 72 SpA / 12 Spe  
+Modest Nature  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+- Nasty Plot

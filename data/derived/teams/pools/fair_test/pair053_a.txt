@@ -1,0 +1,59 @@
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stone Edge  
+- Earth Power  
+- U-turn  
+- Taunt  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Sacred Sword  
+- Razor Shell  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 212 HP / 252 Atk / 44 Spe  
+Adamant Nature  
+- Iron Head  
+- Low Kick  
+- Swords Dance  
+- Kowtow Cleave  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Substitute  
+- Fiery Dance  
+- Toxic Spikes  
+- Sludge Wave  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Acrobatics  
+- Dragon Claw  
+- Earthquake  
+
+Gholdengo @ Rocky Helmet  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Trick  
+- Hex  
+- Recover  
+- Make It Rain

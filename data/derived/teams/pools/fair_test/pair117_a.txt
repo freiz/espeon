@@ -1,0 +1,59 @@
+Cloyster @ Focus Sash  
+Ability: Skill Link  
+Tera Type: Ice  
+EVs: 48 HP / 252 Atk / 208 Spe  
+Adamant Nature  
+- Rock Blast  
+- Ice Shard  
+- Shell Smash  
+- Drill Run  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Ice  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Encore  
+- Blizzard  
+- Moonblast  
+
+Polteageist @ White Herb  
+Ability: Cursed Body  
+Tera Type: Fighting  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Shell Smash  
+- Stored Power  
+- Shadow Ball  
+- Strength Sap  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Swords Dance  
+- Horn Leech  
+- Encore  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Earthquake  
+- Iron Head  
+
+Dragonite @ Leftovers  
+Ability: Multiscale  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Dragon Tail  
+- Extreme Speed  
+- Earthquake  
+- Dragon Dance

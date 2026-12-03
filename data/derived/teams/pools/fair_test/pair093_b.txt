@@ -1,0 +1,59 @@
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 244 HP / 252 Atk / 12 Spe  
+Adamant Nature  
+- First Impression  
+- U-turn  
+- Knock Off  
+- Sucker Punch  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 152 HP / 104 SpA / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Shadow Ball  
+- Knock Off  
+- Trick  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Play Rough  
+- Wish  
+- Scald  
+
+Mandibuzz @ Rocky Helmet  
+Ability: Big Pecks  
+Tera Type: Fairy  
+EVs: 248 HP / 244 Def / 16 Spe  
+Bold Nature  
+- Foul Play  
+- Roost  
+- Defog  
+- Knock Off  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 160 HP / 4 Def / 92 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+- Close Combat  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Shadow Ball  
+- Hex  
+- Focus Blast

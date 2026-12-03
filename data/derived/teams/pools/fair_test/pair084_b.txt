@@ -1,0 +1,59 @@
+Gholdengo @ Rocky Helmet  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Trick  
+- Nasty Plot  
+- Shadow Ball  
+- Recover  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 224 HP / 252 Atk / 32 Spe  
+Adamant Nature  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+- Ice Spinner  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Roost  
+- U-turn  
+- Roar  
+- Air Slash  
+
+Zamazenta @ Assault Vest  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Stone Edge  
+- Heavy Slam  
+- Body Press  
+- Close Combat  
+
+Samurott-Hisui @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Aqua Cutter  
+- Aqua Jet  
+- Knock Off  
+- Sacred Sword  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Salt Cure  
+- Recover  
+- Protect  
+- Curse

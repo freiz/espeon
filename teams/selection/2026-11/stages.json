@@ -1,0 +1,268 @@
+{
+ "team_000": {
+  "screen1": "cut"
+ },
+ "team_001": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_002": {
+  "screen1": "cut"
+ },
+ "team_003": {
+  "screen1": "cut"
+ },
+ "team_004": {
+  "screen1": "cut"
+ },
+ "team_005": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_006": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_007": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_008": {
+  "screen1": "cut"
+ },
+ "team_009": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_010": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_011": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_012": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_013": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_014": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_015": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_016": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_017": {
+  "screen1": "cut"
+ },
+ "team_018": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_019": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_020": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_021": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_022": {
+  "screen1": "cut"
+ },
+ "team_023": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_024": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_025": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_026": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_027": {
+  "screen1": "cut"
+ },
+ "team_028": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_029": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_030": {
+  "screen1": "cut"
+ },
+ "team_031": {
+  "screen1": "cut"
+ },
+ "team_032": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_033": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_034": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_035": {
+  "screen1": "cut"
+ },
+ "team_036": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_037": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_038": {
+  "screen1": "cut"
+ },
+ "team_039": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_040": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_041": {
+  "screen1": "pass",
+  "screen2": "cut"
+ },
+ "team_042": {
+  "screen1": "pass",
+  "screen2": "pass",
+  "card": "in"
+ },
+ "team_001_1": {
+  "agents": "rejected by the critic"
+ },
+ "team_001_2": {
+  "agents": "rejected by the critic"
+ },
+ "team_007_1": {
+  "agents": "accepted",
+  "vtest": "pass (target +10%, general +10%)",
+  "card": "in"
+ },
+ "team_018_1": {
+  "agents": "accepted",
+  "vtest": "fail (target -13%, general +2%)"
+ },
+ "team_021_1": {
+  "agents": "accepted",
+  "vtest": "pass (target +33%, general -8%)",
+  "card": "in"
+ },
+ "team_021_2": {
+  "agents": "accepted",
+  "vtest": "pass (target +7%, general +2%)",
+  "card": "in"
+ },
+ "team_009_1": {
+  "agents": "rejected by the critic"
+ },
+ "team_012_1": {
+  "agents": "rejected by the critic"
+ },
+ "team_012_2": {
+  "agents": "rejected by the critic"
+ },
+ "team_019_1": {
+  "agents": "accepted",
+  "vtest": "pass (target +10%, general -12%)"
+ },
+ "team_019_2": {
+  "agents": "accepted",
+  "vtest": "fail (target -13%, general -2%)"
+ },
+ "team_023_1": {
+  "agents": "accepted",
+  "vtest": "fail (target -4%, general -22%)"
+ },
+ "team_024_1": {
+  "agents": "rejected by the critic"
+ },
+ "team_024_2": {
+  "agents": "accepted",
+  "vtest": "pass (target +16%, general -10%)",
+  "card": "in"
+ },
+ "team_025_1": {
+  "agents": "accepted",
+  "vtest": "pass (target +24%, general +8%)",
+  "card": "in -- seed cut (67.1%) but the variant tested +24 / +8; kept by the user"
+ },
+ "team_026_1": {
+  "agents": "accepted",
+  "vtest": "fail (target -2%, general -2%)"
+ },
+ "team_028_1": {
+  "agents": "accepted",
+  "vtest": "pass (target +8%, general +0%)",
+  "card": "in"
+ },
+ "team_029_1": {
+  "agents": "accepted",
+  "vtest": "fail (target +0%, general -17%)"
+ },
+ "team_033_1": {
+  "agents": "rejected by the critic"
+ },
+ "team_036_1": {
+  "agents": "accepted",
+  "vtest": "pass (target +12%, general +13%)",
+  "card": "in -- seed cut (67.8%) but the variant tested +12 / +13; kept by the user"
+ },
+ "team_036_2": {
+  "agents": "accepted",
+  "vtest": "fail (target -12%, general +7%)"
+ },
+ "team_037_1": {
+  "agents": "rejected by the critic"
+ },
+ "team_037_2": {
+  "agents": "rejected by the critic"
+ },
+ "team_042_1": {
+  "agents": "rejected by the critic"
+ }
+}

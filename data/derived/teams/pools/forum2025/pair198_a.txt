@@ -1,0 +1,61 @@
+Darkrai @ Leftovers  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Dark Pulse  
+- Sludge Bomb  
+- Ice Beam  
+
+Toxtricity @ Throat Spray  
+Ability: Punk Rock  
+Tera Type: Normal  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Boomburst  
+- Shift Gear  
+- Overdrive  
+- Snarl  
+
+Forretress @ Leftovers  
+Ability: Sturdy  
+Tera Type: Bug  
+EVs: 128 HP / 128 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Light Screen  
+- Toxic Spikes  
+- Spikes  
+- Stealth Rock  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 60 Atk / 196 SpA / 252 Spe  
+Naive Nature  
+- Dragon Darts  
+- Hex  
+- Will-O-Wisp  
+- U-turn  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Mortal Spin  
+- Power Gem  
+- Earth Power  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Brave Bird  
+- Defog  
+- U-turn  
+- Roost

@@ -1,0 +1,59 @@
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 204 Atk / 52 SpD / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Ice Spinner  
+- Headlong Rush  
+- Knock Off  
+
+Scream Tail @ Mental Herb  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Rash Nature  
+- Bulk Up  
+- Light Screen  
+- Wish  
+- Psychic Noise  
+
+Corviknight @ Eject Button  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Defog  
+- Drill Peck  
+- Roost  
+- Bulk Up  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 220 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Earthquake  
+- Acrobatics  
+- Knock Off  
+
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 104 HP / 252 SpA / 152 SpD  
+Quiet Nature  
+- Stealth Rock  
+- Burning Jealousy  
+- Rapid Spin  
+- Eruption  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Flip Turn  
+- Weather Ball  
+- Hydro Steam  
+- Dragon Pulse

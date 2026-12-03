@@ -1,0 +1,59 @@
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Volt Switch  
+- Earthquake  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- U-turn  
+- Roost  
+- Iron Defense  
+- Brave Bird  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 216 HP / 72 Atk / 12 Def / 144 SpD / 64 Spe  
+Adamant Nature  
+- Razor Shell  
+- Knock Off  
+- Aqua Cutter  
+- Sucker Punch  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Sludge Bomb  
+- Dark Pulse  
+- Focus Blast  
+
+Pecharunt @ Covert Cloak  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def  
+Relaxed Nature  
+- Parting Shot  
+- Malignant Chain  
+- Recover  
+- Foul Play  
+
+Alomomola @ Leftovers  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 12 HP / 244 Def / 252 SpD  
+Relaxed Nature  
+- Tickle  
+- Wish  
+- Mirror Coat  
+- Protect

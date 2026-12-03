@@ -1,0 +1,61 @@
+Hydreigon @ Choice Specs  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Dark Pulse  
+- Earth Power  
+- Flash Cannon  
+
+Iron Crown @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Volt Switch  
+- Psychic  
+- Focus Blast  
+- Tachyon Cutter  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Bitter Blade  
+- Shadow Sneak  
+- Swords Dance  
+- Poltergeist  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Swords Dance  
+- Encore  
+- Horn Leech  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Hurricane  
+- Thunder Wave  
+- Roost  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Knock Off  
+- Stealth Rock  
+- Earthquake

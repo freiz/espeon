@@ -1,0 +1,59 @@
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Stone Edge  
+- U-turn  
+- Earth Power  
+- Earthquake  
+
+Ceruledge @ Life Orb  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Poltergeist  
+- Bitter Blade  
+- Solar Blade  
+
+Slowking-Galar @ Shuca Berry  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 68 Def / 188 SpD  
+Sassy Nature  
+- Toxic  
+- Flamethrower  
+- Chilly Reception  
+- Thunder Wave  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 4 HP / 252 Atk / 252 SpA  
+Rash Nature  
+- Dragon Dance  
+- Low Kick  
+- Extreme Speed  
+- Roost  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 220 HP / 36 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- High Jump Kick  
+- U-turn  
+- Court Change  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Ice  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Crunch  
+- Body Press  
+- Stone Edge

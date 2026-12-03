@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Dragon  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Freeze-Dry  
+- Encore  
+- Aurora Veil  
+
+Cloyster @ White Herb  
+Ability: Skill Link  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Shell Smash  
+- Icicle Spear  
+- Rock Blast  
+- Drill Run  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 36 HP / 220 Atk / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Knock Off  
+- Acrobatics  
+- Substitute  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Recover  
+- Nasty Plot  
+- Hex  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Earthquake  
+- Ice Spinner  
+
+Latias @ Electric Seed  
+Ability: Levitate  
+Tera Type: Fighting  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Agility  
+- Stored Power  
+- Aura Sphere

@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Crunch  
+- Earthquake  
+- Dragon Dance  
+
+Iron Crown @ Weakness Policy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Agility  
+- Calm Mind  
+- Focus Blast  
+- Substitute  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Ground  
+EVs: 248 HP / 184 Def / 76 SpD  
+Impish Nature  
+- Trailblaze  
+- Facade  
+- Fire Punch  
+- Headlong Rush  
+
+Maushold @ Wide Lens  
+Ability: Technician  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Population Bomb  
+- Bite  
+- Tidy Up  
+- Encore  
+
+Enamorus @ Choice Scarf  
+Ability: Contrary  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Superpower  
+- Mystical Fire  
+- Earth Power  
+- Draining Kiss  
+
+Blaziken @ White Herb  
+Ability: Speed Boost  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Close Combat  
+- Blaze Kick  
+- Protect

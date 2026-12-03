@@ -1,0 +1,59 @@
+Glimmora @ Air Balloon  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Stealth Rock  
+- Power Gem  
+- Reflect  
+
+Hippowdon @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Water  
+EVs: 248 HP / 4 Def / 252 SpD / 4 Spe  
+Careful Nature  
+- Stealth Rock  
+- Slack Off  
+- Body Press  
+- Earthquake  
+
+Quagsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Recover  
+- Avalanche  
+- Earthquake  
+- Haze  
+
+Excadrill @ Heavy-Duty Boots  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Rock Slide  
+- Earthquake  
+- Rapid Spin  
+- Iron Head  
+
+Mamoswine @ Heavy-Duty Boots  
+Ability: Thick Fat  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Lonely Nature  
+- Icicle Crash  
+- Ice Shard  
+- Earthquake  
+- Knock Off  
+
+Spiritomb @ Sticky Barb  
+Ability: Infiltrator  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Will-O-Wisp  
+- Hex  
+- Sucker Punch  
+- Toxic

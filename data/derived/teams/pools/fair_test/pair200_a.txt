@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Surf  
+- Hurricane  
+- U-turn  
+- Roost  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Knock Off  
+- Rapid Spin  
+- Steel Beam  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Flip Turn  
+- Liquidation  
+- Close Combat  
+- Aqua Jet  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Thunder  
+- Calm Mind  
+- Weather Ball  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Poison  
+EVs: 80 HP / 248 SpA / 180 Spe  
+Modest Nature  
+- Moonblast  
+- Flip Turn  
+- Hydro Pump  
+- Whirlpool  
+
+Amoonguss @ Eject Button  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 92 HP / 76 Def / 80 SpA / 88 SpD / 48 Spe  
+Quiet Nature  
+- Toxic  
+- Foul Play  
+- Synthesis  
+- Sludge Bomb

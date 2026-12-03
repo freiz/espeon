@@ -1,0 +1,61 @@
+Darkrai @ Expert Belt  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 32 Atk / 220 SpA / 4 SpD / 252 Spe  
+Hasty Nature  
+- Brick Break  
+- Dark Pulse  
+- Ice Beam  
+- Sludge Bomb  
+
+Hydrapple @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 240 Def / 16 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Earth Power  
+- Fickle Beam  
+- Giga Drain  
+- Nasty Plot  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 252 HP / 236 Def / 20 Spe  
+Bold Nature  
+- Hurricane  
+- Flamethrower  
+- U-turn  
+- Roost  
+
+Slowking-Galar @ Leftovers  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Thunder Wave  
+- Future Sight  
+- Sludge Bomb  
+- Chilly Reception  
+
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Heavy Slam  
+- Crunch  
+- Stone Edge  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Knock Off  
+- Earthquake

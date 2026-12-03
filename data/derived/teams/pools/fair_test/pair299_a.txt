@@ -1,0 +1,59 @@
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 36 HP / 252 SpA / 220 Spe  
+Modest Nature  
+- Psycho Boost  
+- Ice Beam  
+- Superpower  
+- Focus Blast  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ground  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Meteor Beam  
+- Mortal Spin  
+- Earth Power  
+- Stealth Rock  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Stealth Rock  
+- Ice Spinner  
+- Rapid Spin  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Acrobatics  
+- Dragon Dance  
+- Brick Break  
+- U-turn  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Thunder Wave  
+- Shadow Ball  
+- Trick  
+- Nasty Plot  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Dragon Dance  
+- Earthquake  
+- Roost

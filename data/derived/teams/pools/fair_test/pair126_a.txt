@@ -1,0 +1,59 @@
+Zapdos-Galar @ Choice Band  
+Ability: Defiant  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Brave Bird  
+- Knock Off  
+- U-turn  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Thunder Wave  
+- Seismic Toss  
+- Soft-Boiled  
+- Ice Beam  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Thunder Wave  
+- Focus Blast  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+- Protect  
+- Swords Dance  
+- Facade  
+- Spikes  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Fighting  
+EVs: 248 HP / 76 Def / 8 SpD / 176 Spe  
+Impish Nature  
+- Spikes  
+- Drill Run  
+- Roost  
+- Brave Bird  
+
+Pecharunt @ Air Balloon  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Malignant Chain  
+- Foul Play  
+- Parting Shot  
+- Shadow Ball

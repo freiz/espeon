@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+Hardy Nature  
+- Aurora Veil  
+- Encore  
+- Freeze-Dry  
+- Roar  
+
+Klefki @ Air Balloon  
+Ability: Prankster  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Spikes  
+- Magnet Rise  
+- Dazzling Gleam  
+- Draining Kiss  
+
+Maushold-Four @ Wide Lens  
+Ability: Technician  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Tidy Up  
+- Bullet Seed  
+- Encore  
+- Population Bomb  
+
+Latias @ Weakness Policy  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Stored Power  
+- Aura Sphere  
+- Recover  
+- Calm Mind  
+
+Okidogi @ Leftovers  
+Ability: Guard Dog  
+Tera Type: Electric  
+EVs: 252 Atk / 164 SpD / 92 Spe  
+Adamant Nature  
+- Ice Punch  
+- Drain Punch  
+- Bulk Up  
+- Knock Off  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Taunt  
+- Acrobatics  
+- Outrage

@@ -1,0 +1,63 @@
+Arcanine-Hisui @ Choice Band  
+Ability: Rock Head  
+Shiny: Yes  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Flare Blitz  
+- Head Smash  
+- Wild Charge  
+- Extreme Speed  
+
+Rotom-Wash @ Leftovers  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 HP / 212 Def / 44 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Hydro Pump  
+- Pain Split  
+- Will-O-Wisp  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Brave Bird  
+- Defog  
+- U-turn  
+- Roost  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 8 Def / 152 SpA / 96 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Psychic Noise  
+- Sludge Bomb  
+- Flamethrower  
+- Ice Beam  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Psychic  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Focus Blast  
+- Psyshock  
+- Trick  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Headlong Rush  
+- Ice Spinner  
+- Smack Down

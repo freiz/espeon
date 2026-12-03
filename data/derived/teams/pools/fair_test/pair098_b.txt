@@ -1,0 +1,59 @@
+Ceruledge @ Leftovers  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Taunt  
+- Bitter Blade  
+- Swords Dance  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Fairy  
+EVs: 116 HP / 252 Def / 140 SpD  
+Impish Nature  
+- Light Screen  
+- Reflect  
+- Taunt  
+- Substitute  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Flying  
+EVs: 248 HP / 8 SpA / 200 SpD / 52 Spe  
+Modest Nature  
+- Nuzzle  
+- Calm Mind  
+- Stored Power  
+- Pain Split  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Encore  
+- Trailblaze  
+
+Okidogi @ Leftovers  
+Ability: Guard Dog  
+Tera Type: Dark  
+EVs: 248 HP / 16 Atk / 72 Def / 152 SpD / 20 Spe  
+Adamant Nature  
+- Knock Off  
+- Drain Punch  
+- Ice Punch  
+- Bulk Up  
+
+Florges @ Leftovers  
+Ability: Flower Veil  
+Tera Type: Grass  
+EVs: 252 HP / 20 SpA / 220 SpD / 16 Spe  
+Calm Nature  
+- Calm Mind  
+- Synthesis  
+- Stored Power  
+- Moonblast

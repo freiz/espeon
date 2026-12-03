@@ -1,0 +1,59 @@
+Clodsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Poison  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Toxic  
+- Earthquake  
+- Recover  
+
+Chesnaught @ Rocky Helmet  
+Ability: Bulletproof  
+Tera Type: Fire  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Spikes  
+- Synthesis  
+- Body Press  
+- Spiky Shield  
+
+Pecharunt @ Sitrus Berry  
+Ability: Poison Puppeteer  
+Tera Type: Flying  
+EVs: 252 HP / 216 Def / 40 Spe  
+Bold Nature  
+- Parting Shot  
+- Recover  
+- Night Shade  
+- Foul Play  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Will-O-Wisp  
+- Focus Blast  
+
+Ogerpon-Cornerstone @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ivy Cudgel  
+- Horn Leech  
+- Power Whip  
+- Low Kick  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Close Combat  
+- Bulk Up  
+- Rapid Spin

@@ -1,0 +1,61 @@
+Weavile (F) @ Choice Band  
+Ability: Pressure  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Triple Axel  
+- Ice Shard  
+- Beat Up  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- Roost  
+- U-turn  
+- Will-O-Wisp  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Dragon  
+EVs: 252 HP / 180 Def / 76 SpA  
+Quiet Nature  
+- Knock Off  
+- Psychic Noise  
+- Focus Blast  
+- Thunderbolt  
+
+Enamorus (F) @ Choice Scarf  
+Ability: Contrary  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Earth Power  
+- Mystical Fire  
+- Healing Wish  
+
+Iron Treads @ Occa Berry  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Heavy Slam  
+- Rapid Spin  
+- Stealth Rock  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Stone Edge  
+- Roar

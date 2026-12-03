@@ -1,0 +1,59 @@
+Iron Hands @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fire  
+EVs: 84 HP / 252 Atk / 172 SpD  
+Adamant Nature  
+- Ice Punch  
+- Supercell Slam  
+- Close Combat  
+- Drain Punch  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Grass  
+EVs: 244 HP / 176 Def / 88 Spe  
+Bold Nature  
+- Mortal Spin  
+- Earth Power  
+- Energy Ball  
+- Stealth Rock  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 SpD  
+Brave Nature  
+- Earth Power  
+- Stealth Rock  
+- U-turn  
+- Stone Edge  
+
+Dragapult @ Spell Tag  
+Ability: Infiltrator  
+Tera Type: Steel  
+EVs: 252 HP / 32 SpA / 224 Spe  
+Timid Nature  
+- U-turn  
+- Will-O-Wisp  
+- Reflect  
+- Flamethrower  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Moonblast  
+- Psychic Noise  
+- Energy Ball  
+- Hyper Voice  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Swords Dance  
+- Sucker Punch  
+- Low Kick

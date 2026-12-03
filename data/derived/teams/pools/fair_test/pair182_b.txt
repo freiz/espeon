@@ -1,0 +1,59 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 248 HP / 4 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Headlong Rush  
+- Rapid Spin  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Fiery Dance  
+- Energy Ball  
+- Solar Beam  
+- Sludge Wave  
+
+Walking Wake @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Draco Meteor  
+- Flamethrower  
+- Knock Off  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 56 HP / 48 Def / 100 SpA / 200 SpD / 100 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Encore  
+- Overheat  
+- Healing Wish  
+
+Comfey @ Life Orb  
+Ability: Triage  
+Tera Type: Water  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Growth  
+- Draining Kiss  
+- Stored Power  
+- Calm Mind  
+
+Whimsicott @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 SpD  
+Sassy Nature  
+- Shadow Ball  
+- Growth  
+- Leech Seed  
+- Encore

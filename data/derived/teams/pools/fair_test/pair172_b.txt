@@ -1,0 +1,59 @@
+Iron Hands @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Swords Dance  
+- Supercell Slam  
+- Drain Punch  
+- Substitute  
+
+Porygon2 @ Eviolite  
+Ability: Download  
+Tera Type: Ground  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Quiet Nature  
+- Tri Attack  
+- Trick Room  
+- Ice Beam  
+- Recover  
+
+Volcanion @ Choice Specs  
+Ability: Water Absorb  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+- Steam Eruption  
+- Earth Power  
+- Flamethrower  
+- Fire Spin  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 SpD  
+Sassy Nature  
+- Trick Room  
+- Moonblast  
+- Lunar Dance  
+- Moonlight  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Water  
+EVs: 116 HP / 252 Atk / 140 Spe  
+Adamant Nature  
+- Facade  
+- Fire Punch  
+- Close Combat  
+- Headlong Rush  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Kowtow Cleave  
+- Low Kick  
+- Foul Play  
+- Sucker Punch

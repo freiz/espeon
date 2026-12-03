@@ -1,0 +1,59 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Impish Nature  
+- Knock Off  
+- Toxic Spikes  
+- Earthquake  
+- Poison Jab  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Water  
+EVs: 80 HP / 120 Atk / 116 SpD / 192 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Earthquake  
+- Knock Off  
+- Rapid Spin  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dazzling Gleam  
+- Fiery Dance  
+- Substitute  
+- Sludge Wave  
+
+Hatterene @ Assault Vest  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 104 SpA / 100 SpD / 52 Spe  
+Modest Nature  
+- Nuzzle  
+- Draining Kiss  
+- Mystical Fire  
+- Psychic Noise  
+
+Dragapult @ Choice Band  
+Ability: Clear Body  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Flamethrower  
+- Draco Meteor  
+- U-turn  
+- Shadow Ball  
+
+Okidogi @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Dark  
+EVs: 252 HP / 40 Atk / 216 Spe  
+Adamant Nature  
+- Bulk Up  
+- Ice Punch  
+- Knock Off  
+- Gunk Shot

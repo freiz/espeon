@@ -1,0 +1,59 @@
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpD  
+Calm Nature  
+- Soft-Boiled  
+- Thunder Wave  
+- Heal Bell  
+- Stealth Rock  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 Atk / 252 Def / 4 SpD  
+Adamant Nature  
+- Body Press  
+- Waterfall  
+- Liquidation  
+- Crunch  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Dark  
+EVs: 244 HP / 12 Atk / 252 Spe  
+Jolly Nature  
+- Protect  
+- Toxic  
+- Knock Off  
+- Earthquake  
+
+Toxapex @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 252 HP / 244 Def / 12 Spe  
+Impish Nature  
+- Haze  
+- Poison Jab  
+- Toxic Spikes  
+- Sludge Bomb  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Defog  
+- Hurricane  
+- Roost  
+- Brave Bird  
+
+Amoonguss @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 200 Def / 56 SpD  
+Bold Nature  
+- Grass Knot  
+- Foul Play  
+- Sludge Bomb  
+- Clear Smog

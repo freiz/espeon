@@ -1,0 +1,59 @@
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 144 Def / 112 SpD  
+Careful Nature  
+- Stealth Rock  
+- Whirlwind  
+- Ruination  
+- Spikes  
+
+Enamorus @ Choice Scarf  
+Ability: Contrary  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Moonblast  
+- Weather Ball  
+- Mystical Fire  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Hex  
+- Thunder Wave  
+- Nasty Plot  
+- Shadow Ball  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Crunch  
+- Stone Edge  
+- Close Combat  
+- Heavy Slam  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dragon Darts  
+- U-turn  
+- Draco Meteor  
+- Shadow Ball  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Close Combat  
+- Ice Spinner  
+- Headlong Rush

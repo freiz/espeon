@@ -1,0 +1,108 @@
+{
+ "run": "E11-ref",
+ "issue": 97,
+ "pairs": 300,
+ "time": "2026-11-27T00:53:12-0800",
+ "code": {
+  "commit": "fe6cd818167ee3782e85af75980ee699adf5b423",
+  "dirty_files": [],
+  "diff_sha256": null
+ },
+ "frozen": {
+  "data/train/v75/runs/r2-gen1-spall/best.safetensors": "65f8e9055df4e8560a8b18a66c965d214deb79d9cd59ded6504bd51648feeb69",
+  "data/train/v75/runs/r2-gen1-spall/best.pt": "236e16b82ed3541b6f575eb2aa49b48cc8d32438fceda8659432bd9c1e7ba0fd",
+  "data/train/v75/runs/r2-gen1-spall/config.json": "9bbfe498bc7c2fd38289d182367023a55e47cc2152eece3535ce95802c23574f",
+  "setmodel": "ba44549ecc5ea91ab5cf7fe10729e69e8b0707ce775e8891abbec9a7ce0b46b5",
+  "belief/belief_model.pkl": "59b67e4ecbc5115707eec915f30421ef7c13e7c97c9229fe8db9dfeaf89de56e",
+  "belief/reveal_model.pkl": "9ae5984ab6ce8e41bc388d479388be8b144707987552ae2bd2d217f17f91f706",
+  "setmodel/reveal_rates.json": "45d2c9307d2eef6c5442cff651e144d4823d9c230ef57a716e5ee5d50feecbf5"
+ },
+ "showdown": {
+  "commit": "965a535ef892d13cd68cf75c076db26f9f32842a",
+  "dirty_files": [
+   "package-lock.json"
+  ],
+  "diff_sha256": "b93d6c79879685993b33d827ffd38acff213830777ee1eb82918ca7f17d2257c"
+ },
+ "engine": {
+  "poke_engine_patch": "0.0.48 + alpha-poke patch",
+  "patches_tree": "2912c84dfd68d8373859f348985667d58e3019c7",
+  "poke_engine_file": ".venv/lib/python3.12/site-packages/poke_engine/__init__.py",
+  "poke_engine_sha256": "1c0ea75c3436415e1d97348437d86cfb5e8634bce721b26d701d53f5a0243244",
+  "alpha_search_file": ".venv/lib/python3.12/site-packages/alpha_search/__init__.py",
+  "alpha_search_sha256": "ef831520057cee4bf4a359505002ecdf5234ee1f2de1f4862b1301a2da3728e9"
+ },
+ "pool": {
+  "path": "data/derived/teams/pools/fair_test",
+  "meta_sha256": "01168e7fb0e147951575b1fd7531ab85479ce8793424b0ae4cd794400c3ee893"
+ },
+ "hardware": {
+  "cpu": "AMD Ryzen 9 7900X 12-Core Processor",
+  "cores": 20,
+  "mem_kb": 49329184,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 12282 MiB, 596.49"
+ },
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_SEARCH_ITERATIONS": "1600",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "command": [
+  ".venv/bin/python",
+  "scripts/eval/vs_metamon.py",
+  "g_ma",
+  "--fixed-pairs",
+  "--lanes",
+  "4",
+  "--ports",
+  "8000",
+  "8001",
+  "8002",
+  "8003",
+  "--agent",
+  "Kakuna",
+  "--replays",
+  "--attention",
+  "flash",
+  "--pool",
+  "data/derived/teams/pools/fair_test",
+  "--pairs",
+  "300",
+  "--log-dir",
+  "data/eval/paper/E11-ref"
+ ],
+ "metamon": {
+  "commit": "0a00a759c9a4382a2877088d828302ec294a05a5",
+  "dirty_files": [],
+  "diff_sha256": null,
+  "checkpoints (snapshot/file -> blob sha256)": {
+   "ac8e88e7da8dc2a2b85176d88f81fd8854b1445b/kakuna/ckpts/policy_weights/policy_epoch_34.pt": "c25512da785582b714c5bc6e9454c91994bfcf6f48c3fa7eadee2ee34e97e95e"
+  },
+  "team_preview_checkpoint": "metamon/backend/team_preview/gen9ou_high_elo_v4/best_model.pt",
+  "team_preview_sha256": "39cb5c65f30e9e363b5a8dee6fcaa7ea130077b3af0a1b4865e5d48de11daeaa",
+  "temperature": "its default (1.0): no --temperature passed",
+  "attention": "flash_attn 2.8.3 (GPU)",
+  "local_scripts (untracked) sha256": {
+   "challenger_stub.py": "6d9f1d0f216d1d993ceb88a131fd009add2ed56ba268020911ae4e56a18ed0f7",
+   "compare_attention.py": "1d04bb2fae704c2d0e10c9db585f055e07f464a3a6154b5a935c9860e8f8d80c",
+   "cpu_flash_patch.py": "2cb13b81b9e2bd570513fbc21f0492058591749bb4237731cee2e11c07c28eea",
+   "evaluate_cpu.py": "e9cee163a1b2d6e19f337a605574bf0555873151634d88616722e6688e68b072",
+   "evaluate_seq.py": "dc69aa709c6d91edfd34e5d3b8c040ba859772449403c8cc4b2d21243ddc8bd2",
+   "smoke_vs_baseline.py": "d8bc323e399b6407544c8a7284fe87616cf9477b0f1d89c17e61016f49e87a10",
+   "test_cpu_flash_patch.py": "6b78500ee470bc0a07ed01d2be11b5434ca4c92247d53542e365926e2c921aff"
+  },
+  "attention_run": "flash_attn required (--attention flash: evaluate_seq.py asserts it, no stand-in)",
+  "flash_attn_wheel": {
+   "url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "df988d420ebe7eece55dfcc637d8e53ec5b98734359f2cd25e7a2c38505a80ec"
+  }
+ }
+}

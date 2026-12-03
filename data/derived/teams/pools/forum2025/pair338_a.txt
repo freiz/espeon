@@ -1,0 +1,63 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Stealth Rock  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 8 Def / 248 SpD  
+Sassy Nature  
+IVs: 0 Atk / 0 Spe  
+- Chilly Reception  
+- Sludge Bomb  
+- Future Sight  
+- Toxic  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Stealth Rock  
+- Moonblast  
+- Moonlight  
+- Thunder Wave  
+
+Scizor @ Choice Band  
+Ability: Technician  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Bullet Punch  
+- Knock Off  
+- U-turn  
+- Dual Wingbeat  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Thunderbolt  
+- Dazzling Gleam  
+- Aura Sphere  
+- Protect  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 252 HP / 120 SpA / 136 SpD  
+Modest Nature  
+IVs: 20 Atk  
+- Volt Switch  
+- Thunderclap  
+- Draco Meteor  
+- Hyper Voice

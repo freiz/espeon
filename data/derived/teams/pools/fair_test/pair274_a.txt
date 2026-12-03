@@ -1,0 +1,59 @@
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- U-turn  
+- Fake Out  
+- Wood Hammer  
+
+Dondozo @ Leftovers  
+Ability: Water Veil  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def  
+Impish Nature  
+- Curse  
+- Avalanche  
+- Protect  
+- Waterfall  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Ghost  
+EVs: 132 HP / 140 Atk / 236 SpD  
+Careful Nature  
+- Trailblaze  
+- Fire Punch  
+- Drain Punch  
+- Facade  
+
+Cresselia @ Choice Scarf  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 252 HP / 180 Def / 56 SpD / 20 Spe  
+Calm Nature  
+- Moonblast  
+- Stored Power  
+- Future Sight  
+- Thunderbolt  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Dragon Dance  
+- Protect  
+- Substitute  
+- Icicle Spear  
+
+Weezing-Galar @ Custap Berry  
+Ability: Neutralizing Gas  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Will-O-Wisp  
+- Flamethrower  
+- Destiny Bond  
+- Pain Split

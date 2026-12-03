@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Outrage  
+- Earthquake  
+- Iron Head  
+
+Corviknight @ Leftovers  
+Ability: Mirror Armor  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- U-turn  
+- Iron Defense  
+- Roost  
+- Power Trip  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Moonblast  
+- Flip Turn  
+- Draining Kiss  
+- Psychic Noise  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Bitter Blade  
+- Swords Dance  
+- Shadow Sneak  
+- Close Combat  
+
+Slowking-Galar @ Sitrus Berry  
+Ability: Regenerator  
+Tera Type: Ice  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Psyshock  
+- Thunder Wave  
+- Flamethrower  
+- Chilly Reception  
+
+Thundurus-Therian @ Choice Scarf  
+Ability: Volt Absorb  
+Tera Type: Fairy  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Grass Knot  
+- Thunderbolt  
+- Sludge Bomb

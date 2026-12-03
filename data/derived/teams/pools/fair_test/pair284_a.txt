@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Poison  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Misty Terrain  
+- Encore  
+- Aurora Veil  
+- Freeze-Dry  
+
+Klefki @ Light Clay  
+Ability: Prankster  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Light Screen  
+- Thunder Wave  
+- Reflect  
+- Flash Cannon  
+
+Maushold-Four @ Wide Lens  
+Ability: Technician  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Tidy Up  
+- Bite  
+- Population Bomb  
+- Encore  
+
+Latias @ Expert Belt  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Aura Sphere  
+- Agility  
+- Calm Mind  
+- Draco Meteor  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Trailblaze  
+- Ivy Cudgel  
+- Knock Off  
+- Swords Dance  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Acrobatics  
+- Knock Off  
+- Earthquake

@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Dragon Dance  
+- Acrobatics  
+- Roost  
+
+Venusaur @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Sludge Bomb  
+- Earth Power  
+- Leech Seed  
+- Growth  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Poltergeist  
+- Bitter Blade  
+- Shadow Sneak  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Head Smash  
+- Ice Spinner  
+- Rapid Spin  
+- Headlong Rush  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Scorching Sands  
+- Healing Wish  
+- Weather Ball  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 56 Atk / 200 SpA / 252 Spe  
+Naive Nature  
+- Hydro Steam  
+- Weather Ball  
+- Flamethrower  
+- Draco Meteor

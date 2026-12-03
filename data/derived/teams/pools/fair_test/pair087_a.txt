@@ -1,0 +1,59 @@
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Wood Hammer  
+- U-turn  
+- Grassy Glide  
+- Low Kick  
+
+Tyranitar @ Heavy-Duty Boots  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ice Beam  
+- Rock Blast  
+- Roar  
+- Knock Off  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Aqua Cutter  
+- Razor Shell  
+- Ceaseless Edge  
+- Knock Off  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Flamethrower  
+- Thunder Wave  
+- Ice Beam  
+- Future Sight  
+
+Excadrill @ Leftovers  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Rock Slide  
+- Iron Head  
+- Earthquake  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 176 HP / 92 SpD / 240 Spe  
+Timid Nature  
+- Heat Wave  
+- U-turn  
+- Grass Knot  
+- Icy Wind

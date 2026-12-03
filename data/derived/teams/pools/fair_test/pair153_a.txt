@@ -1,0 +1,59 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 88 HP / 252 Atk / 4 SpD / 164 Spe  
+Adamant Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Close Combat  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Malignant Chain  
+- Shadow Ball  
+- Hex  
+- Recover  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 Atk / 140 SpA / 116 Spe  
+Naive Nature  
+- Shadow Ball  
+- Moonblast  
+- Close Combat  
+- Knock Off  
+
+Iron Crown @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Future Sight  
+- Expanding Force  
+- Tachyon Cutter  
+- Volt Switch  
+
+Samurott-Hisui @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Sucker Punch  
+- Sacred Sword  
+- Razor Shell  
+- Aqua Cutter  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 236 HP / 252 Atk / 4 SpD / 16 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Fire Punch  
+- Earthquake  
+- Roost

@@ -1,0 +1,40 @@
+{
+ "commit": "b4031c94",
+ "dirty": false,
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_ORACLE_A": "moves",
+  "ALPHA_SEARCH_ITERATIONS": "1600",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1"
+ },
+ "args": {
+  "pool": "data/derived/teams/pools/fair_test",
+  "pairs": 300,
+  "procs": 4,
+  "lanes": 12,
+  "ports": [
+   8000,
+   8001,
+   8002,
+   8003
+  ],
+  "log_dir": "data/eval/paper/C8-r3",
+  "other": "",
+  "run": "r",
+  "replays": true,
+  "resume": "",
+  "fixed_sides": false,
+  "once": false
+ },
+ "bots": {
+  "g_ma": "('batched', {'model': 'data/train/v75/runs/r2-gen1-spall', 'dtype': None, 'iters': None, 'ml': '0.005,0.03,0.5,0', 'root_rm': None, 'mix': None, 'belief': None, 'ratings': None, 'worlds': None, 'by_value': None, 'lcb': None, 'move_beta': None, 'lead_ms': None, 'lead_scan': None, 'progress': None, 'progress_margin': None, 'plan': None, 'determinize': None, 'oracle': 'moves'})",
+  "g_mb": "('batched', {'model': 'data/train/v75/runs/r2-gen1-spall', 'dtype': None, 'iters': None, 'ml': '0.005,0.03,0.5,0', 'root_rm': None, 'mix': None, 'belief': None, 'ratings': None, 'worlds': None, 'by_value': None, 'lcb': None, 'move_beta': None, 'lead_ms': None, 'lead_scan': None, 'progress': None, 'progress_margin': None, 'plan': None, 'determinize': None, 'oracle': None})"
+ }
+}

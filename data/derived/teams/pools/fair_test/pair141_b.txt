@@ -1,0 +1,59 @@
+Iron Boulder @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Psycho Cut  
+- Megahorn  
+- Zen Headbutt  
+- Mighty Cleave  
+
+Kingambit @ Lum Berry  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 84 HP / 252 Atk / 60 Def / 112 SpD  
+Adamant Nature  
+- Swords Dance  
+- Kowtow Cleave  
+- Iron Head  
+- Low Kick  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Ice Beam  
+- Sludge Bomb  
+- Trick  
+- Dark Pulse  
+
+Cloyster @ Focus Sash  
+Ability: Skill Link  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Shell Smash  
+- Rock Blast  
+- Icicle Spear  
+- Drill Run  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Taunt  
+- Will-O-Wisp  
+- Roost  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Quiet Nature  
+- Future Sight  
+- Pain Split  
+- Nuzzle  
+- Light Screen

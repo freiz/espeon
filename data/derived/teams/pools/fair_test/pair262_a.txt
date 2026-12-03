@@ -1,0 +1,59 @@
+Slowking-Galar @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Thunder Wave  
+- Chilly Reception  
+- Toxic  
+- Grass Knot  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 232 HP / 24 Atk / 252 Spe  
+Jolly Nature  
+- Court Change  
+- Will-O-Wisp  
+- U-turn  
+- Pyro Ball  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Earthquake  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Iron Head  
+- Swords Dance  
+- Low Kick  
+- Sucker Punch  
+
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 156 Def / 252 SpA / 100 Spe  
+Modest Nature  
+- Blizzard  
+- Freeze-Dry  
+- Ice Beam  
+- Earth Power  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Grass  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Hurricane  
+- Roost  
+- Weather Ball  
+- Heat Wave

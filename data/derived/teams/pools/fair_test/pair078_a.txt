@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 240 HP / 252 Atk / 16 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Low Kick  
+- Kowtow Cleave  
+
+Kommo-o @ Leftovers  
+Ability: Soundproof  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Rest  
+- Shadow Claw  
+- Clangorous Soul  
+- Clanging Scales  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Thunderbolt  
+- Moonblast  
+- Shadow Ball  
+- Knock Off  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Dragon Dance  
+- Icicle Spear  
+- Freeze-Dry  
+- Draco Meteor  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 124 HP / 132 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Endeavor  
+- Knock Off  
+- High Horsepower  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 80 HP / 4 Def / 172 SpA / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Psychic Noise  
+- Tachyon Cutter  
+- Focus Blast

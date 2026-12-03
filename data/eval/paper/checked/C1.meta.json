@@ -1,0 +1,116 @@
+{
+ "commit": "f2dc6975",
+ "dirty": false,
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_LEAD_SEARCH_MS": "1000",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_SEARCH_MS": "1000",
+  "ALPHA_SEARCH_THREADS": "4",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1"
+ },
+ "args": {
+  "opp": {
+   "kind": "foulplay",
+   "search_ms": 1000,
+   "parallelism": 4
+  },
+  "n_pairs": 300,
+  "pool": "data/derived/teams/pools/fair_test",
+  "ports": [
+   8000,
+   8001
+  ],
+  "lanes": 2,
+  "seed": 0,
+  "pairs": true,
+  "resume": "",
+  "run_dir": "data/eval/paper/C1/external/20261122-055504_s_ismcts_ma_vs_foulplay1000x4"
+ },
+ "bots": {
+  "s_ismcts_ma": "('search', {'worlds': 32, 'net_policy': 'both', 'model': 'data/train/v75/runs/r2-gen1-spall', 'belief': None, 'progress': None, 'progress_margin': None, 'opp_mix': None})",
+  "external": "'baseline'"
+ },
+ "resumes": [
+  {
+   "commit": "65f92f63",
+   "dirty": false,
+   "env": {
+    "ALPHA_BELIEF": "setmodel",
+    "ALPHA_GAME_TIMEOUT": "7200",
+    "ALPHA_LEAD_SEARCH_MS": "1000",
+    "ALPHA_ML": "0.005,0.03,0.5,0",
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+    "ALPHA_YIELD_LADDER": "1"
+   },
+   "args": {
+    "opp": {
+     "kind": "foulplay",
+     "search_ms": 1000,
+     "parallelism": 4
+    },
+    "n_pairs": 300,
+    "pool": "data/derived/teams/pools/fair_test",
+    "ports": [
+     8000,
+     8001
+    ],
+    "lanes": 2,
+    "seed": 0,
+    "pairs": true,
+    "resume": "data/eval/paper/C1/20261122-055504_s_ismcts_ma_vs_foulplay1000x4.jsonl",
+    "run_dir": "data/eval/paper/C1/external/20261122-134348_s_ismcts_ma_vs_foulplay1000x4"
+   },
+   "bots": {
+    "s_ismcts_ma": "('search', {'worlds': 32, 'net_policy': 'both', 'model': 'data/train/v75/runs/r2-gen1-spall', 'belief': None, 'progress': None, 'progress_margin': None, 'opp_mix': None})",
+    "external": "'baseline'"
+   }
+  },
+  {
+   "commit": "65f92f63",
+   "dirty": false,
+   "env": {
+    "ALPHA_BELIEF": "setmodel",
+    "ALPHA_GAME_TIMEOUT": "7200",
+    "ALPHA_LEAD_SEARCH_MS": "1000",
+    "ALPHA_ML": "0.005,0.03,0.5,0",
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_SEARCH_MS": "1000",
+    "ALPHA_SEARCH_THREADS": "4",
+    "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+    "ALPHA_YIELD_LADDER": "1"
+   },
+   "args": {
+    "opp": {
+     "kind": "foulplay",
+     "search_ms": 1000,
+     "parallelism": 4
+    },
+    "n_pairs": 300,
+    "pool": "data/derived/teams/pools/fair_test",
+    "ports": [
+     8000,
+     8001
+    ],
+    "lanes": 2,
+    "seed": 0,
+    "pairs": true,
+    "resume": "data/eval/paper/C1/20261122-055504_s_ismcts_ma_vs_foulplay1000x4.jsonl",
+    "run_dir": "data/eval/paper/C1/external/20261122-134405_s_ismcts_ma_vs_foulplay1000x4"
+   },
+   "bots": {
+    "s_ismcts_ma": "('search', {'worlds': 32, 'net_policy': 'both', 'model': 'data/train/v75/runs/r2-gen1-spall', 'belief': None, 'progress': None, 'progress_margin': None, 'opp_mix': None})",
+    "external": "'baseline'"
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Normal  
+EVs: 248 HP / 8 Def / 252 SpA  
+Modest Nature  
+- Hurricane  
+- U-turn  
+- Knock Off  
+- Weather Ball  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Electric  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Hurricane  
+- U-turn  
+- Roost  
+- Volt Switch  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Swords Dance  
+- Encore  
+- U-turn  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Flying  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Defog  
+- U-turn  
+- Knock Off  
+- Close Combat  
+
+Toxicroak @ Life Orb  
+Ability: Dry Skin  
+Tera Type: Ghost  
+EVs: 8 HP / 248 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Poison Jab  
+- Earthquake  
+- Drain Punch  
+
+Enamorus @ Life Orb  
+Ability: Contrary  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Healing Wish  
+- Moonblast  
+- Body Slam  
+- Superpower

@@ -1,0 +1,59 @@
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Electric  
+EVs: 248 HP / 12 Def / 248 Spe  
+Timid Nature  
+- U-turn  
+- Stone Edge  
+- Smack Down  
+- Earth Power  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Fairy  
+EVs: 196 HP / 104 Def / 208 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Focus Blast  
+- Sludge Bomb  
+
+Hatterene @ Rocky Helmet  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Psychic Noise  
+- Trick Room  
+- Nuzzle  
+- Pain Split  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Dragon  
+EVs: 248 HP / 216 Def / 44 Spe  
+Impish Nature  
+- Stealth Rock  
+- Earthquake  
+- Dragon Tail  
+- Dragon Claw  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Thunder Wave  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Swords Dance  
+- U-turn  
+- Encore

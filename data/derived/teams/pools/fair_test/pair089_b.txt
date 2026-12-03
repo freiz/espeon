@@ -1,0 +1,59 @@
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Will-O-Wisp  
+- Defog  
+- Sludge Bomb  
+- Sludge Wave  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 116 HP / 140 Def / 252 SpD  
+Impish Nature  
+- Protect  
+- Flip Turn  
+- Tickle  
+- Wish  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 128 SpD / 128 Spe  
+Careful Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Earthquake  
+- Knock Off  
+
+Tornadus-Therian @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Bleakwind Storm  
+- U-turn  
+- Heat Wave  
+
+Zamazenta @ Expert Belt  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 24 HP / 56 Atk / 176 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Iron Defense  
+- Heavy Slam  
+- Crunch  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 16 SpD / 240 Spe  
+Adamant Nature  
+- U-turn  
+- First Impression  
+- Knock Off  
+- Leech Life

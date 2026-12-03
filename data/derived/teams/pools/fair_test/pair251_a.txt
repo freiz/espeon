@@ -1,0 +1,59 @@
+Probopass @ Rocky Helmet  
+Ability: Sand Force  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+- Flash Cannon  
+- Body Press  
+- Earth Power  
+- Meteor Beam  
+
+Iron Crown @ Weakness Policy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 84 HP / 172 SpA / 252 Spe  
+Timid Nature  
+- Agility  
+- Tachyon Cutter  
+- Volt Switch  
+- Focus Blast  
+
+Sinistcha @ Colbur Berry  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 160 Def / 96 Spe  
+Bold Nature  
+- Calm Mind  
+- Nasty Plot  
+- Shadow Ball  
+- Matcha Gotcha  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Spirit Break  
+- Light Screen  
+- Reflect  
+- Parting Shot  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 220 Atk / 36 SpA / 252 Spe  
+Naive Nature  
+- Freeze-Dry  
+- Earth Power  
+- Focus Blast  
+- Draco Meteor  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Rapid Spin  
+- Close Combat

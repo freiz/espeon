@@ -1,0 +1,59 @@
+Thundurus-Therian @ Choice Scarf  
+Ability: Volt Absorb  
+Tera Type: Electric  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Wildbolt Storm  
+- Sludge Bomb  
+- Thunderbolt  
+
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 232 HP / 124 Def / 56 SpA / 96 SpD  
+Relaxed Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Weather Ball  
+- Clear Smog  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Close Combat  
+- Rapid Spin  
+- Bulk Up  
+- Ice Spinner  
+
+Roaring Moon @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Knock Off  
+- Acrobatics  
+- Stone Edge  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 248 HP / 20 SpA / 240 Spe  
+Timid Nature  
+- Encore  
+- Will-O-Wisp  
+- Healing Wish  
+- Weather Ball  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Volt Switch  
+- Draco Meteor  
+- Thunderclap  
+- Dragon Pulse

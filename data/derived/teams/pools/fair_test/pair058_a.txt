@@ -1,0 +1,59 @@
+Alomomola @ Heavy-Duty Boots  
+Ability: Healer  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Mirror Coat  
+- Protect  
+- Scald  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Earthquake  
+- Grass Knot  
+- Stone Edge  
+- U-turn  
+
+Zapdos @ Choice Specs  
+Ability: Static  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Hurricane  
+- Heat Wave  
+- Discharge  
+- Volt Switch  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Bleakwind Storm  
+- Focus Blast  
+- Heat Wave  
+- U-turn  
+
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Fighting  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Knock Off  
+- Dual Wingbeat  
+- U-turn  
+- Close Combat  
+
+Amoonguss @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Stun Spore  
+- Giga Drain  
+- Toxic  
+- Clear Smog

@@ -1,0 +1,112 @@
+{
+ "checks": [
+  {
+   "run": "C1",
+   "pair": 35,
+   "game": 0,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request: Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, not the harness)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure"
+  },
+  {
+   "run": "C1",
+   "pair": 194,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request: Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, not the harness)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure"
+  },
+  {
+   "run": "C4",
+   "pair": 35,
+   "game": 0,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\"): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class)"
+  },
+  {
+   "run": "C4",
+   "pair": 194,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\"): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and at C4's pair 35)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class)"
+  },
+  {
+   "run": "E15-foulplay",
+   "pair": 23,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\"): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and C4)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class)"
+  },
+  {
+   "run": "E15-foulplay",
+   "pair": 37,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\"): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and C4)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class)"
+  },
+  {
+   "run": "E15-foulplay",
+   "pair": 67,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\"): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and C4)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class)"
+  },
+  {
+   "run": "E15-foulplay",
+   "pair": 147,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\"): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and C4)",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class)"
+  },
+  {
+   "run": "E14",
+   "pair": 35,
+   "game": 0,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play (side B) exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\", in its own lane log): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and C4); the harness classed it as infrastructure",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class; E14 named among the runs it covers)"
+  },
+  {
+   "run": "E14",
+   "pair": 194,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play (side B) exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\", in its own lane log): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1 and C4); the harness classed it as infrastructure",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class; E14 named among the runs it covers)"
+  },
+  {
+   "run": "E17",
+   "pair": 35,
+   "game": 0,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play (side B) exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\", in its own lane log): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1, C4 and E14); the harness classed it as infrastructure",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class); E17's design (2026-11-22 13:50 PST): \"manual checks as C1's\""
+  },
+  {
+   "run": "E17",
+   "pair": 194,
+   "game": 1,
+   "end": "agent",
+   "agent_failure": "b",
+   "reason": "Foul Play (side B) exited at its first request in all three attempts (\"Could not find keldeoresolute in team_dict\", in its own lane log): Keldeo with Secret Sword becomes Keldeo-Resolute at the battle's start and Foul Play's team loading does not match the forme (its own crash, as in C1, C4 and E14); the harness classed it as infrastructure",
+   "registry": "2026-11-22 07:11 PST, the manual check of C1's first failure (the same crash class); E17's design (2026-11-22 13:50 PST): \"manual checks as C1's\""
+  }
+ ]
+}

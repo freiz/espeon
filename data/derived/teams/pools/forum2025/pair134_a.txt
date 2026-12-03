@@ -1,0 +1,61 @@
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Rest  
+- Ruination  
+- Sleep Talk  
+
+Reuniclus (F) @ Life Orb  
+Ability: Magic Guard  
+Tera Type: Fighting  
+EVs: 252 HP / 212 SpA / 44 Spe  
+Modest Nature  
+- Psychic Noise  
+- Knock Off  
+- Focus Blast  
+- Recover  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Fairy  
+EVs: 248 HP / 244 Def / 16 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Volt Switch  
+- Thunder Wave  
+- Roost  
+
+Kyurem @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Freeze-Dry  
+- Earth Power  
+- Ice Beam  
+
+Cinderace (F) @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Sucker Punch  
+- Pyro Ball  
+- Court Change  
+- U-turn  
+
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Crunch  
+- Stone Edge  
+- Heavy Slam

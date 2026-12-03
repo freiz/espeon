@@ -1,0 +1,59 @@
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Defog  
+- Acid Spray  
+- Strange Steam  
+- Sludge Bomb  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Low Kick  
+- U-turn  
+- Superpower  
+- Swords Dance  
+
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- U-turn  
+- Taunt  
+- Stealth Rock  
+- Stone Edge  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Thunderclap  
+- Draco Meteor  
+- Volt Switch  
+- Thunderbolt  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 HP / 132 SpA / 124 SpD  
+Modest Nature  
+- Trick  
+- Shadow Ball  
+- Make It Rain  
+- Psyshock  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Low Kick  
+- Ice Shard  
+- Poison Jab

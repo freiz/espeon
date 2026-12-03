@@ -1,0 +1,59 @@
+Ogerpon @ Choice Band  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Ivy Cudgel  
+- Knock Off  
+- Superpower  
+
+Samurott-Hisui @ Choice Band  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Razor Shell  
+- Sacred Sword  
+- Flip Turn  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Serene Grace  
+Tera Type: Dark  
+EVs: 20 HP / 252 Def / 236 SpD  
+Calm Nature  
+- Stealth Rock  
+- Soft-Boiled  
+- Thunder Wave  
+- Seismic Toss  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Steel  
+EVs: 244 HP / 12 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Facade  
+- Swords Dance  
+- Poison Jab  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+- Iron Defense  
+- Whirlwind  
+- Body Press  
+- Roost  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 248 HP / 104 Def / 156 Spe  
+Bold Nature  
+- Shadow Ball  
+- Recover  
+- Malignant Chain  
+- Parting Shot

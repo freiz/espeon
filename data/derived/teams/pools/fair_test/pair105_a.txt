@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 220 Atk / 36 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Knock Off  
+- Taunt  
+- Acrobatics  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Mirror Coat  
+- Scald  
+- Aqua Jet  
+
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Thunder Wave  
+- Trick  
+- Hex  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Thunderbolt  
+- Thunderclap  
+- Volt Switch  
+- Dragon Pulse  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Sludge Wave  
+- Dazzling Gleam  
+- Explosion  
+- Earth Power

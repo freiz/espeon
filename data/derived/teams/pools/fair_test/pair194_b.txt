@@ -1,0 +1,59 @@
+Chesnaught @ Leftovers  
+Ability: Bulletproof  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Knock Off  
+- Synthesis  
+- Body Press  
+- Drain Punch  
+
+Rillaboom @ Terrain Extender  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- High Horsepower  
+- Grassy Glide  
+- Wood Hammer  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 248 HP / 216 Def / 44 Spe  
+Bold Nature  
+- Stealth Rock  
+- Sludge Wave  
+- Rock Polish  
+- Power Gem  
+
+Ursaluna @ Assault Vest  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Brave Nature  
+- Headlong Rush  
+- Ice Punch  
+- Smack Down  
+- Crunch  
+
+Dragapult @ Focus Sash  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Thunder Wave  
+- Draco Meteor  
+- Will-O-Wisp  
+- Hydro Pump  
+
+Iron Crown @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Focus Blast  
+- Psychic Noise  
+- Expanding Force  
+- Volt Switch

@@ -1,0 +1,59 @@
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Earthquake  
+- Ruination  
+- Heavy Slam  
+- Stealth Rock  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Will-O-Wisp  
+- Defog  
+- Pain Split  
+- Toxic  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 76 HP / 180 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Wish  
+- Tickle  
+- Mirror Coat  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- U-turn  
+- Bleakwind Storm  
+- Heat Wave  
+- Knock Off  
+
+Gholdengo @ Heavy-Duty Boots  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Recover  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Def / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Close Combat  
+- Ice Fang  
+- Stone Edge

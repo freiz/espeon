@@ -1,0 +1,61 @@
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+- Rapid Spin  
+
+Slowking-Galar (M) @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 16 Def / 140 SpA / 96 SpD / 4 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Sludge Bomb  
+- Psyshock  
+- Flamethrower  
+- Ice Beam  
+
+Corviknight (F) @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+IVs: 30 Spe  
+- Brave Bird  
+- Iron Defense  
+- U-turn  
+- Roost  
+
+Clefable (F) @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Moonblast  
+- Knock Off  
+- Stealth Rock  
+- Moonlight  
+
+Samurott-Hisui (M) @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Fire  
+EVs: 200 HP / 116 Atk / 192 Spe  
+Adamant Nature  
+- Aqua Cutter  
+- Ceaseless Edge  
+- Knock Off  
+- Aqua Jet  
+
+Dragapult (F) @ Choice Specs  
+Ability: Clear Body  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Shadow Ball  
+- Thunderbolt  
+- U-turn

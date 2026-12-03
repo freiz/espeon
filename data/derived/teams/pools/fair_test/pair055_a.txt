@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Hasty Nature  
+- Dragon Dance  
+- Knock Off  
+- Fire Fang  
+- Dragon Claw  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 248 HP / 132 Def / 128 SpD  
+Calm Nature  
+- Light Screen  
+- Reflect  
+- Earth Power  
+- Spikes  
+
+Ogerpon @ Scope Lens  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Encore  
+- Swords Dance  
+- Synthesis  
+
+Cresselia @ Mental Herb  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Moonlight  
+- Calm Mind  
+- Lunar Dance  
+- Thunderbolt  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Thunderbolt  
+- Moonblast  
+- Encore  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Trick

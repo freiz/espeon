@@ -1,0 +1,107 @@
+{
+ "_doc": "Runs registered to follow the paper queue, not in paper_runs.json (the queue's frozen file under paper-protocol-v8): E17 (registry 2026-11-22 13:50 PST) and E18 (2026-11-22 15:42 PST), with E18's latency calibration on the development pool first (its scores not computed). Played by scripts/paper/paper_queue.py --runs scripts/paper/post_runs.json --out data/eval/paper/post --tag paper-protocol-v8, alone on the machine. E18-cal2 and E18 added 2026-11-28 00:05 with X = 46,400 (registry snapshot 20261128).",
+ "common": {
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "PYTHONHASHSEED": "0"
+ },
+ "gpu": {
+  "_why": "the batched bots read the moves-left term per side only (eval.bots: ALPHA_ML_A / _B; ALPHA_ML is the CPU search's): without these the reference's moves-left term is off on the GPU",
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_SEARCH_ITERATIONS": "1600"
+ },
+ "runs": [
+  {
+   "id": "E18-cal",
+   "issue": 120,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 20,
+   "pool": "data/derived/teams/pools/fair_nov2000",
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32",
+    "ALPHA_SEARCH_ITERATIONS_B": "16000"
+   },
+   "hold": null,
+   "_note": "E18's calibration: X = 16,000 (500 per tree); both sides' median latency under the run's load; scores not computed"
+  },
+  {
+   "id": "E17",
+   "issue": 119,
+   "kind": "foulplay",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "p_ma",
+    "--fixed-pairs",
+    "--lanes",
+    "2",
+    "--ports",
+    "8000",
+    "8001",
+    "--search-ms",
+    "1000",
+    "--parallelism",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_POLICY_WORLDS_A": "32",
+    "ALPHA_POLICY_TAU_A": "0"
+   },
+   "hold": null,
+   "_note": "the policy alone (E11-pol's settings) against Foul Play with C1's settings; Foul Play's species check and manual checks as C1's"
+  },
+  {
+   "id": "E18-cal2",
+   "issue": 120,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 20,
+   "pool": "data/derived/teams/pools/fair_nov2000",
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32",
+    "ALPHA_SEARCH_ITERATIONS_B": "46400"
+   },
+   "hold": null,
+   "_note": "E18's second calibration (registry 2026-11-28 00:05): X = 46,400 measured once more; X used whatever it shows; scores not computed"
+  },
+  {
+   "id": "E18",
+   "issue": 120,
+   "kind": "eval_pairs",
+   "gpu": true,
+   "pairs": 300,
+   "args": [
+    "g_ma",
+    "g_mb",
+    "--procs",
+    "4",
+    "--replays"
+   ],
+   "env": {
+    "ALPHA_DETERMINIZE_B": "32",
+    "ALPHA_SEARCH_ITERATIONS_B": "46400"
+   },
+   "hold": null,
+   "_note": "C6's design at equal time: side B 32 trees, 46,400 iterations in all (registry 2026-11-28 00:05)"
+  }
+ ]
+}

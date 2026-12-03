@@ -1,0 +1,59 @@
+Slowking-Galar @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 144 HP / 252 Def / 112 SpD  
+Relaxed Nature  
+- Thunder Wave  
+- Chilly Reception  
+- Future Sight  
+- Sludge Bomb  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+- Taunt  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Ice Beam  
+- Freeze-Dry  
+- Blizzard  
+- Draco Meteor  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Low Kick  
+- Sucker Punch  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Electric  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Volt Switch  
+- Hurricane  
+- Thunder Wave  
+- Roost

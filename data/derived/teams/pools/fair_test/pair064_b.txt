@@ -1,0 +1,59 @@
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Calm Mind  
+- Moonblast  
+- Fire Blast  
+- Moonlight  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Extreme Speed  
+- Scale Shot  
+- Dragon Dance  
+
+Thundurus-Therian @ Choice Scarf  
+Ability: Volt Absorb  
+Tera Type: Electric  
+EVs: 252 HP / 48 SpD / 208 Spe  
+Timid Nature  
+- Grass Knot  
+- Thunderbolt  
+- Focus Blast  
+- U-turn  
+
+Manaphy @ Leftovers  
+Ability: Hydration  
+Tera Type: Grass  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Take Heart  
+- Substitute  
+- Energy Ball  
+- Stored Power  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 32 HP / 252 Atk / 224 Spe  
+Jolly Nature  
+- Calm Mind  
+- Moonblast  
+- Shadow Ball  
+- Spirit Break  
+
+Klefki @ Light Clay  
+Ability: Prankster  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Reflect  
+- Light Screen  
+- Spikes  
+- Thunder Wave

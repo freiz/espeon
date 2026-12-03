@@ -1,0 +1,59 @@
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Shadow Ball  
+- Stealth Rock  
+- Soft-Boiled  
+- Seismic Toss  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 148 Def / 108 SpD  
+Impish Nature  
+- Defog  
+- Brave Bird  
+- Body Press  
+- Roost  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 Spe  
+Impish Nature  
+- Curse  
+- Waterfall  
+- Rest  
+- Sleep Talk  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Protect  
+- Substitute  
+- Earthquake  
+- Toxic  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Protect  
+- Stealth Rock  
+- Moonlight  
+- Moonblast  
+
+Slowking-Galar @ Leftovers  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD  
+Calm Nature  
+- Trick  
+- Future Sight  
+- Sludge Bomb  
+- Thunder Wave

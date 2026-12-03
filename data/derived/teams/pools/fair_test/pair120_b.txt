@@ -1,0 +1,59 @@
+Basculegion @ Choice Scarf  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Wave Crash  
+- Aqua Jet  
+- Outrage  
+- Icy Wind  
+
+Grimmsnarl @ Choice Band  
+Ability: Pickpocket  
+Tera Type: Dark  
+EVs: 156 HP / 172 Def / 100 SpD / 72 Spe  
+Relaxed Nature  
+- Crunch  
+- Spirit Break  
+- Play Rough  
+- Sucker Punch  
+
+Pawmot @ Life Orb  
+Ability: Natural Cure  
+Tera Type: Electric  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Mach Punch  
+- Double Shock  
+- Close Combat  
+- Ice Punch  
+
+Hatterene @ Air Balloon  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Future Sight  
+- Healing Wish  
+- Draining Kiss  
+- Nuzzle  
+
+Snorlax @ Assault Vest  
+Ability: Thick Fat  
+Tera Type: Poison  
+EVs: 252 Atk / 252 Def  
+Impish Nature  
+- Body Slam  
+- Earthquake  
+- Heat Crash  
+- Brick Break  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ice  
+EVs: 152 HP / 88 Atk / 16 SpD / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Supercell Slam  
+- Knock Off  
+- Earth Power

@@ -1,0 +1,59 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 232 HP / 88 Def / 188 Spe  
+Impish Nature  
+- Close Combat  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Substitute  
+- Synthesis  
+- Encore  
+- Ivy Cudgel  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 108 Def / 252 SpA / 148 Spe  
+Modest Nature  
+- Calm Mind  
+- Dragon Pulse  
+- Thunderbolt  
+- Draco Meteor  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- U-turn  
+- Earthquake  
+- Stone Edge  
+- Grass Knot  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 164 HP / 92 SpA / 252 SpD  
+Modest Nature  
+- Flamethrower  
+- Fire Blast  
+- Psychic Noise  
+- Focus Blast  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 160 HP / 252 Atk / 96 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave

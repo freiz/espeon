@@ -1,0 +1,59 @@
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Dragon Tail  
+- Extreme Speed  
+- Roost  
+- Earthquake  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 248 HP / 84 Atk / 124 SpD / 52 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Sucker Punch  
+- Aqua Cutter  
+
+Gholdengo @ Leftovers  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Trick  
+- Shadow Ball  
+- Recover  
+- Make It Rain  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Water  
+EVs: 252 HP / 212 Def / 44 Spe  
+Bold Nature  
+- Malignant Chain  
+- Recover  
+- Shadow Ball  
+- Hex  
+
+Walking Wake @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Modest Nature  
+- Surf  
+- Flamethrower  
+- Flip Turn  
+- Draco Meteor  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Relaxed Nature  
+- Stealth Rock  
+- Whirlwind  
+- Ruination  
+- Heavy Slam

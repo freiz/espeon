@@ -1,0 +1,54 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+EVs: 252 HP / 252 Def / 4 SpA  
+Relaxed Nature  
+- Surf  
+- U-turn  
+- Roost  
+- Knock Off  
+
+Goodra-Hisui @ Assault Vest  
+Ability: Sap Sipper  
+EVs: 100 Atk / 56 Def / 100 SpA / 252 SpD  
+Sassy Nature  
+- Body Press  
+- Draco Meteor  
+- Flash Cannon  
+- Sludge Wave  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Close Combat  
+- Liquidation  
+- Aqua Jet  
+- Flip Turn  
+
+Greninja @ Choice Specs  
+Ability: Protean  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Surf  
+- Dark Pulse  
+- Ice Beam  
+- Sludge Wave  
+
+Metagross @ Leftovers  
+Ability: Clear Body  
+EVs: 252 HP / 160 Atk / 96 Spe  
+Adamant Nature  
+- Heavy Slam  
+- Psychic Fangs  
+- Knock Off  
+- Bullet Punch  
+
+Kilowattrel @ Life Orb  
+Ability: Volt Absorb  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Air Slash  
+- Thunder  
+- Volt Switch  
+- Roost

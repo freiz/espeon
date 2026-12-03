@@ -1,0 +1,59 @@
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Substitute  
+- Sludge Wave  
+- Energy Ball  
+- Fiery Dance  
+
+Landorus-Therian @ Heavy-Duty Boots  
+Ability: Intimidate  
+Tera Type: Ghost  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Earth Power  
+- Taunt  
+- Earthquake  
+
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Close Combat  
+- Knock Off  
+- U-turn  
+- Bullet Punch  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Volt Switch  
+- Thunderclap  
+- Thunderbolt  
+- Weather Ball  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Sacred Sword  
+- Razor Shell  
+- Knock Off  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Swords Dance  
+- Ice Punch  
+- Close Combat  
+- Knock Off

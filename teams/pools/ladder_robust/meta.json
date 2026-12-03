@@ -1,0 +1,50 @@
+{
+ "kind": "ladder robust (#59 team selection, 2026-11-13)",
+ "from": "#59: 43 seeds (data/derived/teams/pools/cands_nov) + agent variants -> 2 screens -> full score card (400 recent >= 1500 ladder teams, card_nov) -> round robin of the top 10",
+ "note": "the user, 2026-11-13: the six recommended teams; bot_score = the card's weighted overall (opponents by our ladder opponents' rating bands; 400 games each at 400 iterations, both sides our bot); previous pool: ladder_robust_20261109",
+ "records_since": "2026-11-13T00:00:00",
+ "teams": [
+  {
+   "team": "Corviknight|Great Tusk|Kingambit|Ogerpon-Wellspring|Slowking-Galar|Zamazenta",
+   "file": "team_007_1",
+   "bot_score": 0.7845,
+   "card_score_eps15": 0.7612,
+   "style": "balance"
+  },
+  {
+   "team": "Corviknight|Dragapult|Dragonite|Great Tusk|Kingambit|Meowscarada",
+   "file": "team_012",
+   "bot_score": 0.7221,
+   "card_score_eps15": 0.6976,
+   "style": "balance"
+  },
+  {
+   "team": "Cinderace|Corviknight|Ogerpon-Wellspring|Raging Bolt|Slowking-Galar|Ting-Lu",
+   "file": "team_024_2",
+   "bot_score": 0.7098,
+   "card_score_eps15": 0.7014,
+   "style": "balance"
+  },
+  {
+   "team": "Corviknight|Kyurem|Ting-Lu|Toxapex|Weezing-Galar|Zamazenta",
+   "file": "team_011",
+   "bot_score": 0.7439,
+   "card_score_eps15": 0.7359,
+   "style": "balance"
+  },
+  {
+   "team": "Excadrill|Houndstone|Ogerpon-Wellspring|Tyranitar|Zamazenta|Zapdos",
+   "file": "team_018",
+   "bot_score": 0.7594,
+   "card_score_eps15": 0.7354,
+   "style": "balance"
+  },
+  {
+   "team": "Alomomola|Great Tusk|Iron Crown|Sinistcha|Ting-Lu|Zamazenta",
+   "file": "team_026",
+   "bot_score": 0.743,
+   "card_score_eps15": 0.7372,
+   "style": "balance"
+  }
+ ]
+}

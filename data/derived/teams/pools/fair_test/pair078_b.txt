@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Swords Dance  
+- Iron Head  
+- Low Kick  
+
+Sinistcha-Masterpiece @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Calm Mind  
+- Matcha Gotcha  
+- Strength Sap  
+- Shadow Ball  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Sucker Punch  
+- Pyro Ball  
+- Gunk Shot  
+- Flame Charge  
+
+Walking Wake @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flamethrower  
+- Dragon Pulse  
+- Surf  
+
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 248 HP / 44 Atk / 216 Spe  
+Adamant Nature  
+- Earthquake  
+- Stealth Rock  
+- Stone Edge  
+- U-turn  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Fairy  
+EVs: 252 HP / 240 Def / 16 Spe  
+Bold Nature  
+- Moonblast  
+- Knock Off  
+- Moonlight  
+- Calm Mind

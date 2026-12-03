@@ -1,0 +1,59 @@
+Kommo-o @ Throat Spray  
+Ability: Bulletproof  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Clangorous Soul  
+- Flamethrower  
+- Drain Punch  
+- Shadow Claw  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Icicle Crash  
+- Knock Off  
+- Swords Dance  
+- Ice Shard  
+
+Zapdos @ Rocky Helmet  
+Ability: Static  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Discharge  
+- Roost  
+- Volt Switch  
+- Hurricane  
+
+Pecharunt @ Air Balloon  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Malignant Chain  
+- Hex  
+- Recover  
+- Shadow Ball  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Play Rough  
+- Quick Attack  
+- Power Whip  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Earthquake  
+- Iron Head  
+- Knock Off  
+- Ice Spinner

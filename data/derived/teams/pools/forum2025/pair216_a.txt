@@ -1,0 +1,62 @@
+Bronzong @ Air Balloon  
+Ability: Heatproof  
+Tera Type: Grass  
+EVs: 252 HP / 132 Def / 84 SpD / 40 Spe  
+Sassy Nature  
+IVs: 0 Spe  
+- Trick Room  
+- Gyro Ball  
+- Stealth Rock  
+- Psychic  
+
+Reuniclus (F) @ Life Orb  
+Ability: Magic Guard  
+Tera Type: Psychic  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+IVs: 0 Atk  
+- Focus Blast  
+- Trick Room  
+- Shadow Ball  
+- Recover  
+
+Corviknight (M) @ Leftovers  
+Ability: Mirror Armor  
+Tera Type: Flying  
+EVs: 116 Atk / 140 Def / 252 SpD  
+Impish Nature  
+- Defog  
+- Brave Bird  
+- Iron Head  
+- U-turn  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 180 Atk / 4 Def / 72 SpD / 252 Spe  
+Naughty Nature  
+- Brick Break  
+- Destiny Bond  
+- Encore  
+- Fire Punch  
+
+Tyranitar @ Rocky Helmet  
+Ability: Unnerve  
+Tera Type: Rock  
+EVs: 72 HP / 100 Def / 148 SpA / 64 SpD / 124 Spe  
+Quiet Nature  
+IVs: 0 Atk  
+- Thunder  
+- Dragon Pulse  
+- Foul Play  
+- Hydro Pump  
+
+Glastrier @ Assault Vest  
+Ability: Chilling Neigh  
+Tera Type: Ice  
+EVs: 188 HP / 204 Atk / 36 Def / 80 SpD  
+Brave Nature  
+- High Horsepower  
+- Body Press  
+- Avalanche  
+- Icicle Crash

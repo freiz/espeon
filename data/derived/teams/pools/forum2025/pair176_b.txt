@@ -1,0 +1,64 @@
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Shiny: Yes  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Iron Defense  
+- Defog  
+- Body Press  
+- Roost  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 252 HP / 184 Def / 72 Spe  
+Impish Nature  
+- Toxic Spikes  
+- Earthquake  
+- Knock Off  
+- Protect  
+
+Clodsire @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Spikes  
+- Toxic  
+- Recover  
+- Earthquake  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 248 HP / 8 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Toxic  
+- Recover  
+- Haze  
+- Toxic Spikes  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Fire  
+EVs: 252 HP / 212 Def / 44 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Spikes  
+- Roost  
+- Whirlwind  
+
+Alomomola (F) @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Flip Turn  
+- Wish  
+- Protect  
+- Scald

@@ -1,0 +1,59 @@
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 240 HP / 136 Def / 132 Spe  
+Impish Nature  
+- U-turn  
+- Stone Edge  
+- Earth Power  
+- Earthquake  
+
+Gholdengo @ Life Orb  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Thunderbolt  
+- Dazzling Gleam  
+- Make It Rain  
+- Recover  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Psychic Noise  
+- Toxic  
+- Ice Beam  
+- Sludge Bomb  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Extreme Speed  
+- Roost  
+- Outrage  
+
+Cinderace @ Choice Scarf  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 148 HP / 252 Atk / 108 Spe  
+Adamant Nature  
+- U-turn  
+- Pyro Ball  
+- Sucker Punch  
+- High Jump Kick  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Ice Fang  
+- Close Combat  
+- Iron Defense

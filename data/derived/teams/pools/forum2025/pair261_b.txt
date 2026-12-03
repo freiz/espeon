@@ -1,0 +1,61 @@
+Cramorant @ Focus Sash  
+Ability: Gulp Missile  
+Shiny: Yes  
+Tera Type: Ground  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Surf  
+- Hurricane  
+- Defog  
+- Tailwind  
+
+Gallade @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Psycho Cut  
+- Sacred Sword  
+- Shadow Sneak  
+
+Kingambit @ Life Orb  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Swords Dance  
+- Low Kick  
+- Iron Head  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 120 HP / 132 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Sludge Wave  
+- Fiery Dance  
+- Dazzling Gleam  
+- Energy Ball  
+
+Enamorus @ Focus Sash  
+Ability: Contrary  
+Tera Type: Ghost  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Hasty Nature  
+- Moonblast  
+- Superpower  
+- Earth Power  
+- Healing Wish  
+
+Ogerpon-Cornerstone (F) @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Trailblaze  
+- Swords Dance  
+- Ivy Cudgel  
+- Power Whip

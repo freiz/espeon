@@ -1,0 +1,59 @@
+Tyranitar @ Assault Vest  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Low Kick  
+- Stone Edge  
+- Ice Punch  
+- Iron Head  
+
+Excadrill @ Leftovers  
+Ability: Sand Rush  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rock Slide  
+- Rapid Spin  
+- Shadow Claw  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Nasty Plot  
+- Earth Power  
+- Fickle Beam  
+- Giga Drain  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Grass  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Hurricane  
+- Thunder  
+- Roost  
+- Thunder Wave  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Gunk Shot  
+- Sucker Punch  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Scald  
+- Wish  
+- Mirror Coat

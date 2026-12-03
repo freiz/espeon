@@ -1,0 +1,59 @@
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Encore  
+- Moonblast  
+- Spirit Break  
+- Focus Blast  
+
+Iron Leaves @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Psyblade  
+- Swords Dance  
+- Close Combat  
+- Sacred Sword  
+
+Iron Hands @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Brave Nature  
+- Ice Punch  
+- Thunder Punch  
+- Swords Dance  
+- Drain Punch  
+
+Iron Crown @ Choice Scarf  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Focus Blast  
+- Future Sight  
+- Tachyon Cutter  
+- Psychic Noise  
+
+Iron Boulder @ Choice Scarf  
+Ability: Quark Drive  
+Tera Type: Rock  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Zen Headbutt  
+- Mighty Cleave  
+- Close Combat  
+- Earthquake  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Bug Buzz  
+- Fiery Dance  
+- Energy Ball  
+- Sludge Wave

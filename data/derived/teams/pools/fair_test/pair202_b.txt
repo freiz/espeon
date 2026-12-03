@@ -1,0 +1,59 @@
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Rock Slide  
+- Roost  
+- Earthquake  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Grass  
+EVs: 248 HP / 240 Def / 20 Spe  
+Bold Nature  
+- Sludge Bomb  
+- Defog  
+- Flamethrower  
+- Pain Split  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Encore  
+- U-turn  
+- Knock Off  
+- Ivy Cudgel  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+- Earthquake  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Low Kick  
+- Swords Dance  
+- Sucker Punch  
+
+Ceruledge @ Life Orb  
+Ability: Weak Armor  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Bitter Blade  
+- Destiny Bond  
+- Poltergeist

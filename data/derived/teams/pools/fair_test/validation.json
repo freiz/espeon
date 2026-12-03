@@ -1,0 +1,95 @@
+{
+ "ok": true,
+ "checks": {
+  "pairs": {
+   "ok": true,
+   "detail": {
+    "files": 300,
+    "meta": 300
+   }
+  },
+  "each_source_team_instance_once": {
+   "ok": true,
+   "detail": {
+    "games": 300,
+    "distinct": 300
+   }
+  },
+  "games_table_hash": {
+   "ok": true,
+   "detail": null
+  },
+  "games_in_table": {
+   "ok": true,
+   "detail": {
+    "missing": 0
+   }
+  },
+  "inside_window": {
+   "ok": true,
+   "detail": {
+    "outside": 0
+   }
+  },
+  "official_ids": {
+   "ok": true,
+   "detail": null
+  },
+  "ratings": {
+   "ok": true,
+   "detail": {
+    "below": 0
+   }
+  },
+  "composition_once": {
+   "ok": true,
+   "detail": {
+    "sides": 600,
+    "distinct": 600
+   }
+  },
+  "player_cap": {
+   "ok": true,
+   "detail": {
+    "max_pairs_per_player": 3
+   }
+  },
+  "no_own_account": {
+   "ok": true,
+   "detail": {
+    "account_known": true
+   }
+  },
+  "no_own_ladder_game": {
+   "ok": true,
+   "detail": null
+  },
+  "disjoint_from_other_pools": {
+   "ok": true,
+   "detail": {
+    "other_pool_games": 12888
+   }
+  },
+  "stats_file": {
+   "ok": true,
+   "detail": {
+    "month": "2026-10"
+   }
+  },
+  "rates_file": {
+   "ok": true,
+   "detail": null
+  },
+  "shard_unchanged": {
+   "ok": true,
+   "detail": null
+  },
+  "held_out": {
+   "ok": true,
+   "detail": {
+    "heldout_since": 1794614400
+   }
+  }
+ },
+ "validated": "2026-11-22T04:50:34Z"
+}

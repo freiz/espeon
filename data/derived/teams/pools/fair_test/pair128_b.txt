@@ -1,0 +1,59 @@
+Samurott-Hisui @ Black Glasses  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 216 HP / 160 Atk / 68 SpD / 64 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+- Flip Turn  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Body Press  
+- Close Combat  
+- Rapid Spin  
+
+Mamoswine @ Choice Band  
+Ability: Oblivious  
+Tera Type: Ice  
+EVs: 252 HP / 160 Atk / 80 SpD / 16 Spe  
+Adamant Nature  
+- Icicle Crash  
+- Rock Slide  
+- Earthquake  
+- Ice Shard  
+
+Gholdengo @ Heavy-Duty Boots  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Hex  
+- Thunder Wave  
+- Recover  
+- Make It Rain  
+
+Tentacruel @ Heavy-Duty Boots  
+Ability: Clear Body  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Flip Turn  
+- Rapid Spin  
+- Giga Drain  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 200 HP / 132 Def / 176 Spe  
+Adamant Nature  
+- Acrobatics  
+- Earthquake  
+- Knock Off  
+- Iron Head

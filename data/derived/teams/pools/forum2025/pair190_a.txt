@@ -1,0 +1,61 @@
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Fairy  
+EVs: 252 HP / 52 Def / 204 SpD  
+Careful Nature  
+- Salt Cure  
+- Stealth Rock  
+- Protect  
+- Recover  
+
+Weezing-Galar (F) @ Black Sludge  
+Ability: Neutralizing Gas  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Will-O-Wisp  
+- Strange Steam  
+- Defog  
+- Pain Split  
+
+Corviknight (M) @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Brave Bird  
+- Body Press  
+- Roost  
+- Iron Defense  
+
+Dragapult (M) @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Will-O-Wisp  
+- Dragon Darts  
+- Hex  
+- U-turn  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 84 SpA / 176 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Future Sight  
+- Sludge Bomb  
+- Flamethrower  
+- Psychic Noise  
+
+Samurott-Hisui (F) @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Flip Turn  
+- Knock Off

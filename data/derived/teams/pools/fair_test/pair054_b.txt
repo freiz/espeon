@@ -1,0 +1,59 @@
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 232 HP / 20 Def / 132 SpD / 124 Spe  
+Jolly Nature  
+- Substitute  
+- Earth Power  
+- Protect  
+- Freeze-Dry  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- U-turn  
+- Roost  
+- Defog  
+- Brave Bird  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ice Spinner  
+- Headlong Rush  
+- Stealth Rock  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Poison  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Flip Turn  
+- Hydro Pump  
+- Psychic Noise  
+- Ice Beam  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- U-turn  
+- First Impression  
+- Sucker Punch  
+- Leech Life  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Future Sight  
+- Sludge Bomb  
+- Thunder Wave  
+- Toxic Spikes

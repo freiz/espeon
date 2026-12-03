@@ -1,0 +1,74 @@
+{
+ "run": "C7-r4",
+ "issue": 74,
+ "pairs": 300,
+ "time": "2026-11-25T01:48:13-0800",
+ "code": {
+  "commit": "b4031c94b793ad59485c4b0d47b86315b9c89c93",
+  "dirty_files": [],
+  "diff_sha256": null
+ },
+ "frozen": {
+  "data/train/v75/runs/r2-gen1-spall/best.safetensors": "65f8e9055df4e8560a8b18a66c965d214deb79d9cd59ded6504bd51648feeb69",
+  "data/train/v75/runs/r2-gen1-spall/best.pt": "236e16b82ed3541b6f575eb2aa49b48cc8d32438fceda8659432bd9c1e7ba0fd",
+  "data/train/v75/runs/r2-gen1-spall/config.json": "9bbfe498bc7c2fd38289d182367023a55e47cc2152eece3535ce95802c23574f",
+  "setmodel": "ba44549ecc5ea91ab5cf7fe10729e69e8b0707ce775e8891abbec9a7ce0b46b5",
+  "belief/belief_model.pkl": "59b67e4ecbc5115707eec915f30421ef7c13e7c97c9229fe8db9dfeaf89de56e",
+  "belief/reveal_model.pkl": "9ae5984ab6ce8e41bc388d479388be8b144707987552ae2bd2d217f17f91f706",
+  "setmodel/reveal_rates.json": "45d2c9307d2eef6c5442cff651e144d4823d9c230ef57a716e5ee5d50feecbf5"
+ },
+ "showdown": {
+  "commit": "965a535ef892d13cd68cf75c076db26f9f32842a",
+  "dirty_files": [
+   "package-lock.json"
+  ],
+  "diff_sha256": "b93d6c79879685993b33d827ffd38acff213830777ee1eb82918ca7f17d2257c"
+ },
+ "engine": {
+  "poke_engine_patch": "0.0.48 + alpha-poke patch",
+  "patches_tree": "2912c84dfd68d8373859f348985667d58e3019c7",
+  "poke_engine_file": ".venv/lib/python3.12/site-packages/poke_engine/__init__.py",
+  "poke_engine_sha256": "1c0ea75c3436415e1d97348437d86cfb5e8634bce721b26d701d53f5a0243244",
+  "alpha_search_file": ".venv/lib/python3.12/site-packages/alpha_search/__init__.py",
+  "alpha_search_sha256": "ef831520057cee4bf4a359505002ecdf5234ee1f2de1f4862b1301a2da3728e9"
+ },
+ "pool": {
+  "path": "data/derived/teams/pools/fair_test",
+  "meta_sha256": "01168e7fb0e147951575b1fd7531ab85479ce8793424b0ae4cd794400c3ee893"
+ },
+ "hardware": {
+  "cpu": "AMD Ryzen 9 7900X 12-Core Processor",
+  "cores": 20,
+  "mem_kb": 49329184,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 12282 MiB, 596.49"
+ },
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_ORACLE_A": "sets",
+  "ALPHA_SEARCH_ITERATIONS": "1600",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "command": [
+  ".venv/bin/python",
+  "scripts/eval/eval_pairs.py",
+  "g_ma",
+  "g_mb",
+  "--procs",
+  "4",
+  "--replays",
+  "--pool",
+  "data/derived/teams/pools/fair_test",
+  "--pairs",
+  "300",
+  "--log-dir",
+  "data/eval/paper/C7-r4"
+ ]
+}

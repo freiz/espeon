@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 24 Atk / 124 Def / 108 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Acrobatics  
+- Earthquake  
+- U-turn  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 248 HP / 196 Def / 64 Spe  
+Bold Nature  
+- Make It Rain  
+- Shadow Ball  
+- Dazzling Gleam  
+- Recover  
+
+Deoxys-Speed @ Light Clay  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 248 HP / 200 SpD / 60 Spe  
+Timid Nature  
+- Light Screen  
+- Psycho Boost  
+- Knock Off  
+- Reflect  
+
+Glimmora @ Focus Sash  
+Ability: Corrosion  
+Tera Type: Flying  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Mortal Spin  
+- Sludge Wave  
+- Stealth Rock  
+- Power Gem  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Horn Leech  
+- Swords Dance  
+- Knock Off  
+- Ivy Cudgel  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Sucker Punch  
+- Low Kick  
+- Kowtow Cleave

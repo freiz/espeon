@@ -1,0 +1,61 @@
+Skeledirge @ Leftovers  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Torch Song  
+- Hex  
+- Slack Off  
+- Will-O-Wisp  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Giga Drain  
+- Fickle Beam  
+- Earth Power  
+- Nasty Plot  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Earthquake  
+- Ruination  
+- Stone Edge  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Brave Bird  
+- Roost  
+- Defog  
+- Body Press  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 8 Def / 152 SpA / 96 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Psyshock  
+- Sludge Bomb  
+- Flamethrower  
+- Ice Beam  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Crunch  
+- Roar

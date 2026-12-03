@@ -1,0 +1,61 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 196 Def / 52 SpA / 12 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Hurricane  
+- U-turn  
+- Roost  
+- Weather Ball  
+
+Meowscarada @ Heavy-Duty Boots  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Flower Trick  
+- Triple Axel  
+- U-turn  
+
+Talonflame @ Choice Specs  
+Ability: Gale Wings  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Overheat  
+- Flamethrower  
+- Air Slash  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Power Whip  
+- U-turn  
+- Play Rough  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 236 HP / 16 Atk / 36 Def / 216 SpD / 4 Spe  
+Careful Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Earthquake  
+- Knock Off  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Hydro Steam  
+- Flamethrower  
+- Dragon Pulse  
+- Draco Meteor

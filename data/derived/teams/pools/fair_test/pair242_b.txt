@@ -1,0 +1,59 @@
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 248 HP / 8 SpA / 252 SpD  
+Calm Nature  
+- Stealth Rock  
+- Body Press  
+- Earth Power  
+- Will-O-Wisp  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Flamethrower  
+- Hydro Steam  
+- Knock Off  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 108 HP / 252 SpA / 148 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Thunderclap  
+- Draco Meteor  
+- Volt Switch  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Brave Bird  
+- Roost  
+- Body Press  
+- U-turn  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 120 HP / 136 Atk / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Close Combat  
+- Taunt  
+- Head Smash  
+
+Ceruledge @ Life Orb  
+Ability: Weak Armor  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Poltergeist  
+- Bitter Blade  
+- Bulk Up

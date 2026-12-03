@@ -1,0 +1,59 @@
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 40 HP / 80 Def / 252 SpA / 136 Spe  
+Modest Nature  
+- Earth Power  
+- Ice Beam  
+- Blizzard  
+- Freeze-Dry  
+
+Hatterene @ Focus Sash  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpA  
+Quiet Nature  
+- Psychic Noise  
+- Healing Wish  
+- Mystical Fire  
+- Draining Kiss  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fighting  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- High Jump Kick  
+- Bulk Up  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Inner Focus  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Roost  
+- Extreme Speed  
+- Dragon Claw  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Ice Spinner  
+- Rapid Spin  
+
+Slowking-Galar @ Eject Button  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Future Sight  
+- Chilly Reception  
+- Ice Beam  
+- Focus Blast

@@ -1,0 +1,62 @@
+Araquanid @ Choice Band  
+Ability: Water Bubble  
+Tera Type: Water  
+EVs: 224 HP / 252 Atk / 32 Spe  
+Adamant Nature  
+- Liquidation  
+- Leech Life  
+- Mirror Coat  
+- Sticky Web  
+
+Hoopa-Unbound @ Salac Berry  
+Ability: Magician  
+Tera Type: Poison  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Dark Pulse  
+- Psyshock  
+- Focus Blast  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Calm Mind  
+- Encore  
+
+Toxtricity @ Throat Spray  
+Ability: Punk Rock  
+Tera Type: Normal  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Boomburst  
+- Overdrive  
+- Encore  
+- Shift Gear  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Extreme Speed  
+- Earthquake  
+- Ice Spinner  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Earth Power  
+- Steel Beam  
+- Rapid Spin  
+- Stealth Rock

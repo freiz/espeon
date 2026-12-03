@@ -1,0 +1,59 @@
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 248 HP / 84 Atk / 4 Def / 120 SpD / 52 Spe  
+Adamant Nature  
+- Swords Dance  
+- Ceaseless Edge  
+- Razor Shell  
+- Aqua Cutter  
+
+Great Tusk @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Taunt  
+- Rapid Spin  
+- Stealth Rock  
+- Head Smash  
+
+Iron Crown @ Focus Sash  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 84 HP / 172 SpA / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Psychic  
+- Calm Mind  
+- Tachyon Cutter  
+
+Slowking-Galar @ Terrain Extender  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Ice Beam  
+- Chilly Reception  
+- Thunder Wave  
+- Sludge Bomb  
+
+Enamorus @ Focus Sash  
+Ability: Contrary  
+Tera Type: Ground  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Hasty Nature  
+- Moonblast  
+- Healing Wish  
+- Mystical Fire  
+- Earth Power  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Water  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Shadow Ball  
+- Malignant Chain  
+- Parting Shot  
+- Recover

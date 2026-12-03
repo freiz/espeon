@@ -1,0 +1,62 @@
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Ground  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Mirror Coat  
+- Body Slam  
+- Scald  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD  
+IVs: 0 Atk  
+- Chilly Reception  
+- Future Sight  
+- Sludge Bomb  
+- Ice Beam  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Pain Split  
+- Will-O-Wisp  
+- Strange Steam  
+- Defog  
+
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Ice Fang  
+- Stone Edge  
+- Crunch  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def  
+Bold Nature  
+IVs: 0 Atk  
+- Malignant Chain  
+- Recover  
+- Parting Shot  
+- Shadow Ball  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Ice Beam  
+- Earth Power  
+- Freeze-Dry  
+- Draco Meteor

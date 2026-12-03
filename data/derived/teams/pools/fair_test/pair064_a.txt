@@ -1,0 +1,59 @@
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earthquake  
+- Rapid Spin  
+- Protect  
+- Steel Beam  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 144 HP / 252 Atk / 112 Spe  
+Adamant Nature  
+- U-turn  
+- Wood Hammer  
+- Grassy Glide  
+- Knock Off  
+
+Raging Bolt @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Calm Mind  
+- Dragon Pulse  
+- Thunderclap  
+- Thunder  
+
+Ting-Lu @ Rocky Helmet  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Taunt  
+- Spikes  
+- Ruination  
+- Stealth Rock  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 228 HP / 112 Def / 168 Spe  
+Jolly Nature  
+- Body Press  
+- Crunch  
+- Close Combat  
+- Light Screen  
+
+Dragapult @ Life Orb  
+Ability: Infiltrator  
+Tera Type: Fairy  
+EVs: 232 Atk / 52 SpA / 224 Spe  
+Lonely Nature  
+- Shadow Ball  
+- Draco Meteor  
+- Dragon Darts  
+- Will-O-Wisp

@@ -1,0 +1,68 @@
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Stealth Rock  
+- Earthquake  
+- Dragon Tail  
+- Spikes  
+
+Rotom-Wash @ Leftovers  
+Ability: Levitate  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Hydro Pump  
+- Will-O-Wisp  
+- Pain Split  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Draco Meteor  
+- Flamethrower  
+- U-turn  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Fiery Dance  
+- Sludge Wave  
+- Energy Ball  
+- Psychic  
+
+Clefable @ Leftovers  
+Ability: Unaware  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Thunder Wave  
+- Flamethrower  
+- Moonlight  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Shiny: Yes  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Swords Dance  
+- Kowtow Cleave  
+- Sucker Punch  
+- Low Kick

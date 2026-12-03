@@ -1,0 +1,59 @@
+Hoopa-Unbound @ Choice Scarf  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Lonely Nature  
+- Zen Headbutt  
+- Drain Punch  
+- Hyperspace Fury  
+- Knock Off  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Dragon  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Parting Shot  
+- Malignant Chain  
+- Foul Play  
+- Shadow Ball  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- U-turn  
+- Earthquake  
+- Stone Edge  
+- Grass Knot  
+
+Cinderace @ Normal Gem  
+Ability: Libero  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Court Change  
+- U-turn  
+- Will-O-Wisp  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Scald  
+- Mirror Coat  
+- Aqua Jet  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Moonblast  
+- Shadow Ball  
+- Aura Sphere  
+- Vacuum Wave

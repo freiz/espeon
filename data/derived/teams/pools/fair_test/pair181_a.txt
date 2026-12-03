@@ -1,0 +1,59 @@
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Fang  
+- Crunch  
+- Close Combat  
+- Heavy Slam  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 168 HP / 88 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Rapid Spin  
+- Earth Power  
+- Earthquake  
+
+Araquanid @ Assault Vest  
+Ability: Water Bubble  
+Tera Type: Ghost  
+EVs: 248 HP / 40 Def / 176 SpA / 44 SpD  
+Quiet Nature  
+- Surf  
+- Endeavor  
+- Mirror Coat  
+- Lunge  
+
+Gholdengo @ Choice Specs  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Focus Blast  
+- Steel Beam  
+- Shadow Ball  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Scale Shot  
+- Ice Beam  
+- Freeze-Dry  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Ice Spinner  
+- Roost  
+- Hurricane

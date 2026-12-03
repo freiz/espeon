@@ -1,0 +1,59 @@
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Razor Shell  
+- Taunt  
+- Ceaseless Edge  
+- Sucker Punch  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Volt Switch  
+- Earthquake  
+- Rapid Spin  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Focus Blast  
+- Thunder Wave  
+- Shadow Ball  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Dark Pulse  
+- Sludge Bomb  
+- Focus Blast  
+- Ice Beam  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Poison  
+EVs: 248 HP / 232 Def / 28 Spe  
+Bold Nature  
+- Shadow Ball  
+- Nasty Plot  
+- Malignant Chain  
+- Parting Shot  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Low Kick  
+- Iron Head  
+- Swords Dance  
+- Sucker Punch

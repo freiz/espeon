@@ -1,0 +1,59 @@
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Thunderbolt  
+- Thunderclap  
+- Draco Meteor  
+- Calm Mind  
+
+Zamazenta @ Heavy-Duty Boots  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 184 HP / 72 Def / 252 Spe  
+Jolly Nature  
+- Heavy Slam  
+- Body Press  
+- Iron Defense  
+- Roar  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Icicle Spear  
+- Freeze-Dry  
+- Blizzard  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 32 HP / 252 Atk / 224 Spe  
+Jolly Nature  
+- Earthquake  
+- U-turn  
+- Taunt  
+- Weather Ball  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 Atk / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Sucker Punch  
+- Low Kick  
+- Kowtow Cleave  
+
+Deoxys-Speed @ Eject Pack  
+Ability: Pressure  
+Tera Type: Grass  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Psycho Boost  
+- Ice Beam  
+- Thunderbolt

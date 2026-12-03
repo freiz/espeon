@@ -1,0 +1,59 @@
+Indeedee @ Terrain Extender  
+Ability: Psychic Surge  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Expanding Force  
+- Encore  
+- Healing Wish  
+- Trick Room  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 80 HP / 4 Def / 172 SpA / 252 Spe  
+Timid Nature  
+- Psyshock  
+- Expanding Force  
+- Psychic  
+- Calm Mind  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 252 HP / 108 Def / 40 SpA / 108 SpD  
+Calm Nature  
+- Skill Swap  
+- Stealth Rock  
+- Psycho Boost  
+- Psychic Noise  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Electric  
+EVs: 252 HP / 88 Atk / 168 Spe  
+Jolly Nature  
+- Stone Edge  
+- Crunch  
+- Close Combat  
+- Heavy Slam  
+
+Roaring Moon @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Acrobatics  
+- Knock Off  
+- Outrage  
+- Earthquake  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Trailblaze  
+- Ivy Cudgel  
+- Swords Dance  
+- Play Rough

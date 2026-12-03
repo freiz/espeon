@@ -1,0 +1,71 @@
+{
+ "run": "C4",
+ "pairs": 300,
+ "primary": {
+  "pairs": 300,
+  "score": 0.7,
+  "ci95": 0.0346,
+  "interval": [
+   0.6654,
+   0.7346
+  ],
+  "bootstrap95": [
+   0.665,
+   0.735
+  ],
+  "pair_sd": 0.306,
+  "elo": 147.2,
+  "elo95": [
+   119.4,
+   176.9
+  ],
+  "advantage": true
+ },
+ "weighted": {
+  "score": 0.7236,
+  "bootstrap95": [
+   0.6719,
+   0.7732
+  ],
+  "kish_n": 139.2,
+  "assigned_games": 1205,
+  "reading": "inside the unweighted interval"
+ },
+ "rated_1500": {
+  "pairs": 119,
+  "score": 0.7353,
+  "ci95": 0.0534,
+  "interval": [
+   0.6819,
+   0.7887
+  ],
+  "bootstrap95": [
+   0.6807,
+   0.7899
+  ],
+  "pair_sd": 0.297,
+  "elo": 177.5,
+  "elo95": [
+   132.5,
+   228.8
+  ],
+  "advantage": true,
+  "of": 119
+ },
+ "clustered": {
+  "components": 195,
+  "bootstrap95": [
+   0.6646,
+   0.7359
+  ]
+ },
+ "replicates": [
+  "C4"
+ ],
+ "outcomes": {
+  "2-0": 140,
+  "1-1": 140,
+  "0-2": 20
+ },
+ "log": "data/eval/paper/checked/C4-300.jsonl (all 300 pairs, for v2)"
+}

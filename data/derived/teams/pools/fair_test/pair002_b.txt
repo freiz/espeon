@@ -1,0 +1,59 @@
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 252 HP / 236 Def / 20 SpD  
+Bold Nature  
+- U-turn  
+- Flamethrower  
+- Roost  
+- Roar  
+
+Ogerpon @ Scope Lens  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Ivy Cudgel  
+- Low Kick  
+- Encore  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Chilly Reception  
+- Thunder Wave  
+- Sludge Bomb  
+- Future Sight  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Wish  
+- Tickle  
+- Body Slam  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 156 HP / 64 Atk / 96 SpD / 192 Spe  
+Jolly Nature  
+- Earth Power  
+- Stealth Rock  
+- Earthquake  
+- Iron Head  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 160 HP / 96 SpA / 252 Spe  
+Modest Nature  
+- Calm Mind  
+- Shadow Ball  
+- Moonblast  
+- Close Combat

@@ -1,0 +1,59 @@
+Iron Crown @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Psychic Noise  
+- Focus Blast  
+- Tachyon Cutter  
+
+Zamazenta @ Assault Vest  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Iron Head  
+- Crunch  
+- Ice Fang  
+
+Hawlucha @ Grassy Seed  
+Ability: Mold Breaker  
+Tera Type: Steel  
+EVs: 184 HP / 252 Atk / 8 SpD / 64 Spe  
+Adamant Nature  
+- Close Combat  
+- Defog  
+- Encore  
+- U-turn  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Clear Body  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dragon Darts  
+- U-turn  
+- Draco Meteor  
+- Phantom Force  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- U-turn  
+- Ivy Cudgel  
+- Encore  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Stealth Rock  
+- Whirlwind  
+- Earthquake  
+- Spikes

@@ -1,0 +1,59 @@
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Salt Cure  
+- Stealth Rock  
+- Protect  
+- Recover  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Defog  
+- Protect  
+- Roost  
+- Brave Bird  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Waterfall  
+- Sleep Talk  
+- Rest  
+- Earthquake  
+
+Toxapex @ Leftovers  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Baneful Bunker  
+- Recover  
+- Infestation  
+- Haze  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ghost  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Knock Off  
+- Acrobatics  
+- Toxic  
+- Protect  
+
+Clodsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 104 Def / 152 SpD  
+Careful Nature  
+- Stealth Rock  
+- Poison Jab  
+- Haze  
+- Spikes

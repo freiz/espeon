@@ -1,0 +1,59 @@
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Water  
+EVs: 252 Atk / 64 SpD / 192 Spe  
+Jolly Nature  
+- Earthquake  
+- Rapid Spin  
+- Volt Switch  
+- Steel Beam  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- U-turn  
+- Earth Power  
+- Grass Knot  
+- Weather Ball  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Shadow Ball  
+- Trick  
+- Thunderbolt  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 Atk / 252 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Iron Defense  
+- Body Press  
+- Roar  
+- Light Screen  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Moonblast  
+- Surf  
+- Whirlpool  
+- Psychic Noise

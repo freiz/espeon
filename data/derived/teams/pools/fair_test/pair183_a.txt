@@ -1,0 +1,59 @@
+Pecharunt @ Air Balloon  
+Ability: Poison Puppeteer  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Shadow Ball  
+- Nasty Plot  
+- Malignant Chain  
+- Recover  
+
+Darkrai @ Expert Belt  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Will-O-Wisp  
+- Ice Beam  
+- Sludge Bomb  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Grass  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Energy Ball  
+- Surf  
+- Moonblast  
+- Hydro Pump  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Impish Nature  
+- Stealth Rock  
+- Recover  
+- Salt Cure  
+- Ice Punch  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Roost  
+- Iron Defense  
+- Taunt  
+- Whirlwind  
+
+Ting-Lu @ Rocky Helmet  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Whirlwind  
+- Spikes  
+- Heavy Slam  
+- Earthquake

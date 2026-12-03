@@ -1,0 +1,61 @@
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Grassy Glide  
+- Knock Off  
+- Wood Hammer  
+- Drain Punch  
+
+Slowking-Galar (F) @ Shuca Berry  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Chilly Reception  
+- Toxic  
+- Future Sight  
+- Slack Off  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Will-O-Wisp  
+- Roost  
+- U-turn  
+- Flamethrower  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Naive Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Vacuum Wave  
+- Destiny Bond  
+- Thunderbolt  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Knock Off  
+- Roar  
+- Rapid Spin  
+
+Ogerpon-Cornerstone (F) @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Horn Leech  
+- Knock Off  
+- Swords Dance

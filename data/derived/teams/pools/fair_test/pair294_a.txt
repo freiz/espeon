@@ -1,0 +1,59 @@
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Flying  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Timid Nature  
+- Power Gem  
+- Mortal Spin  
+- Sludge Bomb  
+- Earth Power  
+
+Hatterene @ Assault Vest  
+Ability: Magic Bounce  
+Tera Type: Dark  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Mystical Fire  
+- Future Sight  
+- Draining Kiss  
+- Dazzling Gleam  
+
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Def / 4 SpD / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Close Combat  
+- Ice Fang  
+- Crunch  
+
+Enamorus @ Life Orb  
+Ability: Contrary  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Substitute  
+- Moonblast  
+- Draining Kiss  
+- Healing Wish  
+
+Gholdengo @ Leftovers  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 156 HP / 188 SpA / 164 Spe  
+Modest Nature  
+- Make It Rain  
+- Recover  
+- Dazzling Gleam  
+- Focus Blast  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Bulk Up  
+- Headlong Rush  
+- Close Combat

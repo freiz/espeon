@@ -1,0 +1,59 @@
+Keldeo-Resolute @ Choice Specs  
+Ability: Justified  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Vacuum Wave  
+- Flip Turn  
+- Surf  
+- Secret Sword  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Earthquake  
+- Outrage  
+- Roost  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 160 HP / 32 Atk / 252 SpD / 64 Spe  
+Adamant Nature  
+- Flip Turn  
+- Ceaseless Edge  
+- Razor Shell  
+- Knock Off  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Thunder Wave  
+- Sludge Bomb  
+- Future Sight  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Knock Off  
+- Stealth Rock  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Volt Switch  
+- Roost  
+- Hurricane  
+- Thunder Wave

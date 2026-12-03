@@ -1,0 +1,59 @@
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Steel  
+EVs: 252 HP / 208 SpA / 48 SpD  
+Modest Nature  
+- Moonblast  
+- Flip Turn  
+- Surf  
+- Psychic Noise  
+
+Grimmsnarl @ Leftovers  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Trick  
+- Crunch  
+- Sucker Punch  
+- Play Rough  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Mortal Spin  
+- Mud Shot  
+- Spikes  
+- Power Gem  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Fighting  
+EVs: 72 HP / 252 SpA / 184 Spe  
+Modest Nature  
+- Roost  
+- Thunderbolt  
+- Volt Switch  
+- Discharge  
+
+Dondozo @ Choice Band  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Avalanche  
+- Crunch  
+- Body Press  
+- Outrage  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Ice  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Roar  
+- Encore  
+- Freeze-Dry  
+- Blizzard

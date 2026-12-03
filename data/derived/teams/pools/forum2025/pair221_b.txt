@@ -1,0 +1,63 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Water  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Sludge Bomb  
+- Ice Beam  
+- Trick  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Scald  
+- Flip Turn  
+- Wish  
+- Protect  
+
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Earthquake  
+- Smack Down  
+- Substitute  
+
+Goodra-Hisui @ Leftovers  
+Ability: Sap Sipper  
+Tera Type: Flying  
+EVs: 252 HP / 48 SpA / 208 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Ice Beam  
+- Thunderbolt  
+- Flash Cannon  
+- Fire Blast  
+
+Pecharunt @ Red Card  
+Ability: Poison Puppeteer  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Malignant Chain  
+- Hex  
+- Parting Shot  
+- Recover

@@ -1,0 +1,88 @@
+[
+ {
+  "comparison": "C5",
+  "replicates": [
+   "C5",
+   "C5-r2"
+  ],
+  "scored": 1200,
+  "games": 1200,
+  "identical_to_another": 0,
+  "without_replay": 0,
+  "share": 0.0,
+  "within_limit": true
+ },
+ {
+  "comparison": "C6",
+  "replicates": [
+   "C6",
+   "C6-r2",
+   "C6-r3",
+   "C6-r4"
+  ],
+  "scored": 2400,
+  "games": 2400,
+  "identical_to_another": 0,
+  "without_replay": 0,
+  "share": 0.0,
+  "within_limit": true
+ },
+ {
+  "comparison": "C7",
+  "replicates": [
+   "C7",
+   "C7-r2",
+   "C7-r3",
+   "C7-r4"
+  ],
+  "scored": 2400,
+  "games": 2400,
+  "identical_to_another": 0,
+  "without_replay": 0,
+  "share": 0.0,
+  "within_limit": true
+ },
+ {
+  "comparison": "C8",
+  "replicates": [
+   "C8",
+   "C8-r2",
+   "C8-r3",
+   "C8-r4"
+  ],
+  "scored": 2400,
+  "games": 2400,
+  "identical_to_another": 0,
+  "without_replay": 0,
+  "share": 0.0,
+  "within_limit": true
+ },
+ {
+  "comparison": "C9",
+  "replicates": [
+   "C9",
+   "C9-r2",
+   "C9-r3",
+   "C9-r4"
+  ],
+  "scored": 2400,
+  "games": 2400,
+  "identical_to_another": 0,
+  "without_replay": 0,
+  "share": 0.0,
+  "within_limit": true
+ },
+ {
+  "comparison": "C11",
+  "replicates": [
+   "C11",
+   "C11-r2"
+  ],
+  "scored": 1200,
+  "games": 1200,
+  "identical_to_another": 0,
+  "without_replay": 0,
+  "share": 0.0,
+  "within_limit": true
+ }
+]

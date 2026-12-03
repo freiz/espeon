@@ -1,0 +1,59 @@
+Iron Crown @ Weakness Policy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Psyshock  
+- Volt Switch  
+- Tachyon Cutter  
+- Calm Mind  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Brick Break  
+- Sucker Punch  
+- Sacred Sword  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 4 HP / 252 Def / 252 SpA  
+Modest Nature  
+- Hurricane  
+- Discharge  
+- Thunder Wave  
+- Volt Switch  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- U-turn  
+- Shadow Ball  
+- Sucker Punch  
+- Flamethrower  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 Spe  
+Impish Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Rapid Spin  
+- Knock Off  
+
+Iron Boulder @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Close Combat  
+- Mighty Cleave  
+- Substitute

@@ -1,0 +1,59 @@
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Healing Wish  
+- Will-O-Wisp  
+- Encore  
+- Weather Ball  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 168 HP / 144 Atk / 52 Def / 144 Spe  
+Adamant Nature  
+- Earthquake  
+- Iron Head  
+- Dragon Claw  
+- Acrobatics  
+
+Alomomola @ Eject Button  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Def / 252 SpD  
+Sassy Nature  
+- Wish  
+- Scald  
+- Flip Turn  
+- Protect  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 244 SpA / 12 SpD / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Draco Meteor  
+- Flip Turn  
+- Dragon Pulse  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Bug  
+EVs: 4 HP / 252 Atk / 252 SpD  
+Adamant Nature  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+- Brick Break  
+
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 56 HP / 200 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Smack Down

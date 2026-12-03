@@ -1,0 +1,59 @@
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Earthquake  
+- Rapid Spin  
+- Stealth Rock  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Iron Head  
+- Sucker Punch  
+- Swords Dance  
+- Low Kick  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+- U-turn  
+- Roost  
+- Hurricane  
+- Roar  
+
+Dragapult @ Choice Specs  
+Ability: Clear Body  
+Tera Type: Ghost  
+EVs: 60 Atk / 196 SpA / 252 Spe  
+Naive Nature  
+- U-turn  
+- Astonish  
+- Draco Meteor  
+- Hex  
+
+Meowscarada @ Choice Scarf  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Triple Axel  
+- Play Rough  
+- Flower Trick  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Aqua Cutter  
+- Aqua Jet  
+- Razor Shell

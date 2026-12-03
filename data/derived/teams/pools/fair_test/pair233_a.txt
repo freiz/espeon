@@ -1,0 +1,59 @@
+Comfey @ Life Orb  
+Ability: Triage  
+Tera Type: Steel  
+EVs: 252 HP / 8 Def / 248 SpA  
+Modest Nature  
+- Calm Mind  
+- Substitute  
+- Draining Kiss  
+- Stored Power  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Ice Beam  
+- Psychic  
+- Nasty Plot  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Stealth Rock  
+
+Corviknight @ Leftovers  
+Ability: Mirror Armor  
+Tera Type: Steel  
+EVs: 248 HP / 228 Def / 32 Spe  
+Relaxed Nature  
+- Reflect  
+- Light Screen  
+- Roost  
+- Defog  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Ice Beam  
+- Fire Blast  
+- Psychic Noise  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 244 Atk / 12 Def / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Synthesis  
+- Taunt  
+- U-turn

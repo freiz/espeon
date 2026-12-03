@@ -1,0 +1,59 @@
+Pelipper @ Choice Specs  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Weather Ball  
+- Hurricane  
+- Surf  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Thunder  
+- Draco Meteor  
+- Thunderclap  
+- Roar  
+
+Overqwil @ Life Orb  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Gunk Shot  
+- Destiny Bond  
+- Crunch  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Liquidation  
+- Flip Turn  
+- Close Combat  
+- Aqua Jet  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Steel Beam  
+- Stealth Rock  
+- Knock Off  
+- High Horsepower  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fire  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave  
+- Sucker Punch

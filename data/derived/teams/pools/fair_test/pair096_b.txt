@@ -1,0 +1,59 @@
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Spikes  
+- Earthquake  
+- Stealth Rock  
+- Dragon Tail  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- Roar  
+- U-turn  
+- Roost  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Spikes  
+- Mud Shot  
+- Power Gem  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Trailblaze  
+- Horn Leech  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Make It Rain  
+- Shadow Ball  
+- Thunderbolt  
+
+Zarude @ Leftovers  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 32 HP / 252 Atk / 4 Def / 16 SpD / 204 Spe  
+Jolly Nature  
+- Power Whip  
+- Close Combat  
+- Jungle Healing  
+- Swords Dance

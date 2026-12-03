@@ -1,0 +1,59 @@
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Trick  
+- Make It Rain  
+- Dazzling Gleam  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Stealth Rock  
+- Rapid Spin  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Clear Body  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Draco Meteor  
+- Flamethrower  
+- Fire Blast  
+- Hex  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 224 HP / 252 Atk / 32 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Kowtow Cleave  
+- Iron Head  
+
+Dragonite @ Choice Band  
+Ability: Multiscale  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Ice Spinner  
+- Extreme Speed  
+- Hurricane  
+
+Samurott-Hisui @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Aqua Cutter  
+- Razor Shell  
+- Sucker Punch  
+- Knock Off

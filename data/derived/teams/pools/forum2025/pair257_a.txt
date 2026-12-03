@@ -1,0 +1,65 @@
+Hatterene @ Focus Sash  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Quiet Nature  
+IVs: 0 Atk / 0 Spe  
+- Psychic  
+- Misty Explosion  
+- Healing Wish  
+- Trick Room  
+
+Farigiraf @ Throat Spray  
+Ability: Armor Tail  
+Tera Type: Ghost  
+EVs: 236 HP / 252 SpA / 20 SpD  
+Quiet Nature  
+IVs: 0 Atk / 0 Spe  
+- Nasty Plot  
+- Hyper Voice  
+- Shadow Ball  
+- Trick Room  
+
+Mimikyu @ Life Orb  
+Ability: Disguise  
+Tera Type: Ghost  
+EVs: 228 HP / 252 Atk / 28 Def  
+Brave Nature  
+IVs: 0 SpA / 0 Spe  
+- Play Rough  
+- Shadow Sneak  
+- Curse  
+- Trick Room  
+
+Slither Wing @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 108 HP / 252 Atk / 148 Def  
+Brave Nature  
+IVs: 0 SpA / 0 Spe  
+- First Impression  
+- U-turn  
+- Close Combat  
+- Flare Blitz  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 204 HP / 252 Atk / 52 SpD  
+Brave Nature  
+IVs: 0 SpA / 0 Spe  
+- Swords Dance  
+- Facade  
+- Earthquake  
+- Crunch  
+
+Torkoal @ Choice Specs  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 252 HP / 4 Def / 252 SpA  
+Quiet Nature  
+IVs: 0 Atk / 0 Spe  
+- Eruption  
+- Flamethrower  
+- Solar Beam  
+- Earth Power

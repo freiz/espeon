@@ -1,0 +1,59 @@
+Bellibolt @ Leftovers  
+Ability: Electromorphosis  
+Tera Type: Bug  
+EVs: 128 Def / 252 SpA / 128 SpD  
+Modest Nature  
+- Toxic  
+- Discharge  
+- Parabolic Charge  
+- Thunder  
+
+Rillaboom @ Life Orb  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 HP / 252 Atk / 4 Def  
+Jolly Nature  
+- Wood Hammer  
+- Knock Off  
+- U-turn  
+- Grassy Glide  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 52 SpA / 184 SpD  
+Sassy Nature  
+- Flip Turn  
+- Wish  
+- Mirror Coat  
+- Facade  
+
+Tinkaton @ Air Balloon  
+Ability: Pickpocket  
+Tera Type: Ghost  
+EVs: 252 HP / 52 Atk / 204 Def  
+Impish Nature  
+- Gigaton Hammer  
+- Stealth Rock  
+- Encore  
+- Thunder Wave  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Supercell Slam  
+- Close Combat  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Fire Blast  
+- Thunder Wave  
+- Dragon Darts

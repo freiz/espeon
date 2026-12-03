@@ -1,0 +1,59 @@
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Wish  
+- Flip Turn  
+- Healing Wish  
+- Scald  
+
+Tyranitar @ Choice Band  
+Ability: Sand Stream  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Earthquake  
+- Stone Edge  
+- Low Kick  
+
+Ogerpon-Cornerstone @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Stomping Tantrum  
+- Power Whip  
+- Ivy Cudgel  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 216 Def / 24 SpD / 20 Spe  
+Relaxed Nature  
+- Stealth Rock  
+- Earthquake  
+- U-turn  
+- Rock Tomb  
+
+Goodra-Hisui @ Assault Vest  
+Ability: Gooey  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Acid Spray  
+- Sludge Bomb  
+- Ice Beam  
+- Knock Off  
+
+Excadrill @ Air Balloon  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Rapid Spin  
+- Iron Head  
+- Rock Tomb

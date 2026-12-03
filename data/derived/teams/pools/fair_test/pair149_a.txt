@@ -1,0 +1,59 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- Court Change  
+- U-turn  
+- Sucker Punch  
+- Pyro Ball  
+
+Ribombee @ Focus Sash  
+Ability: Shield Dust  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Stun Spore  
+- Sticky Web  
+- Quiver Dance  
+- Skill Swap  
+
+Milotic @ Heavy-Duty Boots  
+Ability: Competitive  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+- Ice Beam  
+- Scald  
+- Draining Kiss  
+- Haze  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Rock Tomb  
+- Ivy Cudgel  
+- Knock Off  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Brick Break  
+- Sucker Punch  
+- Low Kick  
+- Kowtow Cleave  
+
+Empoleon @ Leftovers  
+Ability: Competitive  
+Tera Type: Flying  
+EVs: 232 HP / 28 SpA / 248 SpD  
+Sassy Nature  
+- Flash Cannon  
+- Roost  
+- Stealth Rock  
+- Surf

@@ -1,0 +1,59 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Pyro Ball  
+- Swords Dance  
+- High Jump Kick  
+- Gunk Shot  
+
+Hatterene @ Sitrus Berry  
+Ability: Magic Bounce  
+Tera Type: Bug  
+EVs: 248 HP / 204 Def / 56 Spe  
+Bold Nature  
+- Calm Mind  
+- Draining Kiss  
+- Nuzzle  
+- Healing Wish  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Taunt  
+- Headlong Rush  
+- Rapid Spin  
+
+Walking Wake @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 Def / 244 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Flip Turn  
+- Flamethrower  
+- Hydro Steam  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 SpA  
+Modest Nature  
+- Thunderbolt  
+- Weather Ball  
+- Volt Switch  
+- Thunderclap  
+
+Ninetales @ Eject Pack  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Overheat  
+- Healing Wish  
+- Scorching Sands  
+- Weather Ball

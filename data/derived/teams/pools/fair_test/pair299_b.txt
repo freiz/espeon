@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Weather Ball  
+- U-turn  
+- Roost  
+- Ice Beam  
+
+Kingdra @ Choice Specs  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Weather Ball  
+- Hurricane  
+- Surf  
+- Ice Beam  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 88 HP / 252 SpA / 168 Spe  
+Mild Nature  
+- Dragon Pulse  
+- Thunderbolt  
+- Weather Ball  
+- Calm Mind  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Low Kick  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+- Earth Power  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Iron Defense  
+- Close Combat  
+- Body Press

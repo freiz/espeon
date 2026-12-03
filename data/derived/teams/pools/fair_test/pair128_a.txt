@@ -1,0 +1,59 @@
+Blissey @ Choice Scarf  
+Ability: Natural Cure  
+Tera Type: Poison  
+EVs: 20 HP / 252 Def / 236 SpD  
+Calm Nature  
+- Flamethrower  
+- Ice Beam  
+- Earthquake  
+- Shadow Ball  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 176 HP / 252 Def / 80 Spe  
+Bold Nature  
+- Encore  
+- Stored Power  
+- Moonlight  
+- Calm Mind  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 244 HP / 244 SpD / 20 Spe  
+Careful Nature  
+- Protect  
+- Toxic  
+- Knock Off  
+- Spikes  
+
+Dondozo @ Rocky Helmet  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Curse  
+- Sleep Talk  
+- Rest  
+- Body Press  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 128 Def / 128 SpD  
+Bold Nature  
+- Toxic  
+- Venoshock  
+- Haze  
+- Toxic Spikes  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ice  
+EVs: 252 HP / 16 Def / 68 SpA / 172 SpD  
+Modest Nature  
+- Flamethrower  
+- Future Sight  
+- Sludge Wave  
+- Sludge Bomb

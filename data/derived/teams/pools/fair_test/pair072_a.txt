@@ -1,0 +1,59 @@
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 28 Atk / 228 SpA / 252 Spe  
+Hasty Nature  
+- Dark Pulse  
+- Sludge Bomb  
+- Focus Blast  
+- Calm Mind  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 248 HP / 216 Def / 44 Spe  
+Impish Nature  
+- Dragon Tail  
+- Earthquake  
+- Stealth Rock  
+- Scale Shot  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 40 HP / 216 Def / 252 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Mirror Coat  
+- Liquidation  
+- Body Slam  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 64 HP / 248 Def / 196 Spe  
+Impish Nature  
+- Defog  
+- Brave Bird  
+- Iron Defense  
+- Roost  
+
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 240 HP / 252 Def / 16 Spe  
+Bold Nature  
+- Strange Steam  
+- Pain Split  
+- Defog  
+- Will-O-Wisp  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Play Rough  
+- Knock Off  
+- Low Kick

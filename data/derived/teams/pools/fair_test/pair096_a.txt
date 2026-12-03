@@ -1,0 +1,59 @@
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Sludge Bomb  
+- Will-O-Wisp  
+- Defog  
+- Pain Split  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 244 HP / 12 Def / 252 SpD  
+Sassy Nature  
+- Wish  
+- Scald  
+- Protect  
+- Flip Turn  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Earthquake  
+- Knock Off  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 176 HP / 92 SpD / 240 Spe  
+Timid Nature  
+- Heat Wave  
+- Bleakwind Storm  
+- Knock Off  
+- U-turn  
+
+Zamazenta @ Chesto Berry  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 40 HP / 40 Atk / 176 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Roar  
+- Body Press  
+- Crunch  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- First Impression  
+- U-turn  
+- Leech Life

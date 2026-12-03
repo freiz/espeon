@@ -1,0 +1,59 @@
+Pincurchin @ Terrain Extender  
+Ability: Electric Surge  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Sucker Punch  
+- Thunder Wave  
+- Recover  
+- Spikes  
+
+Iron Hands @ Shuca Berry  
+Ability: Quark Drive  
+Tera Type: Bug  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Ice Punch  
+- Drain Punch  
+- Close Combat  
+- Supercell Slam  
+
+Iron Leaves @ Colbur Berry  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 92 HP / 160 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Quick Attack  
+- Swords Dance  
+- Psyblade  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 8 HP / 252 Atk / 60 Def / 188 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Earthquake  
+- Stone Edge  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Swords Dance  
+- Destiny Bond  
+- Thunderbolt  
+- Vacuum Wave  
+
+Iron Moth @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fire  
+EVs: 120 HP / 132 SpA / 252 Spe  
+Timid Nature  
+- Sludge Wave  
+- Venoshock  
+- Dazzling Gleam  
+- Energy Ball

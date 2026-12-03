@@ -1,0 +1,59 @@
+Landorus-Therian @ Eject Button  
+Ability: Intimidate  
+Tera Type: Grass  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Smack Down  
+- Swords Dance  
+- Grass Knot  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flash Cannon  
+- Roost  
+- Defog  
+- Protect  
+
+Rotom-Wash @ Choice Scarf  
+Ability: Levitate  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpD  
+Calm Nature  
+- Volt Switch  
+- Hydro Pump  
+- Trick  
+- Dark Pulse  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 204 HP / 252 Atk / 52 SpD  
+Adamant Nature  
+- Swords Dance  
+- Play Rough  
+- Ivy Cudgel  
+- Wood Hammer  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Shadow Ball  
+- Will-O-Wisp  
+- Curse  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Energy Ball  
+- Sludge Wave  
+- Psychic

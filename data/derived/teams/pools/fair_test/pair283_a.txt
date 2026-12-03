@@ -1,0 +1,59 @@
+Muk-Alola @ Assault Vest  
+Ability: Poison Touch  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Knock Off  
+- Poison Jab  
+- Shadow Sneak  
+- Gunk Shot  
+
+Okidogi @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Water  
+EVs: 252 HP / 160 SpD / 96 Spe  
+Careful Nature  
+- Bulk Up  
+- Drain Punch  
+- Gunk Shot  
+- Ice Punch  
+
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Bug  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Bullet Punch  
+- Close Combat  
+- Knock Off  
+- U-turn  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Drill Run  
+- Flip Turn  
+- Aqua Jet  
+- Knock Off  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 HP / 24 Def / 232 Spe  
+Timid Nature  
+- Stealth Rock  
+- Grass Knot  
+- U-turn  
+- Earthquake  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Strength Sap  
+- Calm Mind  
+- Shadow Ball  
+- Matcha Gotcha

@@ -1,0 +1,62 @@
+Corviknight @ Rocky Helmet  
+Ability: Mirror Armor  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Defog  
+- Roost  
+- Body Press  
+- U-turn  
+
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Shiny: Yes  
+Tera Type: Dark  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Toxic Spikes  
+- Earthquake  
+- Amnesia  
+- Recover  
+
+Skeledirge @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Torch Song  
+- Will-O-Wisp  
+- Hex  
+- Slack Off  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Moonlight  
+- Stored Power  
+- Cosmic Power  
+
+Quaquaval @ Assault Vest  
+Ability: Moxie  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Aqua Step  
+- Close Combat  
+- Triple Axel  
+- Knock Off  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 212 HP / 252 Atk / 44 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance

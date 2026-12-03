@@ -1,0 +1,59 @@
+Araquanid @ Custap Berry  
+Ability: Water Bubble  
+Tera Type: Ghost  
+EVs: 248 HP / 40 Def / 220 SpA  
+Quiet Nature  
+- Endure  
+- Sticky Web  
+- Surf  
+- Liquidation  
+
+Tatsugiri @ Assault Vest  
+Ability: Storm Drain  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Calm Nature  
+- Icy Wind  
+- Hydro Pump  
+- Dragon Pulse  
+- Rapid Spin  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Knock Off  
+- Close Combat  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Acrobatics  
+- Dragon Dance  
+- Knock Off  
+- Earthquake  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dazzling Gleam  
+- Make It Rain  
+- Shadow Ball  
+- Thunder Wave  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Fairy  
+EVs: 168 HP / 88 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Trick  
+- Dark Pulse  
+- Will-O-Wisp

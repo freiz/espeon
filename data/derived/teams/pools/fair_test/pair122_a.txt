@@ -1,0 +1,59 @@
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 84 Atk / 172 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Knock Off  
+- Shadow Ball  
+- Encore  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Substitute  
+- Crunch  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Nasty Plot  
+- Make It Rain  
+- Recover  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 216 Atk / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Swords Dance  
+- Sucker Punch  
+- Low Kick  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 HP / 208 Def / 48 Spe  
+Bold Nature  
+- Stealth Rock  
+- Reflect  
+- Sludge Wave  
+- Mortal Spin  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 48 HP / 84 Atk / 192 Def / 184 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Acrobatics  
+- U-turn  
+- Crunch

@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Taunt  
+- Fire Fang  
+- U-turn  
+- Roost  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Protect  
+- Substitute  
+- Toxic  
+- Knock Off  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- U-turn  
+- Close Combat  
+- Swords Dance  
+- Bullet Punch  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Roost  
+- Brave Bird  
+- U-turn  
+- Defog  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpD  
+Calm Nature  
+- Draining Kiss  
+- Shadow Ball  
+- Surf  
+- Waterfall  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Meteor Beam  
+- Earth Power  
+- Sludge Wave  
+- Spiky Shield

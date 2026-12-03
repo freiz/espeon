@@ -1,0 +1,59 @@
+Ogerpon @ Choice Band  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Knock Off  
+- U-turn  
+- Rock Tomb  
+
+Darkrai @ Black Glasses  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Nasty Plot  
+- Sludge Bomb  
+- Ice Beam  
+
+Gholdengo @ Rocky Helmet  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Recover  
+- Make It Rain  
+- Hex  
+- Focus Blast  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 Spe  
+Careful Nature  
+- Stealth Rock  
+- Moonblast  
+- Calm Mind  
+- Thunder Wave  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ground  
+EVs: 244 HP / 252 Def / 12 SpD  
+Impish Nature  
+- Earthquake  
+- Protect  
+- Toxic  
+- Knock Off  
+
+Goodra-Hisui @ Leftovers  
+Ability: Gooey  
+Tera Type: Flying  
+EVs: 252 HP / 252 SpA  
+Modest Nature  
+- Thunderbolt  
+- Draco Meteor  
+- Surf  
+- Body Press

@@ -1,0 +1,59 @@
+Volcanion @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Poison  
+EVs: 240 HP / 252 Def / 16 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Sludge Bomb  
+- Body Press  
+- Steam Eruption  
+- Earth Power  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Surf  
+- U-turn  
+- Roost  
+- Hurricane  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Hasty Nature  
+- Stealth Rock  
+- Steel Beam  
+- Earthquake  
+- Rapid Spin  
+
+Kingdra @ Choice Specs  
+Ability: Swift Swim  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Draco Meteor  
+- Hurricane  
+- Flip Turn  
+
+Poliwrath @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Close Combat  
+- Liquidation  
+- Earthquake  
+- Knock Off  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Hasty Nature  
+- Encore  
+- Close Combat  
+- Knock Off  
+- Moonblast

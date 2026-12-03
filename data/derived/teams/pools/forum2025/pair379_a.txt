@@ -1,0 +1,59 @@
+Meowscarada @ Life Orb  
+Ability: Protean  
+EVs: 32 HP / 252 Atk / 4 SpD / 220 Spe  
+Jolly Nature  
+- Flower Trick  
+- Knock Off  
+- U-turn  
+- Triple Axel  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bitter Blade  
+- Close Combat  
+- Swords Dance  
+- Poltergeist  
+
+Primarina @ Throat Spray  
+Ability: Liquid Voice  
+Tera Type: Steel  
+EVs: 172 HP / 68 Def / 100 SpA / 168 SpD  
+Calm Nature  
+- Hyper Voice  
+- Flip Turn  
+- Psychic  
+- Moonblast  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Electric  
+EVs: 252 HP / 140 SpA / 56 SpD / 60 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Calm Mind  
+- Draco Meteor  
+- Thunderclap  
+- Thunderbolt  
+
+Corviknight @ Leftovers  
+Ability: Mirror Armor  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Tailwind  
+- Defog  
+- Brave Bird  
+- Body Press  
+
+Garganacl @ Leftovers  
+Ability: Sturdy  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Salt Cure  
+- Recover  
+- Protect  
+- Stealth Rock

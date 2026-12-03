@@ -1,0 +1,49 @@
+{
+ "runs": {
+  "E18-cal": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-27 23:52:19",
+   "log": "data/eval/paper/post/E18-cal/20261127-235219_g_ma_vs_g_mb_fair_nov2000.jsonl",
+   "finished": "2026-11-28 00:03:53"
+  },
+  "E17": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-28 00:03:53",
+   "log": "data/eval/paper/post/E17/20261128-000353_p_ma_vs_foulplay1000x4.jsonl",
+   "finished": "2026-11-28 07:28:55"
+  },
+  "E18-cal2": {
+   "status": "done",
+   "invocations": 1,
+   "started": "2026-11-28 07:28:56",
+   "log": "data/eval/paper/post/E18-cal2/20261128-072856_g_ma_vs_g_mb_fair_nov2000.jsonl",
+   "finished": "2026-11-28 08:14:50"
+  },
+  "E18": {
+   "status": "done",
+   "invocations": 3,
+   "started": "2026-11-28 08:14:50",
+   "log": "data/eval/paper/post/E18/20261128-081450_g_ma_vs_g_mb_fair_test.jsonl",
+   "finished": "2026-11-28 21:58:51"
+  }
+ },
+ "pool": {
+  "path": "data/derived/teams/pools/fair_test",
+  "meta_sha256": "01168e7fb0e147951575b1fd7531ab85479ce8793424b0ae4cd794400c3ee893"
+ },
+ "frozen": {
+  "data/train/v75/runs/r2-gen1-spall/best.safetensors": "65f8e9055df4e8560a8b18a66c965d214deb79d9cd59ded6504bd51648feeb69",
+  "data/train/v75/runs/r2-gen1-spall/best.pt": "236e16b82ed3541b6f575eb2aa49b48cc8d32438fceda8659432bd9c1e7ba0fd",
+  "data/train/v75/runs/r2-gen1-spall/config.json": "9bbfe498bc7c2fd38289d182367023a55e47cc2152eece3535ce95802c23574f",
+  "setmodel": "ba44549ecc5ea91ab5cf7fe10729e69e8b0707ce775e8891abbec9a7ce0b46b5",
+  "belief/belief_model.pkl": "59b67e4ecbc5115707eec915f30421ef7c13e7c97c9229fe8db9dfeaf89de56e",
+  "belief/reveal_model.pkl": "9ae5984ab6ce8e41bc388d479388be8b144707987552ae2bd2d217f17f91f706",
+  "setmodel/reveal_rates.json": "45d2c9307d2eef6c5442cff651e144d4823d9c230ef57a716e5ee5d50feecbf5"
+ },
+ "run_pools": {
+  "E18-cal": "e30aabf5cd93bbe0a6b30b79818b4115afdf60b9543082e2f096e715e4a8ec03",
+  "E18-cal2": "e30aabf5cd93bbe0a6b30b79818b4115afdf60b9543082e2f096e715e4a8ec03"
+ }
+}

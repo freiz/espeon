@@ -1,0 +1,59 @@
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Fire Punch  
+- Earthquake  
+- Rest  
+
+Weavile @ Choice Band  
+Ability: Pickpocket  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Shard  
+- Triple Axel  
+- Knock Off  
+- Foul Play  
+
+Hatterene @ Air Balloon  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Psychic Noise  
+- Dazzling Gleam  
+- Mystical Fire  
+- Pain Split  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Volt Switch  
+- Earthquake  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Iron Defense  
+- Roar  
+- Body Press  
+- Crunch  
+
+Volcanion @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Ground  
+EVs: 120 Def / 252 SpA / 108 SpD / 28 Spe  
+Modest Nature  
+- Steam Eruption  
+- Sludge Bomb  
+- Fire Spin  
+- Taunt

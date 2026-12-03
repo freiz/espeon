@@ -1,0 +1,1092 @@
+{
+ "_doc": "The exploratory diagnostics (paper repository experiments.md: the 2026-11-13 entry revised before any run, and the 2026-11-14 entry: E6c, E7-r1, E6d and E8's play arm cut, E6b-budget, E10 and E9 added; issues #80-#82, #90, #92, #93), played by scripts/diag_queue.py in this order, one job at a time. 'needs': jobs that must be done first; 'needs_path': a file made outside the queue that must exist (E9: round 3's converted games). Every ALPHA_* of the queue's own environment is dropped; eval jobs get 'common' (+ 'gpu' for a search side, + 'policy' with _X -> _A / _B for a policy side) + their own 'env' (last: E6b-budget's ALPHA_SEARCH_ITERATIONS overrides 'gpu''s 1600). Training: train_pv.py with a flag set ('flags': 'train_flags' = r2-gen1-spall's flags by default, 'sl_flags' = v6arch-pp-v75's for a run from scratch) + --selfplay / --sp-frac / --sp-passes (a fine-tune on self-play) + --init (a warm start) + 'extra' (a later flag wins: E10's --size large --d-ff 384) + --seed / --run; the data read in place (name:keep filters the games by id hash; never copied). Estimates in minutes (est_min; E10's and the new budgets' scaled from measured runs, not measured) and GB of output (est_disk_gb). 'analyses': diag_analysis.py's entries. Order revised 2026-11-14 (Fable's framing review, the user agreed): E7-r2, E6b, E10, E9, then E6a and E6b-budget (cut first if nights run short); a job waiting for its needs_path (E9's self-play) is passed over, not waited for. GPU search evaluations run at 4 processes x 12 lanes (2026-11-14: 12 processes x 12 lanes = 144 concurrent searches overloaded the GPU and every decision timed out; 4 x 12 measured at 151 natural games in 10 min, 0 search failures).",
+ "pool": "data/derived/teams/pools/fair_nov2000",
+ "fair_test_meta": "data/derived/teams/pools/fair_test/meta.json",
+ "window": {
+  "start": "18:30",
+  "end": "09:00",
+  "tz": "America/Los_Angeles"
+ },
+ "min_free_gb": 50,
+ "train_memory": "38G",
+ "train_flags": "--data v75 --stream 1 --val-cutoff 1776921722 --train-only hf- --eval-every 500 --arch transformer --history --mtp 3 --mtp-weight 0.5 --mtp-decay 0.5 --value-residual --value-per-game 4 --kinds main,forced,pivot,blind --aux oppset,turns --feats reveal,num,movetab,matchup,elo,counter,count --d-ff 171 --ffn swiglu --norm rms --qk-norm --sp-value-schedule spread --sp-stream 750000 --eval-every 0 --lr 0.0004 --batch 4096 --warmup-frac 0.2 --export last --sp-per-game 50 --sp-value-passes 1",
+ "common": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "PYTHONHASHSEED": "0"
+ },
+ "gpu": {
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_SEARCH_ITERATIONS": "1600"
+ },
+ "policy": {
+  "_why": "C5's B (the registry): the mean prior over 32 worlds, a true argmax, rating unknown",
+  "ALPHA_POLICY_WORLDS_X": "32",
+  "ALPHA_POLICY_TAU_X": "0"
+ },
+ "jobs": [
+  {
+   "id": "E7r2-train-s2",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "train",
+   "run": "diag-e7r2-s2",
+   "init": "r2-gen0a3",
+   "selfplay": "r2-sp1,r2-sp0",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "seed": 2,
+   "est_min": 42,
+   "est_disk_gb": 0.05
+  },
+  {
+   "id": "E7r2-train-s3",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "train",
+   "run": "diag-e7r2-s3",
+   "init": "r2-gen0a3",
+   "selfplay": "r2-sp1,r2-sp0",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "seed": 3,
+   "est_min": 42,
+   "est_disk_gb": 0.05
+  },
+  {
+   "id": "E7r2-train-s4",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "train",
+   "run": "diag-e7r2-s4",
+   "init": "r2-gen0a3",
+   "selfplay": "r2-sp1,r2-sp0",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "seed": 4,
+   "est_min": 42,
+   "est_disk_gb": 0.05
+  },
+  {
+   "id": "E7r2-fit",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "fit",
+   "models": [
+    "r2-gen0a3",
+    "r2-gen1-spall",
+    "diag-e7r2-s2",
+    "diag-e7r2-s3",
+    "diag-e7r2-s4"
+   ],
+   "needs": [
+    "E7r2-train-s2",
+    "E7r2-train-s3",
+    "E7r2-train-s4"
+   ],
+   "est_min": 5,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E7r2-pol-spall",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E7r2-pol-s2",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e7r2-s2",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E7r2-train-s2"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E7r2-pol-s3",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e7r2-s3",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E7r2-train-s3"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E7r2-pol-s4",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e7r2-s4",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E7r2-train-s4"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E7r2-search-spall",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [],
+   "est_min": 100,
+   "est_disk_gb": 0.02,
+   "procs": 4
+  },
+  {
+   "id": "E7r2-search-s2",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e7r2-s2",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E7r2-train-s2"
+   ],
+   "est_min": 100,
+   "est_disk_gb": 0.02,
+   "procs": 4
+  },
+  {
+   "id": "E7r2-search-s3",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e7r2-s3",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E7r2-train-s3"
+   ],
+   "est_min": 100,
+   "est_disk_gb": 0.02,
+   "procs": 4
+  },
+  {
+   "id": "E7r2-search-s4",
+   "entry": "E7-r2",
+   "issue": 80,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e7r2-s4",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E7r2-train-s4"
+   ],
+   "est_min": 100,
+   "est_disk_gb": 0.02,
+   "procs": 4
+  },
+  {
+   "id": "E7r2-analysis",
+   "entry": "E7-r2",
+   "kind": "analysis",
+   "needs": [
+    "E7r2-fit",
+    "E7r2-pol-spall",
+    "E7r2-pol-s2",
+    "E7r2-pol-s3",
+    "E7r2-pol-s4",
+    "E7r2-search-spall",
+    "E7r2-search-s2",
+    "E7r2-search-s3",
+    "E7r2-search-s4"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E6b-v75",
+   "entry": "E6b",
+   "issue": 81,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "p_mb"
+   ],
+   "pairs": 1200,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/v6arch-pp-v75",
+    "ALPHA_MODEL_B": "data/train/v75/runs/v6arch-pp-v75"
+   },
+   "est_min": 100,
+   "est_disk_gb": 0.03,
+   "procs": 4
+  },
+  {
+   "id": "E6b-spall",
+   "entry": "E6b",
+   "issue": 81,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "p_mb"
+   ],
+   "pairs": 1200,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall"
+   },
+   "est_min": 100,
+   "est_disk_gb": 0.03,
+   "procs": 4
+  },
+  {
+   "id": "E6b-gen0a3",
+   "entry": "E6b",
+   "issue": 81,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "p_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen0a3",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "est_min": 50,
+   "est_disk_gb": 0.03,
+   "procs": 4
+  },
+  {
+   "id": "E6b-analysis",
+   "entry": "E6b",
+   "kind": "analysis",
+   "needs": [
+    "E6b-v75",
+    "E6b-spall",
+    "E6b-gen0a3"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E10-smoke",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "train",
+   "run": "diag-e10-smoke",
+   "flags": "sl_flags",
+   "extra": [
+    "--size",
+    "large",
+    "--d-ff",
+    "384",
+    "--steps",
+    "300",
+    "--eval-every",
+    "0",
+    "--export",
+    "last"
+   ],
+   "seed": 0,
+   "est_min": 20,
+   "est_disk_gb": 0.05,
+   "_why": "GPU memory and step time of the large size before the 5.5-hour run; a failure skips E10"
+  },
+  {
+   "id": "E10-train-sl",
+   "hold": "operational 2026-11-15: 330 min do not fit before the night window ends; released once the ladder window ends (no night limit then)",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "train",
+   "run": "diag-e10-sl",
+   "flags": "sl_flags",
+   "extra": [
+    "--size",
+    "large",
+    "--d-ff",
+    "384"
+   ],
+   "seed": 0,
+   "needs": [
+    "E10-smoke"
+   ],
+   "est_min": 330,
+   "est_disk_gb": 0.1
+  },
+  {
+   "id": "E10-train-ei1",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "train",
+   "run": "diag-e10-ei1",
+   "init": "diag-e10-sl",
+   "selfplay": "r2-sp0",
+   "sp_frac": 0.5,
+   "passes": 3,
+   "extra": [
+    "--size",
+    "large",
+    "--d-ff",
+    "384",
+    "--steps",
+    "8473"
+   ],
+   "seed": 0,
+   "needs": [
+    "E10-train-sl"
+   ],
+   "est_min": 95,
+   "est_disk_gb": 0.1
+  },
+  {
+   "id": "E10-train-ei2",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "train",
+   "run": "diag-e10-ei2",
+   "init": "diag-e10-ei1",
+   "selfplay": "r2-sp1,r2-sp0",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "extra": [
+    "--size",
+    "large",
+    "--d-ff",
+    "384"
+   ],
+   "seed": 1,
+   "needs": [
+    "E10-train-ei1"
+   ],
+   "est_min": 115,
+   "est_disk_gb": 0.1
+  },
+  {
+   "id": "E10-fit",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "fit",
+   "models": [
+    "v6arch-pp-v75",
+    "r2-gen0a3",
+    "r2-gen1-spall",
+    "diag-e10-sl",
+    "diag-e10-ei1",
+    "diag-e10-ei2"
+   ],
+   "needs": [
+    "E10-train-sl",
+    "E10-train-ei1",
+    "E10-train-ei2"
+   ],
+   "est_min": 10,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E10-pol",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e10-ei2",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall"
+   },
+   "needs": [
+    "E10-train-ei2"
+   ],
+   "est_min": 30,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E10-search",
+   "entry": "E10",
+   "issue": 93,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e10-ei2",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall"
+   },
+   "needs": [
+    "E10-train-ei2"
+   ],
+   "est_min": 160,
+   "est_disk_gb": 0.02,
+   "procs": 4
+  },
+  {
+   "id": "E10-analysis",
+   "entry": "E10",
+   "kind": "analysis",
+   "needs": [
+    "E10-fit",
+    "E10-pol",
+    "E10-search"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E9-train",
+   "entry": "E9",
+   "issue": 90,
+   "kind": "train",
+   "run": "diag-e9-r3",
+   "init": "r2-gen1-spall",
+   "selfplay": "r2-sp2,r2-sp1",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "seed": 1,
+   "needs_path": "data/train/r2-sp2/convert.json",
+   "est_min": 42,
+   "est_disk_gb": 0.05,
+   "_why": "round 3's games: gen 2 grown to ~128,000 and converted outside the queue (experiments.md, E9)"
+  },
+  {
+   "id": "E9-fit",
+   "entry": "E9",
+   "issue": 90,
+   "kind": "fit",
+   "models": [
+    "r2-gen1-spall",
+    "diag-e9-r3"
+   ],
+   "needs": [
+    "E9-train"
+   ],
+   "est_min": 5,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E9-pol",
+   "entry": "E9",
+   "issue": 90,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e9-r3",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall"
+   },
+   "needs": [
+    "E9-train"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E9-search",
+   "entry": "E9",
+   "issue": 90,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 2000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e9-r3",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall"
+   },
+   "needs": [
+    "E9-train"
+   ],
+   "est_min": 340,
+   "est_disk_gb": 0.05,
+   "procs": 4
+  },
+  {
+   "id": "E9-analysis",
+   "entry": "E9",
+   "kind": "analysis",
+   "needs": [
+    "E9-fit",
+    "E9-pol",
+    "E9-search"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E6a-train-25",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "train",
+   "run": "diag-e6a-25",
+   "init": "r2-gen0a3",
+   "selfplay": "r2-sp1:0.25,r2-sp0:0.25",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "seed": 1,
+   "est_min": 14,
+   "est_disk_gb": 0.05
+  },
+  {
+   "id": "E6a-train-50",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "train",
+   "run": "diag-e6a-50",
+   "init": "r2-gen0a3",
+   "selfplay": "r2-sp1:0.5,r2-sp0:0.5",
+   "sp_frac": 1.0,
+   "passes": 3,
+   "seed": 1,
+   "est_min": 23,
+   "est_disk_gb": 0.05
+  },
+  {
+   "id": "E6a-train-50s",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "train",
+   "run": "diag-e6a-50s",
+   "init": "r2-gen0a3",
+   "selfplay": "r2-sp1:0.5,r2-sp0:0.5",
+   "sp_frac": 1.0,
+   "passes": 6,
+   "seed": 1,
+   "est_min": 42,
+   "est_disk_gb": 0.05
+  },
+  {
+   "id": "E6a-fit",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "fit",
+   "models": [
+    "r2-gen0a3",
+    "diag-e6a-25",
+    "diag-e6a-50",
+    "diag-e6a-50s"
+   ],
+   "needs": [
+    "E6a-train-25",
+    "E6a-train-50",
+    "E6a-train-50s"
+   ],
+   "est_min": 5,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E6a-pol-25",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e6a-25",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E6a-train-25"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E6a-pol-50",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e6a-50",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E6a-train-50"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E6a-pol-50s",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "eval",
+   "bots": [
+    "p_ma",
+    "p_mb"
+   ],
+   "pairs": 1000,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e6a-50s",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E6a-train-50s"
+   ],
+   "est_min": 20,
+   "est_disk_gb": 0.02
+  },
+  {
+   "id": "E6a-search-50",
+   "entry": "E6a",
+   "issue": 82,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "g_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/diag-e6a-50",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3"
+   },
+   "needs": [
+    "E6a-train-50"
+   ],
+   "est_min": 100,
+   "est_disk_gb": 0.02,
+   "procs": 4
+  },
+  {
+   "id": "E6a-analysis",
+   "entry": "E6a",
+   "kind": "analysis",
+   "needs": [
+    "E6a-fit",
+    "E6a-pol-25",
+    "E6a-pol-50",
+    "E6a-pol-50s",
+    "E6a-search-50",
+    "E7r2-analysis"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "E6bB-6400-v75",
+   "entry": "E6b-budget",
+   "issue": 92,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "p_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/v6arch-pp-v75",
+    "ALPHA_MODEL_B": "data/train/v75/runs/v6arch-pp-v75",
+    "ALPHA_SEARCH_ITERATIONS": "6400"
+   },
+   "est_min": 180,
+   "est_disk_gb": 0.03,
+   "procs": 4
+  },
+  {
+   "id": "E6bB-6400-gen0a3",
+   "entry": "E6b-budget",
+   "issue": 92,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "p_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen0a3",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen0a3",
+    "ALPHA_SEARCH_ITERATIONS": "6400"
+   },
+   "est_min": 180,
+   "est_disk_gb": 0.03,
+   "procs": 4
+  },
+  {
+   "id": "E6bB-6400-spall",
+   "entry": "E6b-budget",
+   "issue": 92,
+   "kind": "eval",
+   "bots": [
+    "g_ma",
+    "p_mb"
+   ],
+   "pairs": 600,
+   "env": {
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_SEARCH_ITERATIONS": "6400"
+   },
+   "est_min": 180,
+   "est_disk_gb": 0.03,
+   "procs": 4
+  },
+  {
+   "id": "E6bB-analysis",
+   "entry": "E6b-budget",
+   "kind": "analysis",
+   "needs": [
+    "E6bB-6400-v75",
+    "E6bB-6400-gen0a3",
+    "E6bB-6400-spall",
+    "E6b-analysis"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "holm-interim",
+   "entry": "holm",
+   "kind": "analysis",
+   "needs": [
+    "E7r2-analysis",
+    "E6b-analysis",
+    "E6a-analysis",
+    "E6bB-analysis",
+    "E10-analysis"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  },
+  {
+   "id": "holm-final",
+   "entry": "holm",
+   "kind": "analysis",
+   "needs": [
+    "holm-interim",
+    "E9-analysis"
+   ],
+   "window": false,
+   "est_min": 2,
+   "est_disk_gb": 0.01
+  }
+ ],
+ "analyses": {
+  "E7-r2": {
+   "fit": {
+    "base": "r2-gen0a3",
+    "models": [
+     "r2-gen1-spall",
+     "diag-e7r2-s2",
+     "diag-e7r2-s3",
+     "diag-e7r2-s4"
+    ],
+    "spread": [
+     "r2-gen1-spall",
+     "diag-e7r2-s2",
+     "diag-e7r2-s3",
+     "diag-e7r2-s4"
+    ]
+   },
+   "pooled": {
+    "policy": [
+     "E7r2-pol-spall",
+     "E7r2-pol-s2",
+     "E7r2-pol-s3",
+     "E7r2-pol-s4"
+    ],
+    "search": [
+     "E7r2-search-spall",
+     "E7r2-search-s2",
+     "E7r2-search-s3",
+     "E7r2-search-s4"
+    ]
+   }
+  },
+  "E6b": {
+   "arms": [
+    "E6b-v75",
+    "E6b-gen0a3",
+    "E6b-spall"
+   ],
+   "contrasts": [
+    {
+     "name": "last - first (r2-gen1-spall - v6arch-pp-v75), pairs 0-1,199",
+     "a": "E6b-spall",
+     "b": "E6b-v75",
+     "pairs": 1200
+    },
+    {
+     "name": "round 1 (r2-gen0a3 - v6arch-pp-v75), pairs 0-599",
+     "a": "E6b-gen0a3",
+     "b": "E6b-v75",
+     "pairs": 600
+    },
+    {
+     "name": "round 2 (r2-gen1-spall - r2-gen0a3), pairs 0-599",
+     "a": "E6b-spall",
+     "b": "E6b-gen0a3",
+     "pairs": 600
+    }
+   ]
+  },
+  "E6a": {
+   "fit": {
+    "base": "r2-gen0a3",
+    "models": [
+     "diag-e6a-25",
+     "diag-e6a-50",
+     "diag-e6a-50s",
+     "r2-gen1-spall",
+     "diag-e7r2-s2",
+     "diag-e7r2-s3",
+     "diag-e7r2-s4"
+    ],
+    "spread": [
+     "r2-gen1-spall",
+     "diag-e7r2-s2",
+     "diag-e7r2-s3",
+     "diag-e7r2-s4"
+    ]
+   },
+   "fit_contrasts": [
+    {
+     "name": "100% (four seeds) - 50%",
+     "a": [
+      "r2-gen1-spall",
+      "diag-e7r2-s2",
+      "diag-e7r2-s3",
+      "diag-e7r2-s4"
+     ],
+     "b": "diag-e6a-50"
+    },
+    {
+     "name": "50% - 25%",
+     "a": "diag-e6a-50",
+     "b": "diag-e6a-25"
+    },
+    {
+     "name": "50% steps-matched - 50%",
+     "a": "diag-e6a-50s",
+     "b": "diag-e6a-50"
+    },
+    {
+     "name": "100% (four seeds) - 50% steps-matched",
+     "a": [
+      "r2-gen1-spall",
+      "diag-e7r2-s2",
+      "diag-e7r2-s3",
+      "diag-e7r2-s4"
+     ],
+     "b": "diag-e6a-50s"
+    }
+   ],
+   "arms": [
+    "E6a-pol-25",
+    "E6a-pol-50",
+    "E6a-pol-50s",
+    "E6a-search-50"
+   ],
+   "contrasts": [
+    {
+     "name": "policy 100% (four seeds) - 50%",
+     "a": [
+      "E7r2-pol-spall",
+      "E7r2-pol-s2",
+      "E7r2-pol-s3",
+      "E7r2-pol-s4"
+     ],
+     "b": "E6a-pol-50"
+    },
+    {
+     "name": "policy 50% - 25%",
+     "a": "E6a-pol-50",
+     "b": "E6a-pol-25"
+    },
+    {
+     "name": "policy 50% steps-matched - 50%",
+     "a": "E6a-pol-50s",
+     "b": "E6a-pol-50"
+    },
+    {
+     "name": "policy 100% (four seeds) - 50% steps-matched",
+     "a": [
+      "E7r2-pol-spall",
+      "E7r2-pol-s2",
+      "E7r2-pol-s3",
+      "E7r2-pol-s4"
+     ],
+     "b": "E6a-pol-50s"
+    },
+    {
+     "name": "search 100% (four seeds) - 50%",
+     "a": [
+      "E7r2-search-spall",
+      "E7r2-search-s2",
+      "E7r2-search-s3",
+      "E7r2-search-s4"
+     ],
+     "b": "E6a-search-50"
+    }
+   ]
+  },
+  "holm": {
+   "entries": [
+    "E7-r2",
+    "E6b",
+    "E6a",
+    "E6b-budget",
+    "E10",
+    "E9"
+   ]
+  },
+  "E6b-budget": {
+   "arms": [
+    "E6bB-6400-v75",
+    "E6bB-6400-gen0a3",
+    "E6bB-6400-spall"
+   ],
+   "contrasts": [
+    {
+     "name": "6400: last - first (r2-gen1-spall - v6arch-pp-v75), pairs 0-599",
+     "a": "E6bB-6400-spall",
+     "b": "E6bB-6400-v75",
+     "pairs": 600
+    },
+    {
+     "name": "6400: round 1 (r2-gen0a3 - v6arch-pp-v75), pairs 0-599",
+     "a": "E6bB-6400-gen0a3",
+     "b": "E6bB-6400-v75",
+     "pairs": 600
+    },
+    {
+     "name": "6400: round 2 (r2-gen1-spall - r2-gen0a3), pairs 0-599",
+     "a": "E6bB-6400-spall",
+     "b": "E6bB-6400-gen0a3",
+     "pairs": 600
+    }
+   ]
+  },
+  "E10": {
+   "fit": {
+    "base": "r2-gen1-spall",
+    "models": [
+     "v6arch-pp-v75",
+     "r2-gen0a3",
+     "diag-e10-sl",
+     "diag-e10-ei1",
+     "diag-e10-ei2"
+    ]
+   },
+   "fit_contrasts": [
+    {
+     "name": "large SL - SL",
+     "a": "diag-e10-sl",
+     "b": "v6arch-pp-v75"
+    },
+    {
+     "name": "large EI-1 - EI-1",
+     "a": "diag-e10-ei1",
+     "b": "r2-gen0a3"
+    },
+    {
+     "name": "large EI-2 - EI-2",
+     "a": "diag-e10-ei2",
+     "b": "r2-gen1-spall"
+    }
+   ],
+   "arms": [
+    "E10-pol",
+    "E10-search"
+   ]
+  },
+  "E9": {
+   "fit": {
+    "base": "r2-gen1-spall",
+    "models": [
+     "diag-e9-r3"
+    ]
+   },
+   "arms": [
+    "E9-pol",
+    "E9-search"
+   ]
+  }
+ },
+ "sl_flags": "--data v75 --arch transformer --history --hist-len 8 --mtp 3 --mtp-weight 0.5 --mtp-decay 0.5 --feats reveal,num,movetab,matchup,elo,counter,count --aux oppset,turns --aux-weight 0.3 --kinds main,forced,pivot,blind --ffn swiglu --norm rms --qk-norm --elo-dropout 0.25 --stream 2 --val-max 500000 --value-per-game 4 --epochs 6 --batch 4096 --lr 0.002 --wd 0.0001 --value-weight 1 --value-residual --half-life 180 --val-frac 0.03 --train-only hf- --val-cutoff 1776921722 --eval-every 2000 --sp-value-schedule first --warmup-frac 0.02 --export best --size medium --d-ff 171"
+}

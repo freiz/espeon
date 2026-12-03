@@ -1,0 +1,61 @@
+Slither Wing @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 168 HP / 252 Atk / 88 Spe  
+Adamant Nature  
+- Close Combat  
+- U-turn  
+- First Impression  
+- Flare Blitz  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 16 Def / 252 SpA / 240 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Overheat  
+- Will-O-Wisp  
+- Encore  
+- Healing Wish  
+
+Ceruledge @ Air Balloon  
+Ability: Weak Armor  
+Tera Type: Fairy  
+EVs: 80 HP / 252 Atk / 176 Spe  
+Adamant Nature  
+- Swords Dance  
+- Bitter Blade  
+- Poltergeist  
+- Shadow Sneak  
+
+Walking Wake @ Mystic Water  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 Def / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Weather Ball  
+- Flip Turn  
+- Draco Meteor  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 248 HP / 4 Def / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Ice Spinner  
+- Stealth Rock  
+
+Raging Bolt @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Draco Meteor  
+- Weather Ball  
+- Thunderclap  
+- Solar Beam

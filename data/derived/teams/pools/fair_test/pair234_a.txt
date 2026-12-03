@@ -1,0 +1,59 @@
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Grassy Glide  
+- Wood Hammer  
+- Knock Off  
+- Drain Punch  
+
+Hawlucha @ Psychic Seed  
+Ability: Unburden  
+Tera Type: Electric  
+EVs: 192 HP / 252 Atk / 64 Spe  
+Adamant Nature  
+- Roost  
+- Acrobatics  
+- Defog  
+- Fire Punch  
+
+Gholdengo @ Grassy Seed  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+
+Serperior @ Leftovers  
+Ability: Contrary  
+Tera Type: Poison  
+EVs: 120 HP / 136 SpA / 252 Spe  
+Timid Nature  
+- Substitute  
+- Leaf Storm  
+- Dragon Pulse  
+- Synthesis  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 248 HP / 4 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Stone Edge  
+- Ice Spinner  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Thunder Wave  
+- Sludge Bomb  
+- Toxic

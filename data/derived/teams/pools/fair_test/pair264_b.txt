@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Acrobatics  
+- Iron Head  
+- Earthquake  
+
+Darkrai @ Leftovers  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Ice Beam  
+- Trick  
+- Psychic  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Ruination  
+- Whirlwind  
+- Spikes  
+- Stealth Rock  
+
+Zamazenta @ Mirror Herb  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 216 HP / 40 Atk / 252 Spe  
+Jolly Nature  
+- Heavy Slam  
+- Close Combat  
+- Iron Defense  
+- Roar  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 248 Def / 16 SpD  
+Impish Nature  
+- Facade  
+- Protect  
+- Knock Off  
+- Toxic Spikes  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Recover

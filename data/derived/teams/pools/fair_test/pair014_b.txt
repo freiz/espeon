@@ -1,0 +1,59 @@
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Shadow Ball  
+- U-turn  
+- Dragon Dance  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpA  
+Relaxed Nature  
+- Power Gem  
+- Spikes  
+- Memento  
+- Stealth Rock  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Swords Dance  
+- Iron Head  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- U-turn  
+- Hammer Arm  
+- Grass Knot  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Play Rough  
+- Swords Dance  
+- Knock Off  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 168 HP / 144 Atk / 52 Def / 144 Spe  
+Adamant Nature  
+- Earthquake  
+- Crunch  
+- Knock Off  
+- Roost

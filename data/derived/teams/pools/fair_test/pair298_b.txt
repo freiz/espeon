@@ -1,0 +1,59 @@
+Serperior @ Miracle Seed  
+Ability: Contrary  
+Tera Type: Grass  
+EVs: 120 HP / 136 SpA / 252 Spe  
+Timid Nature  
+- Glare  
+- Leaf Storm  
+- Taunt  
+- Leech Seed  
+
+Slowking-Galar @ Leftovers  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Iron Defense  
+- Sludge Bomb  
+- Ice Beam  
+- Future Sight  
+
+Ceruledge @ Life Orb  
+Ability: Flash Fire  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Bitter Blade  
+- Shadow Sneak  
+- Poltergeist  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 172 HP / 164 Atk / 160 SpD  
+Careful Nature  
+- Brave Bird  
+- Taunt  
+- Defog  
+- U-turn  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Reflect  
+- Light Screen  
+- Body Press  
+- Roar  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpD / 252 Spe  
+Jolly Nature  
+- Endeavor  
+- Rapid Spin  
+- Ice Spinner  
+- Earthquake

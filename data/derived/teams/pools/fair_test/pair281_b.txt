@@ -1,0 +1,59 @@
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 44 HP / 252 Atk / 212 Spe  
+Jolly Nature  
+- Swords Dance  
+- Poltergeist  
+- Bitter Blade  
+- Close Combat  
+
+Deoxys-Speed @ Focus Sash  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Taunt  
+- Teleport  
+- Nasty Plot  
+
+Polteageist @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shell Smash  
+- Giga Drain  
+- Shadow Ball  
+- Metronome  
+
+Darkrai @ Expert Belt  
+Ability: Bad Dreams  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Sludge Bomb  
+- Ice Beam  
+- Dark Pulse  
+- Trick  
+
+Lucario @ Salac Berry  
+Ability: Inner Focus  
+Tera Type: Normal  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Extreme Speed  
+- Roar  
+- Swords Dance  
+- Close Combat  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 172 HP / 84 Atk / 252 SpD  
+Careful Nature  
+- Swords Dance  
+- Bullet Punch  
+- Knock Off  
+- Close Combat

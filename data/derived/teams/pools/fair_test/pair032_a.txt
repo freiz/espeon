@@ -1,0 +1,59 @@
+Kingdra @ Choice Specs  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 176 HP / 252 SpA / 80 Spe  
+Modest Nature  
+- Surf  
+- Hurricane  
+- Weather Ball  
+- Draco Meteor  
+
+Spidops @ Rocky Helmet  
+Ability: Insomnia  
+Tera Type: Steel  
+EVs: 252 HP / 80 Atk / 92 Def / 84 SpD  
+Adamant Nature  
+- Sticky Web  
+- Toxic Spikes  
+- First Impression  
+- Taunt  
+
+Zamazenta @ Throat Spray  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Heavy Slam  
+- Body Press  
+- Crunch  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Shadow Ball  
+- Focus Blast  
+- Recover  
+
+Enamorus @ Expert Belt  
+Ability: Contrary  
+Tera Type: Ground  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Mystical Fire  
+- Moonblast  
+- Healing Wish  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Earthquake  
+- Supercell Slam  
+- Volt Switch

@@ -1,0 +1,59 @@
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Scale Shot  
+- Freeze-Dry  
+- Earth Power  
+- Draco Meteor  
+
+Hatterene @ Rocky Helmet  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Healing Wish  
+- Psychic Noise  
+- Mystical Fire  
+- Draining Kiss  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Low Kick  
+- Sucker Punch  
+
+Dragonite @ Weakness Policy  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 240 Atk / 252 Spe  
+Hasty Nature  
+- Dragon Dance  
+- Dragon Tail  
+- Dragon Claw  
+- Earthquake  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+
+Slowking-Galar @ Eject Button  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Chilly Reception  
+- Future Sight  
+- Psychic Noise

@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Low Kick  
+- Kowtow Cleave  
+
+Iron Treads @ Focus Sash  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Heavy Slam  
+- Stealth Rock  
+- Steel Beam  
+- Rapid Spin  
+
+Gholdengo @ Shuca Berry  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 120 HP / 192 SpA / 196 Spe  
+Modest Nature  
+- Nasty Plot  
+- Psyshock  
+- Make It Rain  
+- Hex  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dark  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Agility  
+- Bulk Up  
+- Power Trip  
+- Brave Bird  
+
+Scizor @ Life Orb  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Bullet Punch  
+- Knock Off  
+- Bug Bite  
+- Dual Wingbeat  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Taunt  
+- Magma Storm  
+- Earth Power  
+- Stealth Rock

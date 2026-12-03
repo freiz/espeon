@@ -1,0 +1,62 @@
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 248 HP / 24 SpA / 236 Spe  
+Timid Nature  
+IVs: 20 Atk  
+- Stored Power  
+- Calm Mind  
+- Iron Defense  
+- Focus Blast  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Aurora Veil  
+- Encore  
+- Freeze-Dry  
+- Moonblast  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Bug  
+EVs: 8 HP / 240 Atk / 8 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Stealth Rock  
+- Stone Edge  
+- U-turn  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Fairy  
+EVs: 8 HP / 248 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Hex  
+- Will-O-Wisp  
+- U-turn  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Grass  
+EVs: 104 HP / 140 Atk / 12 SpD / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Scald  
+- Flip Turn  
+- Wish  
+- Protect

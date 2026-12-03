@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+EVs: 96 HP / 252 Atk / 160 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Aura Sphere  
+- Calm Mind  
+- Shadow Ball  
+
+Corviknight @ Leftovers  
+Ability: Mirror Armor  
+Tera Type: Water  
+EVs: 96 HP / 160 Def / 252 Spe  
+Jolly Nature  
+- Defog  
+- Roost  
+- Taunt  
+- Iron Head  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Earthquake  
+- Roost  
+- Ice Spinner  
+
+Landorus-Therian @ Heavy-Duty Boots  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Taunt  
+- U-turn  
+- Earthquake  
+
+Ceruledge @ Weakness Policy  
+Ability: Weak Armor  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Bitter Blade  
+- Poltergeist  
+- Shadow Sneak  
+- Close Combat

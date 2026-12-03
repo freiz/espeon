@@ -1,0 +1,59 @@
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Fairy  
+EVs: 248 HP / 240 Def / 20 Spe  
+Bold Nature  
+- Defog  
+- Protect  
+- Toxic  
+- Will-O-Wisp  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 12 HP / 252 Def / 244 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Wish  
+- Scald  
+- Aqua Jet  
+
+Iron Treads @ Clear Amulet  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 248 HP / 252 SpD / 8 Spe  
+Careful Nature  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+- Knock Off  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 HP / 16 SpA / 24 SpD / 216 Spe  
+Timid Nature  
+- Knock Off  
+- Icy Wind  
+- U-turn  
+- Heat Wave  
+
+Zamazenta @ Expert Belt  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Heavy Slam  
+- Iron Defense  
+- Stone Edge  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- First Impression  
+- Knock Off  
+- Leech Life  
+- U-turn

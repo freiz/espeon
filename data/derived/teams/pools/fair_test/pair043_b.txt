@@ -1,0 +1,59 @@
+Avalugg @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Rapid Spin  
+- Curse  
+- Recover  
+- Body Press  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Aurora Veil  
+- Draining Kiss  
+- Dark Pulse  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Def / 160 SpA / 96 Spe  
+Modest Nature  
+- Dragon Dance  
+- Icicle Spear  
+- Earth Power  
+- Freeze-Dry  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Bug  
+EVs: 252 HP / 4 Def / 212 SpD / 40 Spe  
+Calm Nature  
+- Lava Plume  
+- Stealth Rock  
+- Earth Power  
+- Taunt  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Crunch  
+- Close Combat  
+- Heavy Slam  
+- Rest  
+
+Hatterene @ Red Card  
+Ability: Magic Bounce  
+Tera Type: Flying  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Quiet Nature  
+- Calm Mind  
+- Mystical Fire  
+- Psychic Noise  
+- Draining Kiss

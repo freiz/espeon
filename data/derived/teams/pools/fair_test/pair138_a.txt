@@ -1,0 +1,59 @@
+Ceruledge @ Heavy-Duty Boots  
+Ability: Flash Fire  
+Tera Type: Fire  
+EVs: 112 HP / 252 Atk / 32 Def / 112 Spe  
+Adamant Nature  
+- Swords Dance  
+- Close Combat  
+- Bitter Blade  
+- Poltergeist  
+
+Hatterene @ Rocky Helmet  
+Ability: Magic Bounce  
+Tera Type: Normal  
+EVs: 252 HP / 252 SpA  
+Modest Nature  
+- Draining Kiss  
+- Nuzzle  
+- Healing Wish  
+- Psycho Cut  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Recover  
+- Shadow Ball  
+- Make It Rain  
+- Hex  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Rapid Spin  
+- Close Combat  
+- Earthquake  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Close Combat  
+- Swords Dance  
+- Shadow Ball  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Aqua Jet  
+- Razor Shell  
+- Aqua Cutter

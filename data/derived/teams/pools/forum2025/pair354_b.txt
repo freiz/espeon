@@ -1,0 +1,67 @@
+Vikavolt @ Choice Specs  
+Ability: Levitate  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Thunderbolt  
+- Volt Switch  
+- Bug Buzz  
+- Energy Ball  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Close Combat  
+- Knock Off  
+- Encore  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Magma Storm  
+- Earth Power  
+- Taunt  
+- Stealth Rock  
+
+Meowscarada @ Heavy-Duty Boots  
+Ability: Protean  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Flower Trick  
+- Triple Axel  
+- U-turn  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Headlong Rush  
+- Stone Edge  
+- Rapid Spin  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Kowtow Cleave  
+- Iron Head

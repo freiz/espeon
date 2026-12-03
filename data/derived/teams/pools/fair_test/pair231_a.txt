@@ -1,0 +1,59 @@
+Darkrai @ Leftovers  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Knock Off  
+- Dark Pulse  
+- Sludge Bomb  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 160 HP / 32 Atk / 248 SpD / 68 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Razor Shell  
+- Sucker Punch  
+
+Gholdengo @ Leftovers  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Recover  
+- Shadow Ball  
+- Dazzling Gleam  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+- Stealth Rock  
+
+Iron Valiant @ Choice Scarf  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Thunder Punch  
+- Close Combat  
+- Poison Jab  
+- Shadow Ball  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Low Kick  
+- Swords Dance

@@ -1,0 +1,59 @@
+Slowking-Galar @ Icy Rock  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Sludge Bomb  
+- Toxic  
+- Thunder Wave  
+- Chilly Reception  
+
+Beartic @ Heavy-Duty Boots  
+Ability: Slush Rush  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Icicle Spear  
+- Close Combat  
+- Throat Chop  
+
+Kilowattrel @ Life Orb  
+Ability: Volt Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Hurricane  
+- Thunderbolt  
+- Air Slash  
+
+Brambleghast @ Life Orb  
+Ability: Wind Rider  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Shadow Sneak  
+- Power Whip  
+- Strength Sap  
+- Astonish  
+
+Decidueye-Hisui @ Rocky Helmet  
+Ability: Scrappy  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Tailwind  
+- U-turn  
+- Leaf Blade  
+- Defog  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 Atk / 252 SpD  
+Careful Nature  
+- Wish  
+- Flip Turn  
+- Aqua Jet  
+- Protect

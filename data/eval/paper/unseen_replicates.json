@@ -1,0 +1,333 @@
+[
+ {
+  "comparison": "C5",
+  "replicates": [
+   "C5",
+   "C5-r2"
+  ],
+  "unseen_replicates": [
+   "C5-r2"
+  ],
+  "all": {
+   "pairs": 300,
+   "score": 0.7588,
+   "ci95": 0.0255,
+   "interval": [
+    0.7333,
+    0.7842
+   ],
+   "bootstrap95": [
+    0.7333,
+    0.7842
+   ],
+   "pair_sd": 0.2253,
+   "elo": 199.1,
+   "elo95": [
+    175.7,
+    224.2
+   ],
+   "advantage": true
+  },
+  "unseen": {
+   "pairs": 300,
+   "score": 0.7417,
+   "ci95": 0.0332,
+   "interval": [
+    0.7085,
+    0.7749
+   ],
+   "bootstrap95": [
+    0.7083,
+    0.775
+   ],
+   "pair_sd": 0.2933,
+   "elo": 183.2,
+   "elo95": [
+    154.3,
+    214.7
+   ],
+   "advantage": true
+  },
+  "all_minus_unseen": {
+   "pairs": 300,
+   "difference": 0.0171,
+   "interval": [
+    -0.0035,
+    0.0377
+   ],
+   "bootstrap95": [
+    -0.0033,
+    0.0375
+   ],
+   "excludes_zero": false
+  }
+ },
+ {
+  "comparison": "C6",
+  "replicates": [
+   "C6",
+   "C6-r2",
+   "C6-r3",
+   "C6-r4"
+  ],
+  "unseen_replicates": [
+   "C6-r2",
+   "C6-r3",
+   "C6-r4"
+  ],
+  "all": {
+   "pairs": 300,
+   "score": 0.7283,
+   "ci95": 0.0182,
+   "interval": [
+    0.7101,
+    0.7466
+   ],
+   "bootstrap95": [
+    0.7098,
+    0.7465
+   ],
+   "pair_sd": 0.1611,
+   "elo": 171.3,
+   "elo95": [
+    155.6,
+    187.7
+   ],
+   "advantage": true
+  },
+  "unseen": {
+   "pairs": 300,
+   "score": 0.7342,
+   "ci95": 0.0207,
+   "interval": [
+    0.7135,
+    0.7548
+   ],
+   "bootstrap95": [
+    0.7133,
+    0.7542
+   ],
+   "pair_sd": 0.1826,
+   "elo": 176.5,
+   "elo95": [
+    158.5,
+    195.4
+   ],
+   "advantage": true
+  },
+  "all_minus_unseen": {
+   "pairs": 300,
+   "difference": -0.0058,
+   "interval": [
+    -0.0152,
+    0.0035
+   ],
+   "bootstrap95": [
+    -0.0152,
+    0.0035
+   ],
+   "excludes_zero": false
+  }
+ },
+ {
+  "comparison": "C7",
+  "replicates": [
+   "C7",
+   "C7-r2",
+   "C7-r3",
+   "C7-r4"
+  ],
+  "unseen_replicates": [
+   "C7-r2",
+   "C7-r3",
+   "C7-r4"
+  ],
+  "all": {
+   "pairs": 300,
+   "score": 0.7585,
+   "ci95": 0.0189,
+   "interval": [
+    0.7396,
+    0.7775
+   ],
+   "bootstrap95": [
+    0.7392,
+    0.7769
+   ],
+   "pair_sd": 0.1672,
+   "elo": 198.9,
+   "elo95": [
+    181.4,
+    217.3
+   ],
+   "advantage": true
+  },
+  "unseen": {
+   "pairs": 300,
+   "score": 0.7661,
+   "ci95": 0.0204,
+   "interval": [
+    0.7457,
+    0.7865
+   ],
+   "bootstrap95": [
+    0.7456,
+    0.7856
+   ],
+   "pair_sd": 0.1804,
+   "elo": 206.1,
+   "elo95": [
+    186.9,
+    226.5
+   ],
+   "advantage": true
+  },
+  "all_minus_unseen": {
+   "pairs": 300,
+   "difference": -0.0076,
+   "interval": [
+    -0.0162,
+    0.0011
+   ],
+   "bootstrap95": [
+    -0.0162,
+    0.001
+   ],
+   "excludes_zero": false
+  }
+ },
+ {
+  "comparison": "C8",
+  "replicates": [
+   "C8",
+   "C8-r2",
+   "C8-r3",
+   "C8-r4"
+  ],
+  "unseen_replicates": [
+   "C8-r2",
+   "C8-r3",
+   "C8-r4"
+  ],
+  "all": {
+   "pairs": 300,
+   "score": 0.6675,
+   "ci95": 0.0179,
+   "interval": [
+    0.6496,
+    0.6854
+   ],
+   "bootstrap95": [
+    0.6494,
+    0.6854
+   ],
+   "pair_sd": 0.1582,
+   "elo": 121.1,
+   "elo95": [
+    107.2,
+    135.3
+   ],
+   "advantage": true
+  },
+  "unseen": {
+   "pairs": 300,
+   "score": 0.6697,
+   "ci95": 0.0214,
+   "interval": [
+    0.6483,
+    0.6911
+   ],
+   "bootstrap95": [
+    0.6481,
+    0.6906
+   ],
+   "pair_sd": 0.1892,
+   "elo": 122.8,
+   "elo95": [
+    106.3,
+    139.9
+   ],
+   "advantage": true
+  },
+  "all_minus_unseen": {
+   "pairs": 300,
+   "difference": -0.0022,
+   "interval": [
+    -0.0124,
+    0.0079
+   ],
+   "bootstrap95": [
+    -0.0122,
+    0.0078
+   ],
+   "excludes_zero": false
+  }
+ },
+ {
+  "comparison": "C9",
+  "replicates": [
+   "C9",
+   "C9-r2",
+   "C9-r3",
+   "C9-r4"
+  ],
+  "unseen_replicates": [
+   "C9-r2",
+   "C9-r3",
+   "C9-r4"
+  ],
+  "all": {
+   "pairs": 300,
+   "score": 0.5515,
+   "ci95": 0.0195,
+   "interval": [
+    0.532,
+    0.5709
+   ],
+   "bootstrap95": [
+    0.5321,
+    0.5706
+   ],
+   "pair_sd": 0.172,
+   "elo": 35.9,
+   "elo95": [
+    22.3,
+    49.6
+   ],
+   "advantage": true
+  },
+  "unseen": {
+   "pairs": 300,
+   "score": 0.5492,
+   "ci95": 0.0215,
+   "interval": [
+    0.5277,
+    0.5707
+   ],
+   "bootstrap95": [
+    0.5278,
+    0.57
+   ],
+   "pair_sd": 0.1899,
+   "elo": 34.3,
+   "elo95": [
+    19.3,
+    49.4
+   ],
+   "advantage": true
+  },
+  "all_minus_unseen": {
+   "pairs": 300,
+   "difference": 0.0023,
+   "interval": [
+    -0.0076,
+    0.0122
+   ],
+   "bootstrap95": [
+    -0.0076,
+    0.0122
+   ],
+   "excludes_zero": false
+  }
+ }
+]

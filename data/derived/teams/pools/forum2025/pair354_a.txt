@@ -1,0 +1,63 @@
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 160 Def / 96 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Fickle Beam  
+- Leaf Storm  
+- Nasty Plot  
+- Recover  
+
+Great Tusk @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+- Ice Spinner  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Fairy  
+EVs: 252 HP / 152 SpD / 88 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Magma Storm  
+- Earth Power  
+- Will-O-Wisp  
+- Flash Cannon  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Draco Meteor  
+- Thunderbolt  
+- Dragon Pulse  
+- Thunderclap  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 4 HP / 252 Def / 252 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Tickle  
+- Wish  
+- Flip Turn  
+- Protect  
+
+Tyranitar @ Heavy-Duty Boots  
+Ability: Sand Stream  
+Tera Type: Ghost  
+EVs: 252 HP / 200 Atk / 56 Spe  
+Adamant Nature  
+- Knock Off  
+- Stealth Rock  
+- Thunder Wave  
+- Stone Edge

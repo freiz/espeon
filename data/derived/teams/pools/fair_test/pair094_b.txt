@@ -1,0 +1,59 @@
+Greninja @ Life Orb  
+Ability: Battle Bond  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Water Shuriken  
+- Surf  
+- Swords Dance  
+- Grass Knot  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Hurricane  
+- Volt Switch  
+- Roost  
+- U-turn  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Roost  
+- Hurricane  
+- U-turn  
+- Surf  
+
+Azumarill @ Sitrus Berry  
+Ability: Huge Power  
+Tera Type: Ground  
+EVs: 160 HP / 252 Atk / 96 Spe  
+Adamant Nature  
+- Belly Drum  
+- Aqua Jet  
+- Knock Off  
+- Play Rough  
+
+Overqwil @ Life Orb  
+Ability: Swift Swim  
+Tera Type: Dark  
+EVs: 28 HP / 252 Atk / 228 Spe  
+Adamant Nature  
+- Crunch  
+- Swords Dance  
+- Gunk Shot  
+- Liquidation  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ivy Cudgel  
+- Swords Dance  
+- Knock Off  
+- Play Rough

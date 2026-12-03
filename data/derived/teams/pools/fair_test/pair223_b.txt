@@ -1,0 +1,59 @@
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Sucker Punch  
+- Swords Dance  
+- Kowtow Cleave  
+
+Dragapult @ Light Clay  
+Ability: Clear Body  
+Tera Type: Fire  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- U-turn  
+- Draco Meteor  
+- Flamethrower  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Brave Nature  
+- Facade  
+- Earthquake  
+- Swords Dance  
+- Headlong Rush  
+
+Latias @ Weakness Policy  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Agility  
+- Stored Power  
+- Recover  
+- Draining Kiss  
+
+Raging Bolt @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 64 HP / 20 Def / 252 SpA / 172 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Volt Switch  
+- Thunderclap  
+- Discharge  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Curse  
+- Rest  
+- Sleep Talk  
+- Waterfall

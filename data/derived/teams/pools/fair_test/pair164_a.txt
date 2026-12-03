@@ -1,0 +1,59 @@
+Toxapex @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Surf  
+- Infestation  
+- Recover  
+- Sludge Bomb  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Knock Off  
+- Headlong Rush  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Focus Blast  
+- Trick  
+- Foul Play  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Encore  
+- Knock Off  
+- Low Kick  
+- Ivy Cudgel  
+
+Cresselia @ Mental Herb  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Moonblast  
+- Moonlight  
+- Ice Beam  
+- Stored Power  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Kowtow Cleave  
+- Iron Head

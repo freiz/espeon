@@ -1,0 +1,59 @@
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 124 HP / 252 SpA / 132 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Thunderbolt  
+- Thunderclap  
+- Calm Mind  
+
+Cinderace @ Choice Scarf  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Low Kick  
+- High Jump Kick  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Horn Leech  
+- Power Whip  
+- Taunt  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 136 HP / 252 Def / 120 Spe  
+Bold Nature  
+- U-turn  
+- Brave Bird  
+- Roost  
+- Defog  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Bulk Up  
+- Rapid Spin  
+
+Latios @ Soul Dew  
+Ability: Levitate  
+Tera Type: Dragon  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Psychic Noise  
+- Recover  
+- Luster Purge  
+- Chilling Water

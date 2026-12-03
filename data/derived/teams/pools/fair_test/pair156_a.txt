@@ -1,0 +1,59 @@
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Poison  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Weather Ball  
+- Will-O-Wisp  
+- Body Press  
+- Iron Defense  
+
+Lilligant-Hisui @ Leftovers  
+Ability: Chlorophyll  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Victory Dance  
+- Close Combat  
+- Solar Blade  
+
+Slither Wing @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 160 HP / 244 Atk / 96 Def / 8 Spe  
+Adamant Nature  
+- Flare Blitz  
+- U-turn  
+- Leech Life  
+- Close Combat  
+
+Blaziken @ Leftovers  
+Ability: Speed Boost  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Focus Energy  
+- Swords Dance  
+- Close Combat  
+- Protect  
+
+Raging Bolt @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 40 HP / 80 Def / 252 SpA / 136 Spe  
+Modest Nature  
+- Thunderbolt  
+- Dragon Pulse  
+- Draco Meteor  
+- Thunderclap  
+
+Walking Wake @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Agility  
+- Hydro Steam  
+- Draco Meteor  
+- Dragon Pulse

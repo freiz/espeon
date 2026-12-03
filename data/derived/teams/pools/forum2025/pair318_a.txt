@@ -1,0 +1,63 @@
+Dragonite (F) @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Earthquake  
+- Roost  
+- Ice Spinner  
+
+Iron Moth @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Fiery Dance  
+- Discharge  
+- Toxic Spikes  
+- Morning Sun  
+
+Mandibuzz @ Heavy-Duty Boots  
+Ability: Big Pecks  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Defog  
+- Roost  
+- U-turn  
+- Foul Play  
+
+Chansey (F) @ Eviolite  
+Ability: Natural Cure  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Seismic Toss  
+- Soft-Boiled  
+- Thunder Wave  
+
+Slowbro (F) @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Psychic Noise  
+- Body Press  
+- Slack Off  
+- Trick  
+
+Gholdengo @ Covert Cloak  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Recover  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain

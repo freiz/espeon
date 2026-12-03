@@ -1,0 +1,60 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Surf  
+- Roost  
+- U-turn  
+- Hurricane  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Steel Beam  
+- Rapid Spin  
+- Stealth Rock  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Liquidation  
+- Close Combat  
+- Flip Turn  
+- Aqua Jet  
+
+Kingdra @ Choice Specs  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Weather Ball  
+- Draco Meteor  
+- Hurricane  
+- Dragon Pulse  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Hasty Nature  
+- Close Combat  
+- Moonblast  
+- Encore  
+- Knock Off  
+
+Goodra-Hisui @ Assault Vest  
+Ability: Sap Sipper  
+Tera Type: Fairy  
+EVs: 252 HP / 72 Atk / 20 SpA / 164 SpD  
+Sassy Nature  
+- Draco Meteor  
+- Flash Cannon  
+- Earthquake  
+- Knock Off

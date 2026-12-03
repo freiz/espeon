@@ -1,0 +1,61 @@
+Excadrill @ Air Balloon  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Earthquake  
+- Rock Slide  
+- Rapid Spin  
+
+Tyranitar @ Leftovers  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 248 HP / 20 Def / 240 SpD  
+Sassy Nature  
+- Stealth Rock  
+- Knock Off  
+- Ice Beam  
+- Low Kick  
+
+Gholdengo @ Metal Coat  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 68 HP / 252 SpA / 188 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Thunderbolt  
+- Make It Rain  
+- Recover  
+
+Chesnaught @ Rocky Helmet  
+Ability: Bulletproof  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Body Press  
+- Knock Off  
+- Synthesis  
+- Spikes  
+
+Tornadus-Therian @ Covert Cloak  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 152 HP / 104 SpA / 252 Spe  
+Timid Nature  
+- Taunt  
+- Bleakwind Storm  
+- Heat Wave  
+- Knock Off  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Moonblast  
+- Shadow Ball  
+- Encore

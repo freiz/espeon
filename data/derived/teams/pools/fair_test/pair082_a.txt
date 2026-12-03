@@ -1,0 +1,59 @@
+Tyranitar @ Weakness Policy  
+Ability: Sand Stream  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ice Beam  
+- Knock Off  
+- Stone Edge  
+- Earthquake  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Grass  
+EVs: 80 HP / 252 Def / 176 Spe  
+Bold Nature  
+- Spikes  
+- Whirlwind  
+- Roost  
+- Brave Bird  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 8 Def / 252 SpD  
+Sassy Nature  
+- Roost  
+- Hydro Pump  
+- Knock Off  
+- U-turn  
+
+Quaquaval @ Assault Vest  
+Ability: Moxie  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Aqua Step  
+- Aqua Jet  
+- Ice Spinner  
+- Triple Axel  
+
+Kingdra @ Mystic Water  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Weather Ball  
+- Scald  
+- Flash Cannon  
+- Draco Meteor  
+
+Excadrill @ Life Orb  
+Ability: Sand Rush  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Iron Head  
+- Swords Dance  
+- Earthquake

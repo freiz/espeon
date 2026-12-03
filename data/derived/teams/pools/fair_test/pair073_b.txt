@@ -1,0 +1,59 @@
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Triple Axel  
+- Ice Shard  
+- Icicle Crash  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Parting Shot  
+- Malignant Chain  
+- Shadow Ball  
+- Recover  
+
+Ting-Lu @ Rocky Helmet  
+Ability: Vessel of Ruin  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Ruination  
+- Earthquake  
+- Spikes  
+- Whirlwind  
+
+Tinkaton @ Heavy-Duty Boots  
+Ability: Mold Breaker  
+Tera Type: Water  
+EVs: 252 HP / 68 Def / 188 SpD  
+Sassy Nature  
+- Play Rough  
+- Stealth Rock  
+- Encore  
+- Gigaton Hammer  
+
+Keldeo-Resolute @ Assault Vest  
+Ability: Justified  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Aura Sphere  
+- Surf  
+- Secret Sword  
+- Vacuum Wave  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Extreme Speed  
+- Dragon Dance  
+- Roost

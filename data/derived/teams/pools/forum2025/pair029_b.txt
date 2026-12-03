@@ -1,0 +1,62 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 228 SpD / 36 Spe  
+Careful Nature  
+- Facade  
+- Knock Off  
+- Swords Dance  
+- Protect  
+
+Amoonguss @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 248 HP / 244 Def / 16 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Foul Play  
+- Giga Drain  
+- Toxic  
+- Synthesis  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Body Press  
+- Curse  
+- Sleep Talk  
+- Rest  
+
+Clodsire @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Toxic  
+- Spikes  
+- Recover  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Seismic Toss  
+- Calm Mind  
+- Stealth Rock  
+- Soft-Boiled  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Flip Turn  
+- Scald  
+- Wish  
+- Protect

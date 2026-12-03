@@ -1,0 +1,59 @@
+Meowscarada @ Heavy-Duty Boots  
+Ability: Protean  
+Tera Type: Rock  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Spikes  
+- Knock Off  
+- Flower Trick  
+- Trick  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 48 HP / 32 Atk / 252 Def / 176 Spe  
+Adamant Nature  
+- Knock Off  
+- Dragon Dance  
+- Acrobatics  
+- Roost  
+
+Zamazenta @ Heavy-Duty Boots  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Ice Fang  
+- Heavy Slam  
+- Iron Defense  
+- Body Press  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 68 Def / 188 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Psyshock  
+- Ice Beam  
+- Future Sight  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Dazzling Gleam  
+- Shadow Ball  
+- Thunderbolt  
+- Nasty Plot  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Smack Down  
+- U-turn  
+- Stone Edge

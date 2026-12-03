@@ -1,0 +1,59 @@
+Brute Bonnet @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 Def  
+Brave Nature  
+- Dark Pulse  
+- Giga Drain  
+- Sucker Punch  
+- Seed Bomb  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Head Smash  
+- Ice Spinner  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Encore  
+- Weather Ball  
+- Healing Wish  
+- Overheat  
+
+Roaring Moon @ Loaded Dice  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 Atk / 52 Def / 204 Spe  
+Adamant Nature  
+- Knock Off  
+- Dragon Dance  
+- Scale Shot  
+- Earthquake  
+
+Scream Tail @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Normal  
+EVs: 4 HP / 252 Def / 252 SpA  
+Modest Nature  
+- Psychic Noise  
+- Encore  
+- Dazzling Gleam  
+- Substitute  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Flamethrower  
+- Hydro Steam  
+- Draco Meteor  
+- Liquidation

@@ -1,0 +1,59 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+- Sucker Punch  
+
+Okidogi @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Dark  
+EVs: 240 HP / 252 Atk / 16 Spe  
+Adamant Nature  
+- Bulk Up  
+- Knock Off  
+- Drain Punch  
+- Ice Punch  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- U-turn  
+- Earthquake  
+- Taunt  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Impish Nature  
+- Substitute  
+- Iron Defense  
+- Body Press  
+- Close Combat  
+
+Goodra-Hisui @ Choice Specs  
+Ability: Sap Sipper  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Earthquake  
+- Draco Meteor  
+- Flash Cannon  
+- Flamethrower  
+
+Latios @ Choice Scarf  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Future Sight  
+- Trick  
+- Luster Purge  
+- Draco Meteor

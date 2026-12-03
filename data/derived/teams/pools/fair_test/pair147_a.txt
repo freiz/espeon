@@ -1,0 +1,59 @@
+Hatterene @ Air Balloon  
+Ability: Magic Bounce  
+Tera Type: Flying  
+EVs: 252 HP / 204 Def / 52 SpA  
+Bold Nature  
+- Draining Kiss  
+- Mystical Fire  
+- Calm Mind  
+- Nuzzle  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 236 HP / 128 Atk / 128 SpD / 16 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Earthquake  
+- Ice Spinner  
+- Stealth Rock  
+
+Basculegion @ Choice Band  
+Ability: Adaptability  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Waterfall  
+- Aqua Jet  
+- Hex  
+- Psychic Fangs  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Parting Shot  
+- Low Kick  
+- Thunder Wave  
+- Spirit Break  
+
+Serperior @ Leftovers  
+Ability: Contrary  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Glare  
+- Leaf Storm  
+- Leech Seed  
+- Giga Drain  
+
+Snorlax @ Leftovers  
+Ability: Thick Fat  
+Tera Type: Normal  
+EVs: 4 Atk / 252 Def / 252 SpD  
+Relaxed Nature  
+- Body Slam  
+- Zen Headbutt  
+- Counter  
+- Curse

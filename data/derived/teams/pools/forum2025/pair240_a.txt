@@ -1,0 +1,60 @@
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Wish  
+- Scald  
+- Protect  
+- Flip Turn  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Earthquake  
+- Facade  
+- U-turn  
+
+Excadrill @ Leftovers  
+Ability: Mold Breaker  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+
+Skarmory @ Leftovers  
+Ability: Sturdy  
+Tera Type: Steel  
+EVs: 252 HP / 232 Def / 24 Spe  
+Impish Nature  
+- Whirlwind  
+- Spikes  
+- Roost  
+- Brave Bird  
+
+Amoonguss @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Stun Spore  
+- Clear Smog  
+- Giga Drain  
+- Toxic  
+
+Dragapult @ Power Herb  
+Ability: Clear Body  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Dragon Darts  
+- Acrobatics  
+- Phantom Force

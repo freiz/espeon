@@ -1,0 +1,61 @@
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Fairy  
+EVs: 224 HP / 12 Atk / 76 Def / 76 SpA / 24 SpD / 96 Spe  
+Mild Nature  
+- Knock Off  
+- Psychic Noise  
+- Drain Punch  
+- Thunderbolt  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Moonblast  
+- Moonlight  
+- Thunder Wave  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Close Combat  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Flying  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+
+Dragonite (M) @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 152 HP / 252 Atk / 104 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Roost  
+- Extreme Speed  
+- Earthquake  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Spe  
+- Chilly Reception  
+- Sludge Bomb  
+- Future Sight  
+- Thunder Wave

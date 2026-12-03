@@ -1,0 +1,59 @@
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 224 HP / 252 Atk / 32 Spe  
+Lonely Nature  
+- Dragon Tail  
+- Extreme Speed  
+- Roost  
+- Encore  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 16 HP / 16 Def / 252 SpA / 224 Spe  
+Timid Nature  
+- Shadow Ball  
+- Focus Blast  
+- Trick  
+- Make It Rain  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+- Facade  
+- Protect  
+- Knock Off  
+- Swords Dance  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Will-O-Wisp  
+- Roost  
+- Flamethrower  
+- Roar  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Synthesis  
+- Ivy Cudgel  
+- Rock Tomb  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Ruination  
+- Stealth Rock  
+- Earthquake  
+- Whirlwind

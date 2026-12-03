@@ -1,0 +1,59 @@
+Meowscarada @ Choice Scarf  
+Ability: Protean  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Triple Axel  
+- Play Rough  
+- Flower Trick  
+- Brick Break  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 64 HP / 188 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Earth Power  
+- U-turn  
+- Taunt  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Poison  
+EVs: 252 HP / 224 Def / 32 Spe  
+Bold Nature  
+- Malignant Chain  
+- Parting Shot  
+- Recover  
+- Nasty Plot  
+
+Scizor @ Metal Coat  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Close Combat  
+- Trailblaze  
+- U-turn  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Grass  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Thunderbolt  
+- Calm Mind  
+- Draco Meteor  
+- Thunderclap  
+
+Keldeo @ Heavy-Duty Boots  
+Ability: Justified  
+Tera Type: Water  
+EVs: 252 HP / 224 Def / 32 Spe  
+Bold Nature  
+- Surf  
+- Flip Turn  
+- Vacuum Wave  
+- Secret Sword

@@ -1,0 +1,62 @@
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Weather Ball  
+- Healing Wish  
+- Encore  
+- Will-O-Wisp  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flamethrower  
+- Draco Meteor  
+- Knock Off  
+
+Typhlosion-Hisui @ Choice Scarf  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Eruption  
+- Fire Blast  
+- Shadow Ball  
+- Focus Blast  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Stealth Rock  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Grassy Glide  
+- Wood Hammer  
+- U-turn  
+- Knock Off  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 20 Atk  
+- Volt Switch  
+- Thunderclap  
+- Thunderbolt  
+- Dragon Pulse

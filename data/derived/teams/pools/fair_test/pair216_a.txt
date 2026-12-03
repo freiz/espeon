@@ -1,0 +1,59 @@
+Deoxys-Speed @ Focus Sash  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Spikes  
+- Taunt  
+- Teleport  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Sludge Wave  
+- Dazzling Gleam  
+- Fiery Dance  
+- Toxic Spikes  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 Atk / 212 SpD / 44 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Knock Off  
+- Rapid Spin  
+- Earthquake  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Thunder Wave  
+- Shadow Ball  
+- Trick  
+
+Rillaboom @ Life Orb  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Grassy Glide  
+- Wood Hammer  
+- High Horsepower  
+- Knock Off  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Jaw Lock  
+- Stone Edge  
+- Iron Head  
+- Acrobatics

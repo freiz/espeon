@@ -1,0 +1,59 @@
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Draco Meteor  
+- Thunderclap  
+- Weather Ball  
+- Thunderbolt  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 72 Def / 184 Spe  
+Adamant Nature  
+- U-turn  
+- Knock Off  
+- Earthquake  
+- Dragon Claw  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Poison  
+EVs: 252 HP / 176 Def / 80 SpA  
+Relaxed Nature  
+- Dazzling Gleam  
+- Psychic Noise  
+- Draining Kiss  
+- Mystical Fire  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Memento  
+- Healing Wish  
+- Extrasensory  
+
+Walking Wake @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flamethrower  
+- Flip Turn  
+- Weather Ball

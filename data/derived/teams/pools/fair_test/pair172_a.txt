@@ -1,0 +1,59 @@
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 16 HP / 252 SpA / 240 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Healing Wish  
+- Encore  
+- Energy Ball  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Flip Turn  
+- Draco Meteor  
+- Hydro Steam  
+- Scald  
+
+Slither Wing @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- U-turn  
+- Close Combat  
+- Earthquake  
+- Flare Blitz  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Nuzzle  
+- Draining Kiss  
+- Psychic Noise  
+- Pain Split  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Bulk Up  
+- Ice Spinner  
+
+Iron Moth @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Dazzling Gleam  
+- Energy Ball  
+- Sludge Wave

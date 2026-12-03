@@ -1,0 +1,59 @@
+Ribombee @ Red Card  
+Ability: Shield Dust  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Moonblast  
+- Skill Swap  
+- Stun Spore  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Dragon Pulse  
+- Thunderbolt  
+- Calm Mind  
+- Thunderclap  
+
+Ceruledge @ Covert Cloak  
+Ability: Weak Armor  
+Tera Type: Grass  
+EVs: 40 HP / 252 Atk / 216 Spe  
+Adamant Nature  
+- Swords Dance  
+- Poltergeist  
+- Shadow Sneak  
+- Bulk Up  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Recover  
+- Focus Blast  
+- Make It Rain  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 212 HP / 124 Atk / 40 Def / 132 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Headlong Rush  
+- Stealth Rock  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 168 HP / 144 Atk / 52 Def / 144 Spe  
+Adamant Nature  
+- Earthquake  
+- Taunt  
+- U-turn  
+- Acrobatics

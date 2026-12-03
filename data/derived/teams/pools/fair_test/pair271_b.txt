@@ -1,0 +1,59 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 204 Def / 52 Spe  
+Impish Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Headlong Rush  
+- Rapid Spin  
+
+Iron Valiant @ Choice Band  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Naive Nature  
+- Drain Punch  
+- Close Combat  
+- Spirit Break  
+- Focus Blast  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Naive Nature  
+- Dark Pulse  
+- Ice Beam  
+- Sludge Bomb  
+- Focus Blast  
+
+Tyranitar @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ice Punch  
+- Stone Edge  
+- Stealth Rock  
+- Earthquake  
+
+Gholdengo @ Heavy-Duty Boots  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Recover  
+- Trick  
+- Make It Rain  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- U-turn  
+- Will-O-Wisp  
+- Flamethrower  
+- Roar

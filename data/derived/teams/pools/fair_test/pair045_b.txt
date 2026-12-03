@@ -1,0 +1,59 @@
+Indeedee @ Terrain Extender  
+Ability: Psychic Surge  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Hyper Voice  
+- Healing Wish  
+- Encore  
+- Trick Room  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- High Jump Kick  
+
+Armarouge @ Weakness Policy  
+Ability: Weak Armor  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Armor Cannon  
+- Expanding Force  
+- Endure  
+- Focus Blast  
+
+Hawlucha @ Psychic Seed  
+Ability: Unburden  
+Tera Type: Electric  
+EVs: 72 HP / 252 Atk / 60 SpD / 124 Spe  
+Adamant Nature  
+- Swords Dance  
+- Acrobatics  
+- Close Combat  
+- Substitute  
+
+Hatterene @ Custap Berry  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Quiet Nature  
+- Mystical Fire  
+- Endure  
+- Trick Room  
+- Healing Wish  
+
+Polteageist-Antique @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Dark  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Mild Nature  
+- Shell Smash  
+- Shadow Ball  
+- Stored Power  
+- Strength Sap

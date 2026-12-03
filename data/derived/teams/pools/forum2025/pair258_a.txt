@@ -1,0 +1,62 @@
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+IVs: 0 Atk / 0 Spe  
+- Future Sight  
+- Sludge Bomb  
+- Thunder Wave  
+- Chilly Reception  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Fairy  
+EVs: 204 Atk / 52 SpA / 252 Spe  
+Naive Nature  
+- Dragon Dance  
+- Icicle Spear  
+- Scale Shot  
+- Earth Power  
+
+Decidueye @ Choice Band  
+Ability: Long Reach  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 80 HP / 252 Atk / 176 Spe  
+Adamant Nature  
+- Poltergeist  
+- Leaf Blade  
+- Shadow Sneak  
+- U-turn  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Moonblast  
+- Thunderbolt  
+- Destiny Bond  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 224 Def / 36 Spe  
+Impish Nature  
+- Stealth Rock  
+- Earthquake  
+- Stone Edge  
+- U-turn  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Will-O-Wisp  
+- Court Change  
+- U-turn

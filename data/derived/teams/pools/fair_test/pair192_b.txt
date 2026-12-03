@@ -1,0 +1,59 @@
+Magmortar @ Life Orb  
+Ability: Flame Body  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Fire Blast  
+- Flare Blitz  
+- Thunderbolt  
+- Knock Off  
+
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Headlong Rush  
+- Earthquake  
+- Rapid Spin  
+- Ice Spinner  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Scald  
+- Flip Turn  
+- Mirror Coat  
+- Play Rough  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Calm Mind  
+- Psyshock  
+- Draining Kiss  
+- Psychic Noise  
+
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Spikes  
+- Stealth Rock  
+- Toxic  
+- Earthquake  
+
+Weavile @ Choice Band  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Knock Off  
+- Beat Up  
+- Low Kick

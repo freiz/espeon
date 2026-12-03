@@ -1,0 +1,59 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Ghost  
+EVs: 232 HP / 24 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- High Jump Kick  
+- Pyro Ball  
+- Facade  
+
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Blizzard  
+- Body Press  
+- Earth Power  
+
+Ting-Lu @ Weakness Policy  
+Ability: Vessel of Ruin  
+Tera Type: Dark  
+EVs: 24 HP / 4 Atk / 252 SpD / 228 Spe  
+Jolly Nature  
+- Earthquake  
+- Heavy Slam  
+- Whirlwind  
+- Ruination  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Kowtow Cleave  
+- Low Kick  
+- Swords Dance  
+- Sucker Punch  
+
+Cresselia @ Covert Cloak  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 180 Def / 56 SpD / 20 Spe  
+Calm Nature  
+- Calm Mind  
+- Trick Room  
+- Stored Power  
+- Psychic  
+
+Darkrai @ Life Orb  
+Ability: Bad Dreams  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Sludge Bomb  
+- Ice Beam  
+- Focus Blast

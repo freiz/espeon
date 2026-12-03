@@ -1,0 +1,59 @@
+Mimikyu @ Life Orb  
+Ability: Disguise  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Play Rough  
+- Shadow Claw  
+- Trick Room  
+
+Samurott-Hisui @ Choice Band  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Power Gem  
+- Mortal Spin  
+- Earth Power  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Swords Dance  
+- Moonblast  
+- Thunderbolt  
+- Close Combat  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Adamant Nature  
+- Encore  
+- Roost  
+- Extreme Speed  
+- Outrage  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 252 HP / 64 SpD / 192 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Supercell Slam  
+- Earthquake  
+- Iron Head

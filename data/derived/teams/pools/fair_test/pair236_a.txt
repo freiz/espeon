@@ -1,0 +1,59 @@
+Primarina @ Leftovers  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 120 Def / 252 SpA / 136 Spe  
+Modest Nature  
+- Substitute  
+- Calm Mind  
+- Psychic Noise  
+- Draining Kiss  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 248 HP / 216 Def / 44 Spe  
+Bold Nature  
+- Shadow Ball  
+- Recover  
+- Parting Shot  
+- Nasty Plot  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- U-turn  
+- Roost  
+- Tailwind  
+- Brave Bird  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Spikes  
+- Earthquake  
+- Whirlwind  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Ivy Cudgel  
+- Encore  
+- Low Kick  
+
+Latios @ Weakness Policy  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Luster Purge  
+- Aura Sphere  
+- Flip Turn  
+- Draco Meteor

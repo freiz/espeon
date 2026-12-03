@@ -1,0 +1,61 @@
+Blissey @ Choice Scarf  
+Ability: Serene Grace  
+Tera Type: Grass  
+EVs: 252 Def / 168 SpA / 88 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Trick  
+- Ice Beam  
+- Flamethrower  
+- Soft-Boiled  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+IVs: 30 Spe  
+- Stealth Rock  
+- Earthquake  
+- U-turn  
+- Protect  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 52 Def / 204 SpD  
+Careful Nature  
+- Curse  
+- Salt Cure  
+- Recover  
+- Earthquake  
+
+Slither Wing @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 252 HP / 28 Atk / 220 Def / 8 Spe  
+Impish Nature  
+- First Impression  
+- U-turn  
+- Morning Sun  
+- Will-O-Wisp  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Hasty Nature  
+- Knock Off  
+- Dark Pulse  
+- Sludge Bomb  
+- Ice Beam  
+
+Iron Valiant @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Close Combat  
+- Knock Off  
+- Moonblast  
+- Encore

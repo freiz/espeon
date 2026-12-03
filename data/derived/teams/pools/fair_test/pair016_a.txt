@@ -1,0 +1,59 @@
+Samurott-Hisui @ Assault Vest  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 248 HP / 84 Atk / 124 SpD / 52 Spe  
+Adamant Nature  
+- Flip Turn  
+- Razor Shell  
+- Aqua Cutter  
+- Ceaseless Edge  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Atk / 8 Def  
+Adamant Nature  
+- Facade  
+- Trailblaze  
+- Fire Punch  
+- Swords Dance  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 12 HP / 244 Def / 252 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Scald  
+- Mirror Coat  
+- Play Rough  
+
+Tornadus-Therian @ Life Orb  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 248 HP / 20 Def / 240 Spe  
+Timid Nature  
+- Hurricane  
+- Nasty Plot  
+- Heat Wave  
+- U-turn  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 252 HP / 220 Def / 36 Spe  
+Impish Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Earthquake  
+
+Pecharunt @ Leftovers  
+Ability: Poison Puppeteer  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def  
+Bold Nature  
+- Nasty Plot  
+- Recover  
+- Malignant Chain  
+- Shadow Ball

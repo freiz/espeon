@@ -1,0 +1,63 @@
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Water  
+EVs: 248 HP / 252 SpD / 8 Spe  
+Careful Nature  
+- Knock Off  
+- Earthquake  
+- Rapid Spin  
+- Protect  
+
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 240 Def / 16 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Sludge Bomb  
+- Will-O-Wisp  
+- Pain Split  
+- Defog  
+
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Soft-Boiled  
+- Calm Mind  
+- Stealth Rock  
+- Flamethrower  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 12 HP / 252 Def / 244 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Wish  
+- Flip Turn  
+- Play Rough  
+- Protect  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Ghost  
+EVs: 164 HP / 252 Def / 92 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Roost  
+- Will-O-Wisp  
+- Defog  
+- Flamethrower  
+
+Wo-Chien @ Leftovers  
+Ability: Tablets of Ruin  
+Tera Type: Water  
+EVs: 192 HP / 216 Def / 100 Spe  
+Impish Nature  
+- Foul Play  
+- Knock Off  
+- Seed Bomb  
+- Leech Seed

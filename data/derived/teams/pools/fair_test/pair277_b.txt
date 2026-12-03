@@ -1,0 +1,59 @@
+Ogerpon @ Choice Band  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- U-turn  
+- Ivy Cudgel  
+- Superpower  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 152 Atk / 252 SpA / 104 Spe  
+Rash Nature  
+- Ice Beam  
+- Spikes  
+- Skill Swap  
+- Superpower  
+
+Blaziken @ Focus Sash  
+Ability: Speed Boost  
+Tera Type: Fighting  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Mild Nature  
+- Focus Energy  
+- Close Combat  
+- Overheat  
+- Upper Hand  
+
+Scizor @ Life Orb  
+Ability: Technician  
+Tera Type: Water  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Bullet Punch  
+- Close Combat  
+- Dual Wingbeat  
+- U-turn  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 112 HP / 252 SpA / 144 Spe  
+Modest Nature  
+- Thunderbolt  
+- Draco Meteor  
+- Calm Mind  
+- Dragon Pulse  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Grass  
+EVs: 248 HP / 4 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ice Spinner  
+- Earthquake  
+- Stealth Rock

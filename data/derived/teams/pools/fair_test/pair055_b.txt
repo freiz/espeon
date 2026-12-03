@@ -1,0 +1,59 @@
+Rotom-Wash @ Covert Cloak  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Hydro Pump  
+- Will-O-Wisp  
+- Electroweb  
+- Volt Switch  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Dark  
+EVs: 252 HP / 124 Def / 132 SpD  
+Relaxed Nature  
+- Stealth Rock  
+- Ruination  
+- Spikes  
+- Whirlwind  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 208 HP / 252 Atk / 48 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Swords Dance  
+- Sucker Punch  
+- Iron Head  
+
+Dragapult @ Leftovers  
+Ability: Clear Body  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Dragon Darts  
+- Fire Blast  
+- Hex  
+- U-turn  
+
+Hatterene @ Life Orb  
+Ability: Magic Bounce  
+Tera Type: Poison  
+EVs: 248 HP / 204 Def / 56 SpD  
+Bold Nature  
+- Trick Room  
+- Psyshock  
+- Mystical Fire  
+- Calm Mind  
+
+Toxapex @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 HP / 244 Def / 12 Spe  
+Impish Nature  
+- Ice Beam  
+- Recover  
+- Toxic  
+- Haze

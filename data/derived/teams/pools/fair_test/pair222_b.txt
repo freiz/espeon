@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 24 HP / 228 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Dragon Dance  
+- Acrobatics  
+- Earthquake  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Make It Rain  
+- Recover  
+- Thunderbolt  
+
+Zamazenta @ Expert Belt  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Light Screen  
+- Reflect  
+- Heavy Slam  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Meteor Beam  
+- Power Gem  
+- Mortal Spin  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Lunar Blessing  
+- Moonblast  
+- Stored Power  
+- Moonlight  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 144 HP / 112 Atk / 252 Spe  
+Jolly Nature  
+- Play Rough  
+- Horn Leech  
+- Ivy Cudgel  
+- Trailblaze

@@ -1,0 +1,1515 @@
+{
+ "pool": "fair_test",
+ "pairs": 300,
+ "clean_pool": true,
+ "validate_clean": {
+  "ok": true,
+  "failed": []
+ },
+ "defects": [],
+ "defects_by_check": {},
+ "notes": [
+  {
+   "pair": 2,
+   "game": "gen9ou-2713859877",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 2,
+   "game": "gen9ou-2713859877",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 5,
+   "game": "gen9ou-2715875570",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 5,
+   "game": "gen9ou-2715875570",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 16,
+   "game": "gen9ou-2714420538",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 16,
+   "game": "gen9ou-2714420538",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 16,
+   "game": "gen9ou-2714420538",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 30,
+   "game": "gen9ou-2716775048",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 40,
+   "game": "gen9ou-2714757683",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 49,
+   "game": "gen9ou-2715836948",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 56,
+   "game": "gen9ou-2717106521",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 56,
+   "game": "gen9ou-2717106521",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 56,
+   "game": "gen9ou-2717106521",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 66,
+   "game": "gen9ou-2716308969",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 67,
+   "game": "gen9ou-2716353074",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 75,
+   "game": "gen9ou-2716630280",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 75,
+   "game": "gen9ou-2716630280",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 89,
+   "game": "gen9ou-2714567206",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 89,
+   "game": "gen9ou-2714567206",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 89,
+   "game": "gen9ou-2714567206",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 95,
+   "game": "gen9ou-2716744126",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 100,
+   "game": "gen9ou-2716706987",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 129,
+   "game": "gen9ou-2715480058",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Roaring Moon"
+  },
+  {
+   "pair": 129,
+   "game": "gen9ou-2715480058",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Roaring Moon"
+  },
+  {
+   "pair": 129,
+   "game": "gen9ou-2715480058",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Roaring Moon"
+  },
+  {
+   "pair": 129,
+   "game": "gen9ou-2715480058",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Roaring Moon"
+  },
+  {
+   "pair": 129,
+   "game": "gen9ou-2715480058",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Roaring Moon"
+  },
+  {
+   "pair": 129,
+   "game": "gen9ou-2715480058",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Roaring Moon"
+  },
+  {
+   "pair": 163,
+   "game": "gen9ou-2713733475",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 183,
+   "game": "gen9ou-2715297762",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 183,
+   "game": "gen9ou-2715297762",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 183,
+   "game": "gen9ou-2715297762",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 187,
+   "game": "gen9ou-2715291074",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 188,
+   "game": "gen9ou-2716522295",
+   "side": "p2",
+   "check": "item",
+   "value": "stickybarb",
+   "species": "Kingambit"
+  },
+  {
+   "pair": 189,
+   "game": "gen9ou-2715206281",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 190,
+   "game": "gen9ou-2714265261",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 199,
+   "game": "gen9ou-2716146408",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 203,
+   "game": "gen9ou-2714723817",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 203,
+   "game": "gen9ou-2714723817",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 203,
+   "game": "gen9ou-2714723817",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 221,
+   "game": "gen9ou-2715162241",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 221,
+   "game": "gen9ou-2715162241",
+   "side": "p1",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 231,
+   "game": "gen9ou-2715186097",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectteal",
+   "species": "Ogerpon"
+  },
+  {
+   "pair": 269,
+   "game": "gen9ou-2714566830",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  },
+  {
+   "pair": 273,
+   "game": "gen9ou-2714509689",
+   "side": "p2",
+   "check": "ability",
+   "value": "embodyaspectwellspring",
+   "species": "Ogerpon-Wellspring"
+  }
+ ],
+ "revealed_share_per_side": {
+  "moves": {
+   "min": 0.041666666666666664,
+   "q25": 0.2916666666666667,
+   "median": 0.4166666666666667,
+   "q75": 0.5,
+   "max": 0.9166666666666666,
+   "mean": 0.412
+  },
+  "items": {
+   "min": 0.0,
+   "q25": 0.16666666666666666,
+   "median": 0.3333333333333333,
+   "q75": 0.5,
+   "max": 1.0,
+   "mean": 0.396
+  },
+  "abilities": {
+   "min": 0.0,
+   "q25": 0.16666666666666666,
+   "median": 0.3333333333333333,
+   "q75": 0.5,
+   "max": 1.0,
+   "mean": 0.372
+  },
+  "tera": {
+   "min": 0,
+   "q25": 0,
+   "median": 1,
+   "q75": 1,
+   "max": 1,
+   "mean": 0.708
+  }
+ },
+ "sides_under_25pct_moves_revealed": 79,
+ "turns": {
+  "min": 2,
+  "q25": 17,
+  "median": 22,
+  "q75": 30,
+  "max": 339,
+  "mean": 26.0,
+  "over_by_turn_3": 3
+ },
+ "ratings": {
+  "both_ge_1500": 119,
+  "lower_side": {
+   "<1400": 0,
+   "1400s": 181,
+   "1500s": 78,
+   "1600s": 37,
+   ">=1700": 4
+  }
+ },
+ "usage_stats": "2026-10/chaos/gen9ou-1500.json",
+ "species_under_1pct": {
+  "Ambipom": [
+   36
+  ],
+  "Amoonguss": [
+   58,
+   75,
+   119,
+   135,
+   148,
+   200,
+   236,
+   278
+  ],
+  "Arcanine-Hisui": [
+   8,
+   109,
+   141,
+   169,
+   189,
+   276
+  ],
+  "Avalugg": [
+   43
+  ],
+  "Azelf": [
+   63,
+   133
+  ],
+  "Basculegion": [
+   66,
+   107,
+   120,
+   147,
+   293
+  ],
+  "Basculegion-F": [
+   230
+  ],
+  "Beartic": [
+   85
+  ],
+  "Bellibolt": [
+   213
+  ],
+  "Blastoise": [
+   81
+  ],
+  "Brambleghast": [
+   85,
+   158
+  ],
+  "Breloom": [
+   114,
+   218
+  ],
+  "Brute Bonnet": [
+   249
+  ],
+  "Chandelure": [
+   170,
+   217,
+   230
+  ],
+  "Charizard": [
+   295
+  ],
+  "Chesnaught": [
+   25,
+   34,
+   161,
+   177,
+   190,
+   194,
+   196
+  ],
+  "Cloyster": [
+   11,
+   17,
+   33,
+   41,
+   57,
+   59,
+   75,
+   81,
+   103,
+   110,
+   117,
+   122,
+   136,
+   141,
+   187,
+   195,
+   205,
+   224,
+   233,
+   243,
+   258,
+   276,
+   289,
+   292
+  ],
+  "Cobalion": [
+   199
+  ],
+  "Comfey": [
+   182,
+   198,
+   233,
+   234,
+   280
+  ],
+  "Conkeldurr": [
+   135,
+   143
+  ],
+  "Crawdaunt": [
+   42,
+   48,
+   170,
+   221,
+   230
+  ],
+  "Cryogonal": [
+   184
+  ],
+  "Decidueye-Hisui": [
+   85
+  ],
+  "Deoxys-Defense": [
+   125,
+   230
+  ],
+  "Dudunsparce-Three-Segment": [
+   0
+  ],
+  "Empoleon": [
+   9,
+   34,
+   53,
+   149,
+   212
+  ],
+  "Enamorus-Therian": [
+   44,
+   126,
+   252
+  ],
+  "Entei": [
+   143,
+   232,
+   266
+  ],
+  "Espeon": [
+   69
+  ],
+  "Exeggutor-Alola": [
+   224
+  ],
+  "Feraligatr": [
+   7
+  ],
+  "Fezandipiti": [
+   29,
+   170
+  ],
+  "Floatzel": [
+   215
+  ],
+  "Florges": [
+   98
+  ],
+  "Gallade": [
+   143,
+   266
+  ],
+  "Galvantula": [
+   237
+  ],
+  "Gardevoir": [
+   80,
+   253
+  ],
+  "Gastrodon": [
+   190
+  ],
+  "Gengar": [
+   133,
+   143
+  ],
+  "Glastrier": [
+   230
+  ],
+  "Golduck": [
+   244
+  ],
+  "Grafaiai": [
+   250
+  ],
+  "Haxorus": [
+   242,
+   261
+  ],
+  "Hippowdon": [
+   162,
+   169,
+   267
+  ],
+  "Houndstone": [
+   28
+  ],
+  "Incineroar": [
+   125,
+   185,
+   237
+  ],
+  "Iron Boulder": [
+   125,
+   141,
+   151,
+   161,
+   180,
+   234,
+   270,
+   286
+  ],
+  "Iron Jugulis": [
+   91
+  ],
+  "Iron Leaves": [
+   65,
+   180
+  ],
+  "Iron Thorns": [
+   68
+  ],
+  "Jirachi": [
+   184
+  ],
+  "Jolteon": [
+   124,
+   144,
+   256
+  ],
+  "Kilowattrel": [
+   85,
+   190
+  ],
+  "Kingdra": [
+   7,
+   32,
+   82,
+   282,
+   297,
+   299
+  ],
+  "Kleavor": [
+   214
+  ],
+  "Klefki": [
+   64,
+   118,
+   191,
+   284
+  ],
+  "Krookodile": [
+   266
+  ],
+  "Lilligant-Hisui": [
+   156,
+   204,
+   235,
+   259,
+   265
+  ],
+  "Lucario": [
+   281
+  ],
+  "Magcargo": [
+   81
+  ],
+  "Magmortar": [
+   192
+  ],
+  "Magnezone": [
+   131,
+   269
+  ],
+  "Mamoswine": [
+   128,
+   169,
+   267,
+   279
+  ],
+  "Meloetta": [
+   279,
+   288
+  ],
+  "Metagross": [
+   25,
+   91,
+   151,
+   175
+  ],
+  "Milotic": [
+   149
+  ],
+  "Mimikyu": [
+   77,
+   268
+  ],
+  "Minior-Green": [
+   81
+  ],
+  "Muk-Alola": [
+   4,
+   283
+  ],
+  "Necrozma": [
+   22
+  ],
+  "Noivern": [
+   8
+  ],
+  "Okidogi": [
+   4,
+   10,
+   36,
+   98,
+   118,
+   156,
+   211,
+   283
+  ],
+  "Overqwil": [
+   2,
+   57,
+   94,
+   147
+  ],
+  "Palossand": [
+   212
+  ],
+  "Pawmot": [
+   28,
+   120,
+   244
+  ],
+  "Persian-Alola": [
+   15
+  ],
+  "Pincurchin": [
+   65,
+   68
+  ],
+  "Polteageist": [
+   81,
+   117,
+   281
+  ],
+  "Polteageist-Antique": [
+   45
+  ],
+  "Porygon2": [
+   172
+  ],
+  "Probopass": [
+   251
+  ],
+  "Quagsire": [
+   169,
+   267,
+   288
+  ],
+  "Rabsca": [
+   120
+  ],
+  "Regidrago": [
+   9
+  ],
+  "Regieleki": [
+   215,
+   250
+  ],
+  "Reuniclus": [
+   39,
+   288
+  ],
+  "Revavroom": [
+   285
+  ],
+  "Rhyperior": [
+   206
+  ],
+  "Rotom-Heat": [
+   23
+  ],
+  "Sandy Shocks": [
+   82,
+   91
+  ],
+  "Scovillain": [
+   50
+  ],
+  "Scream Tail": [
+   72,
+   249
+  ],
+  "Slowbro-Galar": [
+   192
+  ],
+  "Smeargle": [
+   53,
+   272
+  ],
+  "Snorlax": [
+   120,
+   143,
+   147
+  ],
+  "Spidops": [
+   32,
+   269
+  ],
+  "Spiritomb": [
+   28,
+   169,
+   267
+  ],
+  "Suicune": [
+   121,
+   141,
+   143,
+   249
+  ],
+  "Swampert": [
+   236
+  ],
+  "Talonflame": [
+   141,
+   153,
+   160,
+   161,
+   232
+  ],
+  "Tatsugiri": [
+   66,
+   104,
+   107
+  ],
+  "Tauros-Paldea-Aqua": [
+   288
+  ],
+  "Tentacruel": [
+   128,
+   131,
+   244,
+   288
+  ],
+  "Thundurus": [
+   17
+  ],
+  "Thundurus-Therian": [
+   64,
+   274,
+   296
+  ],
+  "Toedscruel": [
+   75
+  ],
+  "Torterra": [
+   81,
+   170
+  ],
+  "Toxicroak": [
+   165,
+   243,
+   282
+  ],
+  "Toxtricity": [
+   3,
+   273
+  ],
+  "Typhlosion-Hisui": [
+   79,
+   265
+  ],
+  "Umbreon": [
+   115
+  ],
+  "Vaporeon": [
+   166
+  ],
+  "Vikavolt": [
+   222
+  ],
+  "Whimsicott": [
+   132,
+   182,
+   198,
+   220,
+   248
+  ],
+  "Wo-Chien": [
+   37,
+   130
+  ],
+  "Yanmega": [
+   285
+  ],
+  "Zapdos-Galar": [
+   69,
+   126
+  ],
+  "Zarude": [
+   62,
+   67,
+   96,
+   98,
+   101,
+   163,
+   176,
+   217,
+   241
+  ],
+  "Zarude-Dada": [
+   88,
+   138
+  ]
+ },
+ "pairs_with_a_species_under_1pct": 178,
+ "compositions_in_more_than_one_pair": [
+  {
+   "species": [
+    "alomomola",
+    "cinderace",
+    "hoopaunbound",
+    "ironvaliant",
+    "landorustherian",
+    "pecharunt"
+   ],
+   "pairs": [
+    0,
+    12,
+    127,
+    201
+   ]
+  },
+  {
+   "species": [
+    "darkrai",
+    "dragonite",
+    "gholdengo",
+    "gliscor",
+    "tinglu",
+    "zamazenta"
+   ],
+   "pairs": [
+    3,
+    69
+   ]
+  },
+  {
+   "species": [
+    "gholdengo",
+    "glimmora",
+    "kingambit",
+    "ogerponwellspring",
+    "roaringmoon",
+    "zamazenta"
+   ],
+   "pairs": [
+    6,
+    83
+   ]
+  },
+  {
+   "species": [
+    "cloyster",
+    "dragonite",
+    "hatterene",
+    "irontreads",
+    "ninetalesalola",
+    "ogerponwellspring"
+   ],
+   "pairs": [
+    11,
+    33,
+    41,
+    75,
+    110,
+    122,
+    224,
+    243,
+    258
+   ]
+  },
+  {
+   "species": [
+    "cresselia",
+    "gholdengo",
+    "glimmora",
+    "ogerponwellspring",
+    "roaringmoon",
+    "zamazenta"
+   ],
+   "pairs": [
+    15,
+    95,
+    222
+   ]
+  },
+  {
+   "species": [
+    "alomomola",
+    "corviknight",
+    "darkrai",
+    "garchomp",
+    "ogerpon",
+    "weezinggalar"
+   ],
+   "pairs": [
+    16,
+    72,
+    77,
+    94,
+    97,
+    179
+   ]
+  },
+  {
+   "species": [
+    "cinderace",
+    "dragonite",
+    "greattusk",
+    "hatterene",
+    "kyurem",
+    "slowkinggalar"
+   ],
+   "pairs": [
+    33,
+    201
+   ]
+  },
+  {
+   "species": [
+    "deoxysspeed",
+    "gholdengo",
+    "ironvaliant",
+    "kingambit",
+    "landorustherian",
+    "samurotthisui"
+   ],
+   "pairs": [
+    38,
+    70,
+    245
+   ]
+  },
+  {
+   "species": [
+    "darkrai",
+    "glimmora",
+    "ironvaliant",
+    "ogerponwellspring",
+    "roaringmoon",
+    "zamazenta"
+   ],
+   "pairs": [
+    41,
+    215
+   ]
+  },
+  {
+   "species": [
+    "dragonite",
+    "gholdengo",
+    "pecharunt",
+    "samurotthisui",
+    "tinglu",
+    "walkingwake"
+   ],
+   "pairs": [
+    47,
+    108,
+    173
+   ]
+  },
+  {
+   "species": [
+    "ironvaliant",
+    "kyurem",
+    "landorustherian",
+    "roaringmoon",
+    "scizor",
+    "tinglu"
+   ],
+   "pairs": [
+    51,
+    290
+   ]
+  },
+  {
+   "species": [
+    "cinderace",
+    "corviknight",
+    "dondozo",
+    "kyurem",
+    "slowkinggalar",
+    "tinglu"
+   ],
+   "pairs": [
+    52,
+    145
+   ]
+  },
+  {
+   "species": [
+    "gholdengo",
+    "ironmoth",
+    "kingambit",
+    "landorustherian",
+    "roaringmoon",
+    "samurotthisui"
+   ],
+   "pairs": [
+    53,
+    245
+   ]
+  },
+  {
+   "species": [
+    "cresselia",
+    "glimmora",
+    "kingambit",
+    "ogerponwellspring",
+    "ragingbolt",
+    "zamazenta"
+   ],
+   "pairs": [
+    56,
+    154,
+    195,
+    248,
+    279
+   ]
+  },
+  {
+   "species": [
+    "barraskewda",
+    "irontreads",
+    "kingambit",
+    "overqwil",
+    "pelipper",
+    "ragingbolt"
+   ],
+   "pairs": [
+    57,
+    147
+   ]
+  },
+  {
+   "species": [
+    "basculegion",
+    "kingambit",
+    "pelipper",
+    "ragingbolt",
+    "tatsugiri",
+    "tornadustherian"
+   ],
+   "pairs": [
+    66,
+    107
+   ]
+  },
+  {
+   "species": [
+    "ironcrown",
+    "irontreads",
+    "ironvaliant",
+    "kingambit",
+    "kommoo",
+    "kyurem"
+   ],
+   "pairs": [
+    68,
+    78,
+    119
+   ]
+  },
+  {
+   "species": [
+    "greattusk",
+    "hatterene",
+    "ninetales",
+    "ragingbolt",
+    "roaringmoon",
+    "walkingwake"
+   ],
+   "pairs": [
+    86,
+    123,
+    211,
+    225
+   ]
+  },
+  {
+   "species": [
+    "dragapult",
+    "garchomp",
+    "gholdengo",
+    "moltres",
+    "primarina",
+    "zarudedada"
+   ],
+   "pairs": [
+    88,
+    138
+   ]
+  },
+  {
+   "species": [
+    "alomomola",
+    "irontreads",
+    "lokix",
+    "tornadustherian",
+    "weezinggalar",
+    "zamazenta"
+   ],
+   "pairs": [
+    89,
+    92,
+    96,
+    203,
+    260
+   ]
+  },
+  {
+   "species": [
+    "hatterene",
+    "kingambit",
+    "landorustherian",
+    "mausholdfour",
+    "ogerpon",
+    "volcanion"
+   ],
+   "pairs": [
+    100,
+    148
+   ]
+  },
+  {
+   "species": [
+    "dragonite",
+    "irontreads",
+    "kyurem",
+    "slowkinggalar",
+    "zamazenta",
+    "zarude"
+   ],
+   "pairs": [
+    101,
+    217
+   ]
+  },
+  {
+   "species": [
+    "clefable",
+    "clodsire",
+    "corviknight",
+    "dondozo",
+    "gliscor",
+    "toxapex"
+   ],
+   "pairs": [
+    112,
+    129,
+    150,
+    188,
+    268
+   ]
+  },
+  {
+   "species": [
+    "ceruledge",
+    "darkrai",
+    "gholdengo",
+    "greattusk",
+    "ragingbolt",
+    "ribombee"
+   ],
+   "pairs": [
+    113,
+    134,
+    139
+   ]
+  },
+  {
+   "species": [
+    "cinderace",
+    "greattusk",
+    "kingambit",
+    "kyurem",
+    "slowkinggalar",
+    "zapdos"
+   ],
+   "pairs": [
+    115,
+    150,
+    262
+   ]
+  },
+  {
+   "species": [
+    "amoonguss",
+    "blissey",
+    "corviknight",
+    "dondozo",
+    "gliscor",
+    "toxapex"
+   ],
+   "pairs": [
+    119,
+    278
+   ]
+  },
+  {
+   "species": [
+    "greattusk",
+    "hydrapple",
+    "jolteon",
+    "kingambit",
+    "moltres",
+    "slowkinggalar"
+   ],
+   "pairs": [
+    124,
+    256
+   ]
+  },
+  {
+   "species": [
+    "cloyster",
+    "gholdengo",
+    "gliscor",
+    "maushold",
+    "ninetalesalola",
+    "roaringmoon"
+   ],
+   "pairs": [
+    136,
+    195
+   ]
+  },
+  {
+   "species": [
+    "dondozo",
+    "glimmora",
+    "grimmsnarl",
+    "ninetalesalola",
+    "primarina",
+    "zapdos"
+   ],
+   "pairs": [
+    144,
+    162
+   ]
+  },
+  {
+   "species": [
+    "clodsire",
+    "dragapult",
+    "excadrill",
+    "ironvaliant",
+    "landorustherian",
+    "tyranitar"
+   ],
+   "pairs": [
+    159,
+    254
+   ]
+  },
+  {
+   "species": [
+    "ceruledge",
+    "cresselia",
+    "greattusk",
+    "ninetales",
+    "walkingwake",
+    "zarude"
+   ],
+   "pairs": [
+    163,
+    176
+   ]
+  },
+  {
+   "species": [
+    "comfey",
+    "greattusk",
+    "ironmoth",
+    "ninetales",
+    "walkingwake",
+    "whimsicott"
+   ],
+   "pairs": [
+    182,
+    198
+   ]
+  },
+  {
+   "species": [
+    "klefki",
+    "latias",
+    "mausholdfour",
+    "ninetalesalola",
+    "ogerponwellspring",
+    "roaringmoon"
+   ],
+   "pairs": [
+    191,
+    284
+   ]
+  },
+  {
+   "species": [
+    "dragapult",
+    "glimmora",
+    "ironhands",
+    "kingambit",
+    "landorustherian",
+    "primarina"
+   ],
+   "pairs": [
+    197,
+    293
+   ]
+  }
+ ]
+}

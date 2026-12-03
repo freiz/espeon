@@ -1,0 +1,59 @@
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Psychic Noise  
+- Sludge Bomb  
+- Chilly Reception  
+- Future Sight  
+
+Kyurem @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 56 HP / 100 Atk / 32 Def / 128 SpD / 192 Spe  
+Jolly Nature  
+- Freeze-Dry  
+- Shadow Ball  
+- Substitute  
+- Dragon Dance  
+
+Zarude @ Covert Cloak  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 32 HP / 252 Atk / 4 Def / 16 SpD / 204 Spe  
+Jolly Nature  
+- Knock Off  
+- Power Whip  
+- Jungle Healing  
+- Trailblaze  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 248 HP / 88 Def / 172 Spe  
+Jolly Nature  
+- Body Press  
+- Iron Defense  
+- Crunch  
+- Close Combat  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Ice Spinner  
+- Stealth Rock  
+- Earth Power  
+
+Dragonite @ Silk Scarf  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Scale Shot  
+- Iron Head  
+- Outrage

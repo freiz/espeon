@@ -1,0 +1,59 @@
+Kingambit @ Choice Scarf  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head  
+- Brick Break  
+
+Kommo-o @ Leftovers  
+Ability: Soundproof  
+Tera Type: Steel  
+EVs: 244 HP / 16 Atk / 248 Spe  
+Jolly Nature  
+- Clangorous Soul  
+- Substitute  
+- Earthquake  
+- Drain Punch  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Calm Mind  
+- Moonblast  
+- Shadow Ball  
+- Focus Blast  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Icicle Spear  
+- Earth Power  
+- Freeze-Dry  
+- Draco Meteor  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Endeavor  
+- Rapid Spin  
+- Earthquake  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 80 HP / 172 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Focus Blast  
+- Psychic Noise  
+- Tachyon Cutter

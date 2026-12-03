@@ -1,0 +1,59 @@
+Deoxys-Speed @ Focus Sash  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Reflect  
+- Teleport  
+- Taunt  
+- Knock Off  
+
+Iron Hands @ Quick Claw  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 172 HP / 252 SpD / 84 Spe  
+Careful Nature  
+- Ice Punch  
+- Drain Punch  
+- Rock Tomb  
+- Thunder Punch  
+
+Enamorus-Therian @ Heavy-Duty Boots  
+Ability: Overcoat  
+Tera Type: Steel  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Calm Mind  
+- Moonblast  
+- Earth Power  
+- Draining Kiss  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Supercell Slam  
+- Earthquake  
+- Body Press  
+- Rapid Spin  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Substitute  
+- Sludge Wave  
+- Fiery Dance  
+- Energy Ball  
+
+Ceruledge @ Air Balloon  
+Ability: Weak Armor  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Bitter Blade  
+- Poltergeist  
+- Close Combat

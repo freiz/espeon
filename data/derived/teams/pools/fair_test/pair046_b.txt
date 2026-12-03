@@ -1,0 +1,59 @@
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Icicle Crash  
+- Ice Shard  
+- Low Kick  
+- Brick Break  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Volt Switch  
+- Draco Meteor  
+- Thunderbolt  
+- Dragon Pulse  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Clear Body  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Hex  
+- U-turn  
+- Will-O-Wisp  
+- Draco Meteor  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 136 Def / 124 SpD  
+Impish Nature  
+- Body Press  
+- U-turn  
+- Roost  
+- Iron Defense  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Earthquake  
+- Protect  
+- Toxic  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Haze  
+- Toxic  
+- Sludge Bomb  
+- Recover

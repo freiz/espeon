@@ -1,0 +1,59 @@
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Ghost  
+EVs: 192 HP / 252 SpA / 64 Spe  
+Modest Nature  
+- Substitute  
+- Calm Mind  
+- Stored Power  
+- Thunderbolt  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Power Gem  
+- Sludge Wave  
+- Mortal Spin  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 248 HP / 196 Def / 64 Spe  
+Bold Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Dazzling Gleam  
+- Trick  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 104 HP / 248 Def / 156 Spe  
+Jolly Nature  
+- Body Press  
+- Reflect  
+- Light Screen  
+- Crunch  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Power Whip  
+- Stomping Tantrum  
+- Swords Dance  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 220 Atk / 36 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Knock Off  
+- Acrobatics  
+- Brick Break

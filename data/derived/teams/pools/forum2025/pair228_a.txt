@@ -1,0 +1,60 @@
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Thunderbolt  
+- Trick  
+
+Samurott-Hisui (F) @ Black Glasses  
+Ability: Sharpness  
+Tera Type: Dark  
+EVs: 252 Atk / 40 SpD / 216 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Swords Dance  
+- Sucker Punch  
+- Aqua Cutter  
+
+Ogerpon (F) @ Chesto Berry  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 240 HP / 88 Atk / 180 Spe  
+Adamant Nature  
+- Ivy Cudgel  
+- Rest  
+- Spikes  
+- Encore  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- U-turn  
+- Roar  
+- Roost  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Water  
+EVs: 84 Atk / 232 SpD / 192 Spe  
+Careful Nature  
+- Earthquake  
+- Heavy Slam  
+- Stealth Rock  
+- Rapid Spin  
+
+Dragapult (F) @ Eject Pack  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Hex  
+- Will-O-Wisp  
+- Thief

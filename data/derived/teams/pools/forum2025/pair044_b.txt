@@ -1,0 +1,61 @@
+Meowstic @ Light Clay  
+Ability: Prankster  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Reflect  
+- Light Screen  
+- Thunder Wave  
+- Substitute  
+
+Zoroark-Hisui @ Focus Sash  
+Ability: Illusion  
+Tera Type: Fighting  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Focus Blast  
+- Nasty Plot  
+- Hyper Voice  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Court Change  
+- High Jump Kick  
+- Fire Punch  
+
+Dragonite @ Clear Amulet  
+Ability: Multiscale  
+Tera Type: Stellar  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Outrage  
+- Roost  
+- Brick Break  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Nuzzle  
+- Calm Mind  
+- Draining Kiss  
+- Stored Power  
+
+Kingambit @ Expert Belt  
+Ability: Supreme Overlord  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Iron Head  
+- Low Kick

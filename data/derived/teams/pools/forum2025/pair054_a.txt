@@ -1,0 +1,62 @@
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Soft-Boiled  
+- Calm Mind  
+- Stealth Rock  
+- Shadow Ball  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Avalanche  
+- Rest  
+- Sleep Talk  
+- Curse  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Steel  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Protect  
+- Knock Off  
+- Spikes  
+- Toxic  
+
+Corviknight @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 60 HP / 252 Def / 196 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Roost  
+- Iron Defense  
+- Body Press  
+- Defog  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 12 HP / 252 Def / 244 SpD  
+Bold Nature  
+- Wish  
+- Protect  
+- Scald  
+- Flip Turn  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Pain Split  
+- Defog  
+- Will-O-Wisp  
+- Sludge Bomb

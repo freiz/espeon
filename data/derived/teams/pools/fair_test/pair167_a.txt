@@ -1,0 +1,59 @@
+Tyranitar @ Covert Cloak  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 200 HP / 180 Atk / 128 Spe  
+Jolly Nature  
+- Stone Edge  
+- Stealth Rock  
+- Thunder Wave  
+- Roar  
+
+Excadrill @ Air Balloon  
+Ability: Sand Rush  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Earthquake  
+- Rapid Spin  
+- Stealth Rock  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Heavy Slam  
+- Crunch  
+- Iron Defense  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Future Sight  
+- Flamethrower  
+- Psyshock  
+
+Hydrapple @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Quiet Nature  
+- Earth Power  
+- Draco Meteor  
+- Nasty Plot  
+- Fickle Beam  
+
+Heatran @ Air Balloon  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Flash Cannon  
+- Taunt  
+- Earth Power  
+- Magma Storm

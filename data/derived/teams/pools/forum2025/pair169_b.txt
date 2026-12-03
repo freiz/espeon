@@ -1,0 +1,60 @@
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Flip Turn  
+- Hydro Steam  
+- Flamethrower  
+- Dragon Pulse  
+
+Araquanid @ Custap Berry  
+Ability: Water Bubble  
+Tera Type: Steel  
+EVs: 252 HP / 252 Atk  
+Brave Nature  
+- Sticky Web  
+- Liquidation  
+- Leech Life  
+- Endeavor  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Meteor Beam  
+- Mortal Spin  
+- Sludge Wave  
+- Earth Power  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Clear Body  
+Tera Type: Fairy  
+EVs: 24 HP / 248 Atk / 236 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- U-turn  
+- Thunder Wave  
+- Dragon Darts  
+
+Torkoal @ Heavy-Duty Boots  
+Ability: Drought  
+Tera Type: Grass  
+EVs: 252 HP / 128 SpA / 128 SpD  
+Quiet Nature  
+IVs: 0 Spe  
+- Stealth Rock  
+- Weather Ball  
+- Clear Smog  
+- Rapid Spin  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Temper Flare  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner

@@ -1,0 +1,59 @@
+Glimmora @ Life Orb  
+Ability: Toxic Debris  
+Tera Type: Rock  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Rock Polish  
+- Power Gem  
+- Meteor Beam  
+
+Dragonite @ Leftovers  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rock Slide  
+- Encore  
+- Fire Punch  
+- Dragon Dance  
+
+Hatterene @ Assault Vest  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Quiet Nature  
+- Psychic Noise  
+- Nuzzle  
+- Draining Kiss  
+- Stored Power  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Light Screen  
+- Reflect  
+- Crunch  
+- Heavy Slam  
+
+Ceruledge @ Life Orb  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Hardy Nature  
+- Shadow Sneak  
+- Poltergeist  
+- Taunt  
+- Close Combat  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Acrobatics  
+- Knock Off  
+- Roost

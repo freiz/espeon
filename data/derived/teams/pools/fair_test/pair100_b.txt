@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Hurricane  
+- Surf  
+- U-turn  
+- Ice Beam  
+
+Barraskewda @ Life Orb  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Liquidation  
+- Poison Jab  
+- Close Combat  
+- Flip Turn  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 240 HP / 52 Def / 24 SpD / 192 Spe  
+Jolly Nature  
+- Knock Off  
+- Stealth Rock  
+- Ice Spinner  
+- Rapid Spin  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Weather Ball  
+- Thunder  
+- Draco Meteor  
+- Solar Beam  
+
+Tornadus-Therian @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fighting  
+EVs: 176 HP / 92 SpD / 240 Spe  
+Timid Nature  
+- Nasty Plot  
+- Weather Ball  
+- Hurricane  
+- Bleakwind Storm  
+
+Iron Valiant @ Life Orb  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 88 Atk / 168 SpA / 252 Spe  
+Naive Nature  
+- Vacuum Wave  
+- Close Combat  
+- Energy Ball  
+- Ice Punch

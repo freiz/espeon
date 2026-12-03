@@ -1,0 +1,59 @@
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Steel  
+EVs: 248 HP / 124 Atk / 68 Def / 68 SpD  
+Adamant Nature  
+- Ruination  
+- Whirlwind  
+- Stealth Rock  
+- Earthquake  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 244 HP / 168 Atk / 96 Spe  
+Jolly Nature  
+- Swords Dance  
+- Protect  
+- Knock Off  
+- Toxic  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 204 Def / 52 SpA  
+Modest Nature  
+- Shadow Ball  
+- Strength Sap  
+- Calm Mind  
+- Matcha Gotcha  
+
+Keldeo @ Heavy-Duty Boots  
+Ability: Justified  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Surf  
+- Flip Turn  
+- Aura Sphere  
+- Vacuum Wave  
+
+Tinkaton @ Air Balloon  
+Ability: Mold Breaker  
+Tera Type: Water  
+EVs: 248 HP / 28 Def / 232 Spe  
+Jolly Nature  
+- Thunder Wave  
+- Stealth Rock  
+- Encore  
+- Gigaton Hammer  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 196 HP / 204 Atk / 108 Spe  
+Adamant Nature  
+- Dragon Tail  
+- Dragon Dance  
+- Ice Spinner  
+- Extreme Speed

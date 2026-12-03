@@ -1,0 +1,106 @@
+{
+ "pool": "data/derived/teams/pools/fair_test",
+ "meta_sha256": "01168e7fb0e147951575b1fd7531ab85479ce8793424b0ae4cd794400c3ee893",
+ "stats_file": "external/foul-play/fp/data/smogon_stats_cache/gen9ou-0.json",
+ "stats_sha256": "b077ff170ed3799ab2a744efab82ffd0a670c2866f810ae916d75b7d51b904dd",
+ "pairs": [],
+ "reason": "a species absent from Foul Play's frozen 2026-10 statistics (registry 2026-11-14 morning, #68)",
+ "missing": {},
+ "formes_by_base": {
+  "dudunsparcethreesegment": [
+   0
+  ],
+  "keldeoresolute": [
+   5,
+   37,
+   73,
+   137,
+   162,
+   167,
+   204
+  ],
+  "mausholdfour": [
+   100,
+   105,
+   118,
+   148,
+   159,
+   191,
+   233,
+   284
+  ],
+  "miniorgreen": [
+   81
+  ],
+  "polteageistantique": [
+   45
+  ],
+  "sinistchamasterpiece": [
+   78,
+   222,
+   228,
+   237
+  ],
+  "zarudedada": [
+   88,
+   138
+  ]
+ },
+ "also_absent_from_full_sets": {
+  "ambipom": [
+   36
+  ],
+  "chandelure": [
+   170,
+   217,
+   230
+  ],
+  "cryogonal": [
+   184
+  ],
+  "dudunsparcethreesegment": [
+   0
+  ],
+  "florges": [
+   98
+  ],
+  "gastrodon": [
+   190
+  ],
+  "grafaiai": [
+   250
+  ],
+  "klefki": [
+   64,
+   118,
+   191,
+   284
+  ],
+  "magcargo": [
+   81
+  ],
+  "magmortar": [
+   192
+  ],
+  "noivern": [
+   8
+  ],
+  "persianalola": [
+   15
+  ],
+  "smeargle": [
+   53,
+   272
+  ],
+  "spiritomb": [
+   28,
+   169,
+   267
+  ],
+  "tatsugiri": [
+   66,
+   104,
+   107
+  ]
+ }
+}

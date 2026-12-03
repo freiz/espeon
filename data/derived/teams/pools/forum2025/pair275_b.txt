@@ -1,0 +1,62 @@
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 84 HP / 172 SpA / 252 Spe  
+Timid Nature  
+IVs: 20 Atk  
+- Stored Power  
+- Focus Blast  
+- Iron Defense  
+- Calm Mind  
+
+Iron Hands @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 248 HP / 12 Atk / 52 Def / 112 SpD / 84 Spe  
+Adamant Nature  
+- Thunder Punch  
+- Drain Punch  
+- Ice Punch  
+- Swords Dance  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Shiny: Yes  
+Tera Type: Poison  
+EVs: 252 HP / 2 Atk / 176 Def / 80 SpD  
+Careful Nature  
+- Spirit Break  
+- Reflect  
+- Light Screen  
+- Parting Shot  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Bulk Up  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Scale Shot  
+- Fire Punch  
+- Dragon Dance  
+- Encore  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Meteor Beam  
+- Power Gem  
+- Earth Power  
+- Dazzling Gleam

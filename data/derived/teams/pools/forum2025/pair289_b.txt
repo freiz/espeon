@@ -1,0 +1,61 @@
+Bronzong @ Leftovers  
+Ability: Levitate  
+Tera Type: Ghost  
+EVs: 252 HP / 240 SpD / 16 Spe  
+Sassy Nature  
+- Stealth Rock  
+- Psychic Noise  
+- Iron Head  
+- Earthquake  
+
+Clodsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Spikes  
+- Earthquake  
+- Toxic  
+- Recover  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 164 HP / 252 SpA / 92 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Recover  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 216 Def / 40 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Malignant Chain  
+- Recover  
+- Parting Shot  
+- Foul Play  
+
+Chesnaught @ Rocky Helmet  
+Ability: Bulletproof  
+Tera Type: Fire  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Iron Defense  
+- Body Press  
+- Knock Off  
+- Synthesis  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Triple Axel  
+- Knock Off  
+- Ice Shard

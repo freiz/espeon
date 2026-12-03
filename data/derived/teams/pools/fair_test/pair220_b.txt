@@ -1,0 +1,59 @@
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Moonlight  
+- Lunar Dance  
+- Calm Mind  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rapid Spin  
+- Ice Spinner  
+- Stealth Rock  
+
+Whimsicott @ Leftovers  
+Ability: Prankster  
+Tera Type: Ghost  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Moonblast  
+- Protect  
+- Energy Ball  
+- Giga Drain  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Bulk Up  
+- Roar  
+
+Slowking-Galar @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Chilly Reception  
+- Flamethrower  
+- Sludge Bomb  
+- Toxic  
+
+Dragapult @ Life Orb  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dragon Darts  
+- Sucker Punch  
+- U-turn  
+- Will-O-Wisp

@@ -1,0 +1,59 @@
+Samurott-Hisui @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Razor Shell  
+- Ceaseless Edge  
+- Aqua Cutter  
+- Knock Off  
+
+Dragapult @ Focus Sash  
+Ability: Infiltrator  
+Tera Type: Fairy  
+EVs: 16 Atk / 240 SpA / 252 Spe  
+Naive Nature  
+- Shadow Ball  
+- Phantom Force  
+- Thunder Wave  
+- Draco Meteor  
+
+Gholdengo @ Loaded Dice  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Trick  
+- Recover  
+- Shadow Ball  
+- Make It Rain  
+
+Dragonite @ Choice Band  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 248 HP / 184 Atk / 52 Def / 24 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Scale Shot  
+- Dragon Claw  
+- Earthquake  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Headlong Rush  
+- Ice Spinner  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 252 Spe  
+Rash Nature  
+- Calm Mind  
+- Moonblast  
+- Vacuum Wave  
+- Close Combat

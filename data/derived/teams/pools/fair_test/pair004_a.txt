@@ -1,0 +1,59 @@
+Hawlucha @ Rocky Helmet  
+Ability: Mold Breaker  
+Tera Type: Electric  
+EVs: 244 HP / 252 Atk / 12 Spe  
+Adamant Nature  
+- Brave Bird  
+- Roost  
+- Defog  
+- Encore  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Poison  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+- Stealth Rock  
+- Thunder Wave  
+- Calm Mind  
+- Soft-Boiled  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Heavy Slam  
+- Earthquake  
+- Stone Edge  
+- Whirlwind  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 244 HP / 12 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Body Slam  
+- Wish  
+- Protect  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 8 SpA / 252 SpD  
+Calm Nature  
+- Scorching Sands  
+- Roost  
+- Flamethrower  
+- U-turn  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Knock Off  
+- Moonlight  
+- Moonblast  
+- Trick

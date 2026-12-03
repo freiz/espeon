@@ -1,0 +1,59 @@
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Meteor Beam  
+- Stealth Rock  
+- Power Gem  
+- Mortal Spin  
+
+Araquanid @ Red Card  
+Ability: Water Bubble  
+Tera Type: Ghost  
+EVs: 200 HP / 72 Def / 192 SpA / 12 SpD / 32 Spe  
+Calm Nature  
+- Liquidation  
+- Endeavor  
+- Surf  
+- Leech Life  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Stealth Rock  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Tachyon Cutter  
+- Psychic Noise  
+- Focus Blast  
+- Agility  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Poltergeist  
+- Shadow Sneak  
+- Swords Dance  
+- Bitter Blade  
+
+Hydreigon @ Life Orb  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Nasty Plot  
+- Earth Power  
+- Hydro Pump

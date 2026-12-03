@@ -1,0 +1,59 @@
+Slither Wing @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 252 HP / 28 Atk / 220 Def / 8 Spe  
+Impish Nature  
+- Will-O-Wisp  
+- First Impression  
+- Close Combat  
+- U-turn  
+
+Slowking-Galar @ Choice Specs  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 216 HP / 44 Def / 152 SpA / 96 SpD  
+Modest Nature  
+- Sludge Bomb  
+- Psyshock  
+- Sludge Wave  
+- Fire Blast  
+
+Iron Treads @ Focus Sash  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Rapid Spin  
+- Steel Beam  
+
+Primarina @ Life Orb  
+Ability: Torrent  
+Tera Type: Steel  
+EVs: 252 HP / 208 SpA / 48 SpD  
+Modest Nature  
+- Flip Turn  
+- Psychic Noise  
+- Calm Mind  
+- Surf  
+
+Zarude @ Heavy-Duty Boots  
+Ability: Leaf Guard  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bulk Up  
+- Knock Off  
+- Swords Dance  
+- Synthesis  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Scorching Sands  
+- U-turn  
+- Flamethrower  
+- Roar

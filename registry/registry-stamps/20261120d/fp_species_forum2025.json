@@ -1,0 +1,169 @@
+{
+ "pool": "data/derived/teams/pools/forum2025",
+ "meta_sha256": "210310342d9d000ba9b71fbd4ba9b18dd33ce488e0e0f0485de0347932658e7e",
+ "stats_file": "external/foul-play/fp/data/smogon_stats_cache/gen9ou-0.json",
+ "stats_sha256": "b077ff170ed3799ab2a744efab82ffd0a670c2866f810ae916d75b7d51b904dd",
+ "pairs": [
+  36,
+  53,
+  185,
+  197
+ ],
+ "reason": "a species absent from Foul Play's frozen 2026-10 statistics (registry 2026-11-14 morning, #68)",
+ "missing": {
+  "cranidos": [
+   36,
+   53
+  ],
+  "girafarig": [
+   36,
+   53
+  ],
+  "raboot": [
+   185,
+   197
+  ],
+  "spoink": [
+   36,
+   53
+  ]
+ },
+ "formes_by_base": {
+  "greninjabond": [
+   249,
+   263
+  ],
+  "keldeoresolute": [
+   393,
+   414
+  ],
+  "mausholdfour": [
+   89,
+   185
+  ],
+  "polteageistantique": [
+   368,
+   370
+  ],
+  "sinistchamasterpiece": [
+   99,
+   177,
+   211,
+   350
+  ]
+ },
+ "also_absent_from_full_sets": {
+  "appletun": [
+   99,
+   186
+  ],
+  "bruxish": [
+   325,
+   345
+  ],
+  "clawitzer": [
+   330,
+   393
+  ],
+  "cranidos": [
+   36,
+   53
+  ],
+  "exeggcute": [
+   159,
+   394
+  ],
+  "farigiraf": [
+   257,
+   408
+  ],
+  "forretress": [
+   159,
+   198,
+   243,
+   394
+  ],
+  "girafarig": [
+   36,
+   53
+  ],
+  "haunter": [
+   36,
+   53
+  ],
+  "hitmonchan": [
+   1,
+   272
+  ],
+  "honchkrow": [
+   174,
+   241
+  ],
+  "hoopa": [
+   15,
+   57,
+   159,
+   394
+  ],
+  "hypno": [
+   66,
+   323
+  ],
+  "lilligant": [
+   262,
+   398
+  ],
+  "magmar": [
+   126,
+   168
+  ],
+  "magmortar": [
+   72,
+   242
+  ],
+  "mew": [
+   11,
+   150
+  ],
+  "misdreavus": [
+   36,
+   53
+  ],
+  "oinkologne": [
+   33,
+   83
+  ],
+  "perrserker": [
+   54,
+   396
+  ],
+  "raboot": [
+   185,
+   197
+  ],
+  "regigigas": [
+   17,
+   64
+  ],
+  "smeargle": [
+   212,
+   280
+  ],
+  "spoink": [
+   36,
+   53
+  ],
+  "staraptor": [
+   59,
+   125
+  ],
+  "swalot": [
+   46,
+   103
+  ],
+  "uxie": [
+   249,
+   263
+  ]
+ }
+}

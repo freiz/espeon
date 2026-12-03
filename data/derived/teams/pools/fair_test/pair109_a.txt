@@ -1,0 +1,59 @@
+Mandibuzz @ Heavy-Duty Boots  
+Ability: Overcoat  
+Tera Type: Ghost  
+EVs: 248 HP / 244 Def / 16 Spe  
+Impish Nature  
+- Iron Defense  
+- Foul Play  
+- U-turn  
+- Roost  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Make It Rain  
+- Trick  
+- Focus Blast  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 244 Def / 12 Spe  
+Impish Nature  
+- Infestation  
+- Toxic Spikes  
+- Poison Jab  
+- Recover  
+
+Ogerpon @ Scope Lens  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Encore  
+- Ivy Cudgel  
+- Knock Off  
+- U-turn  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Stealth Rock  
+- Earthquake  
+- Whirlwind  
+- Spikes  
+
+Latios @ Choice Scarf  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Trick  
+- Dragon Pulse  
+- Thunderbolt

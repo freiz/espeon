@@ -1,0 +1,59 @@
+Excadrill @ Air Balloon  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Rock Slide  
+- Earthquake  
+- Swords Dance  
+
+Tyranitar @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Stealth Rock  
+- Knock Off  
+- Ice Punch  
+- Low Kick  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Poison  
+EVs: 168 Atk / 88 SpA / 252 Spe  
+Naive Nature  
+- Dragon Dance  
+- Icicle Spear  
+- Freeze-Dry  
+- Scale Shot  
+
+Ogerpon-Cornerstone @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 12 HP / 244 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Knock Off  
+- Power Whip  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 4 HP / 64 SpA / 252 SpD / 188 Spe  
+Timid Nature  
+- Sludge Wave  
+- Fire Blast  
+- Dazzling Gleam  
+- Fiery Dance  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Fire  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Healing Wish  
+- Dazzling Gleam  
+- Calm Mind  
+- Psychic Noise

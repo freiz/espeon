@@ -1,0 +1,59 @@
+Tyranitar @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 248 HP / 20 Def / 240 SpD  
+Sassy Nature  
+- Stealth Rock  
+- Ice Beam  
+- Taunt  
+- Stone Edge  
+
+Excadrill @ Life Orb  
+Ability: Sand Rush  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Swords Dance  
+- Rapid Spin  
+- Iron Head  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance  
+- Low Kick  
+
+Garchomp @ Loaded Dice  
+Ability: Rough Skin  
+Tera Type: Steel  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Rash Nature  
+- Fire Fang  
+- Rock Slide  
+- Spikes  
+- Earthquake  
+
+Pecharunt @ Air Balloon  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 248 HP / 232 Def / 28 Spe  
+Bold Nature  
+- Malignant Chain  
+- Parting Shot  
+- Hex  
+- Recover  
+
+Rotom-Wash @ Light Clay  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 HP / 212 SpD / 44 Spe  
+Calm Nature  
+- Hydro Pump  
+- Will-O-Wisp  
+- Volt Switch  
+- Pain Split

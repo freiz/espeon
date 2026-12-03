@@ -1,0 +1,62 @@
+Regigigas @ Life Orb  
+Ability: Slow Start  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk  
+Adamant Nature  
+- Body Slam  
+- Drain Punch  
+- Knock Off  
+- Rock Slide  
+
+Weezing-Galar @ Sitrus Berry  
+Ability: Neutralizing Gas  
+Tera Type: Flying  
+EVs: 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Protect  
+- Haze  
+- Endure  
+- Dazzling Gleam  
+
+Slaking @ Life Orb  
+Ability: Truant  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk  
+Adamant Nature  
+- Body Slam  
+- Knock Off  
+- Drain Punch  
+- Rock Slide  
+
+Armarouge @ Weakness Policy  
+Ability: Weak Armor  
+Tera Type: Fire  
+EVs: 156 HP / 252 SpA / 100 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Heat Wave  
+- Energy Ball  
+- Expanding Force  
+- Endure  
+
+Indeedee (M) @ Sitrus Berry  
+Ability: Psychic Surge  
+Tera Type: Psychic  
+EVs: 252 HP / 252 SpA  
+Modest Nature  
+IVs: 0 Atk  
+- Skill Swap  
+- Expanding Force  
+- Draining Kiss  
+- Endure  
+
+Mienshao @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Fighting  
+EVs: 252 Atk / 252 Spe  
+Adamant Nature  
+- U-turn  
+- Fake Out  
+- Brick Break  
+- Knock Off

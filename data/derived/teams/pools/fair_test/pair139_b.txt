@@ -1,0 +1,59 @@
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Ground  
+EVs: 248 HP / 248 SpD / 12 Spe  
+Calm Nature  
+- Air Slash  
+- Roost  
+- Flamethrower  
+- U-turn  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Thunderbolt  
+- Trick  
+- Dazzling Gleam  
+
+Primarina @ Leftovers  
+Ability: Liquid Voice  
+Tera Type: Water  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Surf  
+- Energy Ball  
+- Whirlpool  
+- Moonblast  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+- Close Combat  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Stealth Rock  
+- Earthquake  
+- U-turn  
+- Stone Edge  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 36 HP / 220 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Acrobatics  
+- Knock Off  
+- Dragon Dance

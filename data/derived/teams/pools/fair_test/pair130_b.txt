@@ -1,0 +1,59 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Protect  
+- Spikes  
+- Toxic  
+- Knock Off  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 4 HP / 252 Atk / 252 SpA  
+Rash Nature  
+- Encore  
+- Earthquake  
+- Dragon Dance  
+- Extreme Speed  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 12 HP / 244 Def / 252 SpD  
+Relaxed Nature  
+- Wish  
+- Flip Turn  
+- Scald  
+- Protect  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- U-turn  
+- Hex  
+- Surf  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Heavy Slam  
+- Close Combat  
+- Stone Edge  
+- Iron Defense  
+
+Gholdengo @ Covert Cloak  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Impish Nature  
+- Shadow Ball  
+- Make It Rain  
+- Nasty Plot  
+- Focus Blast

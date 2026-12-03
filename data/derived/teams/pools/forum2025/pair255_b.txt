@@ -1,0 +1,61 @@
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Thunderbolt  
+- Psyshock  
+- Vacuum Wave  
+
+Latias @ Weakness Policy  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 252 HP / 176 Def / 4 SpD / 76 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Stored Power  
+- Draining Kiss  
+- Calm Mind  
+- Agility  
+
+Kingambit (M) @ Leftovers  
+Ability: Defiant  
+Tera Type: Flying  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Iron Head  
+- Sucker Punch  
+- Swords Dance  
+
+Cinderace (F) @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Ghost  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Will-O-Wisp  
+- Court Change  
+- U-turn  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Knock Off  
+- Encore  
+- U-turn  
+
+Landorus-Therian (M) @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Stone Edge  
+- Taunt  
+- U-turn

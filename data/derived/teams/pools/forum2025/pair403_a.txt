@@ -1,0 +1,62 @@
+Gengar @ Choice Specs  
+Ability: Cursed Body  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Psychic  
+- Sludge Wave  
+- Dazzling Gleam  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Fairy  
+EVs: 248 HP / 244 SpD / 16 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Hurricane  
+- Roost  
+- Thunder Wave  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Trick  
+- Dark Pulse  
+- Ice Beam  
+- Sludge Bomb  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 168 HP / 4 Atk / 84 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rapid Spin  
+- Knock Off  
+- Stealth Rock  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Swords Dance  
+- Horn Leech  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 200 HP / 252 Atk / 56 Spe  
+Adamant Nature  
+- Swords Dance  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head

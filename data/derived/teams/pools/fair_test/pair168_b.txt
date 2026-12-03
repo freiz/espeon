@@ -1,0 +1,59 @@
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance  
+- Kowtow Cleave  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Flying  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Stealth Rock  
+- Spikes  
+- Sludge Wave  
+- Power Gem  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Acrobatics  
+- Outrage  
+- Dragon Dance  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 172 HP / 252 SpA / 84 Spe  
+Modest Nature  
+- Moonblast  
+- Psyshock  
+- Trick Room  
+- Lunar Blessing  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Body Press  
+- Light Screen  
+- Heavy Slam  
+- Ice Fang  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 192 HP / 8 Def / 252 SpA / 56 Spe  
+Modest Nature  
+- Thunderbolt  
+- Thunderclap  
+- Discharge  
+- Draco Meteor

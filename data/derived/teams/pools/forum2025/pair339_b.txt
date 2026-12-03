@@ -1,0 +1,60 @@
+Samurott-Hisui @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Sucker Punch  
+- Flip Turn  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Poison  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Ruination  
+- Earthquake  
+- Whirlwind  
+- Stealth Rock  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 200 HP / 252 SpD / 56 Spe  
+Careful Nature  
+- Knock Off  
+- Protect  
+- Spikes  
+- Taunt  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Trick  
+- Hex  
+- Recover  
+- Thunder Wave  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Roost  
+- Dragon Tail  
+- Extreme Speed  
+- Thunder Wave  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 Spe  
+Naive Nature  
+- Knock Off  
+- Dark Pulse  
+- Ice Beam  
+- Will-O-Wisp

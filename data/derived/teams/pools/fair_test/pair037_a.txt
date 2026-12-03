@@ -1,0 +1,59 @@
+Latios @ Leftovers  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 136 HP / 120 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Luster Purge  
+- Tailwind  
+- Ice Beam  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 216 HP / 40 Atk / 252 Spe  
+Jolly Nature  
+- Heavy Slam  
+- Close Combat  
+- Crunch  
+- Iron Defense  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Power Whip  
+- Spikes  
+- Trailblaze  
+
+Kingambit @ Black Sludge  
+Ability: Supreme Overlord  
+Tera Type: Bug  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Iron Head  
+- Sucker Punch  
+- Low Kick  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Power Gem  
+- Mortal Spin  
+- Rock Polish  
+- Earth Power  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Calm Mind  
+- Tachyon Cutter  
+- Focus Blast  
+- Psyshock

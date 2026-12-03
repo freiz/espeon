@@ -1,0 +1,59 @@
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Substitute  
+- Protect  
+- Freeze-Dry  
+- Earth Power  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def  
+Impish Nature  
+- Brave Bird  
+- Defog  
+- Roost  
+- Taunt  
+
+Ting-Lu @ Earth Plate  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Whirlwind  
+- Heavy Slam  
+- Ruination  
+- Rest  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD  
+Careful Nature  
+- Curse  
+- Waterfall  
+- Rest  
+- Body Press  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 68 Def / 188 SpD  
+Sassy Nature  
+- Toxic  
+- Sludge Bomb  
+- Future Sight  
+- Psychic Noise  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Court Change  
+- Pyro Ball  
+- U-turn  
+- Gunk Shot

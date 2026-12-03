@@ -1,0 +1,59 @@
+Heatran @ Leftovers  
+Ability: Flame Body  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Taunt  
+- Earth Power  
+- Metal Sound  
+- Substitute  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Scald  
+- Aqua Jet  
+- Tickle  
+- Mirror Coat  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def  
+Impish Nature  
+- Swords Dance  
+- Earthquake  
+- Facade  
+- Protect  
+
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Toxic  
+- Spikes  
+- Amnesia  
+- Gunk Shot  
+
+Great Tusk @ Eject Pack  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+- Rapid Spin  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Focus Blast  
+- Recover  
+- Psyshock

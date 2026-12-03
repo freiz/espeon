@@ -1,0 +1,59 @@
+Raging Bolt @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 124 HP / 252 SpA / 132 Spe  
+Modest Nature  
+- Rising Voltage  
+- Thunderbolt  
+- Thunderclap  
+- Calm Mind  
+
+Tornadus-Therian @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 20 Def / 240 Spe  
+Timid Nature  
+- Bleakwind Storm  
+- Knock Off  
+- Nasty Plot  
+- U-turn  
+
+Iron Valiant @ Focus Sash  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Thunderbolt  
+- Psyshock  
+- Destiny Bond  
+
+Pincurchin @ Terrain Extender  
+Ability: Electric Surge  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Thunder Wave  
+- Recover  
+- Electric Terrain  
+- Pain Split  
+
+Iron Thorns @ Loaded Dice  
+Ability: Quark Drive  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Supercell Slam  
+- Dragon Dance  
+- Ice Punch  
+- Low Kick  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rapid Spin  
+- Earth Power  
+- Knock Off

@@ -1,0 +1,59 @@
+Gallade @ Choice Band  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 HP / 128 Atk / 128 SpD  
+Brave Nature  
+- Shadow Sneak  
+- Sacred Sword  
+- Psycho Cut  
+- Leaf Blade  
+
+Primarina @ Leftovers  
+Ability: Torrent  
+Tera Type: Fairy  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Calm Mind  
+- Substitute  
+- Surf  
+- Draining Kiss  
+
+Dragapult @ Life Orb  
+Ability: Clear Body  
+Tera Type: Fairy  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Dragon Darts  
+- Protect  
+- Dragon Dance  
+- Thunderbolt  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Ghost  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Will-O-Wisp  
+- Pyro Ball  
+- Court Change  
+
+Zapdos @ Rocky Helmet  
+Ability: Static  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Modest Nature  
+- Discharge  
+- Hurricane  
+- Heat Wave  
+- Thunderbolt  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Thunderbolt  
+- Close Combat  
+- Destiny Bond

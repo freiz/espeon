@@ -1,0 +1,63 @@
+Primarina @ Choice Specs  
+Ability: Liquid Voice  
+Tera Type: Fairy  
+EVs: 76 HP / 252 SpA / 180 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Psychic Noise  
+- Moonblast  
+- Hydro Pump  
+- Hydro Cannon  
+
+Gholdengo @ Metal Coat  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 120 HP / 192 SpA / 196 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Make It Rain  
+- Recover  
+- Thunderbolt  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Volt Switch  
+- Thunder Wave  
+- Roost  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 212 SpD / 40 Spe  
+Calm Nature  
+- Magma Storm  
+- Earth Power  
+- Taunt  
+- Stealth Rock  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Close Combat  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Sludge Bomb  
+- Ice Beam  
+- Trick

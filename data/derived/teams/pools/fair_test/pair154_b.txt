@@ -1,0 +1,59 @@
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 SpA  
+Modest Nature  
+- Weather Ball  
+- Volt Switch  
+- Thunder  
+- Draco Meteor  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Taunt  
+- Power Whip  
+- Ivy Cudgel  
+
+Zamazenta @ Choice Band  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Ice Fang  
+- Heavy Slam  
+- Crunch  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 248 HP / 208 SpA / 52 Spe  
+Modest Nature  
+- Calm Mind  
+- Moonblast  
+- Stored Power  
+- Thunder Wave  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Rock  
+EVs: 248 HP / 216 Def / 44 SpD  
+Bold Nature  
+- Stealth Rock  
+- Earth Power  
+- Spiky Shield  
+- Mortal Spin  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Bug  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Kowtow Cleave  
+- Low Kick

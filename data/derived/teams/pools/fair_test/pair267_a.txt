@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 236 HP / 252 Atk / 20 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Kowtow Cleave  
+- Swords Dance  
+
+Hippowdon @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Grass  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Stealth Rock  
+- Slack Off  
+- Ice Fang  
+- Whirlwind  
+
+Quagsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Grass  
+EVs: 248 HP / 200 Def / 20 SpD  
+Bold Nature  
+- Recover  
+- Avalanche  
+- Spikes  
+- Body Press  
+
+Excadrill @ Life Orb  
+Ability: Sand Rush  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Earthquake  
+- Rock Slide  
+- Stealth Rock  
+
+Mamoswine @ Assault Vest  
+Ability: Oblivious  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Shard  
+- Icicle Crash  
+- Earthquake  
+- Rock Slide  
+
+Spiritomb @ Sticky Barb  
+Ability: Infiltrator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Will-O-Wisp  
+- Trick  
+- Hex  
+- Foul Play

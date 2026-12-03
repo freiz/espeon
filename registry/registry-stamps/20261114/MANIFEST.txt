@@ -1,0 +1,16 @@
+Pre-registration snapshot, 2026-11-14 (before any run on the test pools).
+paper repo commit: 2c9d7fdedff01c6123ac67be0aeb774466c2c433
+code protocol tag paper-protocol-v7: 36cfcc9aaef2cb8d0d0ae3d563b5eb6f704e7f1a
+code repo HEAD: 8f774d123905f35d948f662285621e32b224480a
+acceptance: data/eval/acceptance/20261114-0930.md (passed.json: v7 partial on v6's full pass)
+
+sha256:
+a0c71d9933d1b578c2507db1b56f673a032257cbe6493efe7b5bf09d8db6c1c9  experiments.md
+999edf4391df669cee04c9fa40af82e74a9eb7598de4caea45bfbb778bcf8513  paper_runs.json
+993d44b040a84b3f94a86d08e4e4d8b05ce44c9e59d5453fdc7b92c365145c61  diag_runs.json
+193b1904f3d81160a0ec0ada07b03e0ef0c4600308667bb3216a9aa95f9fbc28  code@v7:scripts/paper_queue.py
+432d8cde18a50d168d74a230849beecb66a0f7bf404d0213b2cf8c9a5e77801a  code@v7:scripts/paper_results.py
+164f54b0ae32b5b4313487b27c0bac2d0731d928fde39f25005214e803bb2657  code@v7:scripts/eval_pairs.py
+daa4d53a23681aa8bca767ade59c7ee6a152d1a001b33d035b380b2e5b19204f  code@v7:scripts/vs_foulplay.py
+cc34e2cf31aa374e313f8b2fd81d980329cb67fd6f3b62442682d79f6eb77323  code@v7:scripts/vs_metamon.py
+961d76f89c7b65e0c0aa8bab84abb02f9a5696cd5a8056ca31c2b79d028b2553  code@v7:src/alpha_poke/eval/external.py

@@ -1,0 +1,59 @@
+Uxie @ Light Clay  
+Ability: Levitate  
+Tera Type: Psychic  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Light Screen  
+- Reflect  
+- U-turn  
+
+Greninja-Bond (M) @ Life Orb  
+Ability: Battle Bond  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Gunk Shot  
+- Swords Dance  
+- Liquidation  
+- Ice Punch  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Dark  
+EVs: 200 Atk / 252 SpA / 56 Spe  
+Naive Nature  
+- Psycho Boost  
+- Superpower  
+- Ice Beam  
+- Knock Off  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+- Rapid Spin  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Close Combat  
+- Thunderbolt  
+- Encore  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Extreme Speed  
+- Earthquake  
+- Fire Punch

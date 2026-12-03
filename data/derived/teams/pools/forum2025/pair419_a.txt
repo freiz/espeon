@@ -1,0 +1,62 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Protect  
+- Spikes  
+- Knock Off  
+- Toxic  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpA  
+IVs: 0 Atk  
+- Will-O-Wisp  
+- Strange Steam  
+- Defog  
+- Pain Split  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Stealth Rock  
+- Seismic Toss  
+- Soft-Boiled  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpA  
+IVs: 0 Atk  
+- Nasty Plot  
+- Fickle Beam  
+- Earth Power  
+- Giga Drain  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Atk  
+- Toxic Spikes  
+- Surf  
+- Recover  
+- Infestation  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Curse  
+- Body Press  
+- Rest  
+- Sleep Talk

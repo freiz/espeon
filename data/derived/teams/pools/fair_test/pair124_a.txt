@@ -1,0 +1,59 @@
+Glimmora @ Eject Button  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Power Gem  
+- Stealth Rock  
+- Flash Cannon  
+- Mortal Spin  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Thunder Wave  
+- Make It Rain  
+- Recover  
+
+Samurott-Hisui @ Focus Sash  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Razor Shell  
+- Sucker Punch  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Calm Mind  
+- Moonblast  
+- Shadow Ball  
+- Psyshock  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 220 Atk / 36 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Fire Fang  
+- Knock Off  
+- U-turn  
+
+Iron Hands @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Thunder Punch  
+- Close Combat  
+- Drain Punch  
+- Ice Punch

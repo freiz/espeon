@@ -1,0 +1,59 @@
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Icicle Spear  
+- Blizzard  
+- Earth Power  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 88 HP / 112 Atk / 128 Def / 180 Spe  
+Jolly Nature  
+- Light Screen  
+- Close Combat  
+- Reflect  
+- Ice Fang  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Power Whip  
+- Swords Dance  
+- Play Rough  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 132 SpA / 124 SpD / 252 Spe  
+Timid Nature  
+- Energy Ball  
+- Sludge Wave  
+- Dazzling Gleam  
+- Toxic Spikes  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Roost  
+- Dragon Dance  
+- Ice Spinner  
+
+Hatterene @ Rocky Helmet  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 148 Def / 108 SpA  
+Quiet Nature  
+- Nuzzle  
+- Psyshock  
+- Psychic Noise  
+- Draining Kiss

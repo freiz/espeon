@@ -1,0 +1,59 @@
+Glimmora @ Leftovers  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpA  
+Modest Nature  
+- Power Gem  
+- Earth Power  
+- Spikes  
+- Stealth Rock  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 64 HP / 28 Def / 248 SpA / 168 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Thunderclap  
+- Draco Meteor  
+- Thunderbolt  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Bug  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Recover  
+- Dazzling Gleam  
+
+Ceruledge @ Focus Sash  
+Ability: Flash Fire  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Close Combat  
+- Poltergeist  
+- Shadow Sneak  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Close Combat  
+- Heavy Slam  
+
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Fairy  
+EVs: 52 HP / 4 Atk / 216 SpD / 236 Spe  
+Adamant Nature  
+- Icicle Spear  
+- Earth Power  
+- Freeze-Dry  
+- Scale Shot

@@ -1,0 +1,59 @@
+Empoleon @ Mystic Water  
+Ability: Torrent  
+Tera Type: Ground  
+EVs: 252 HP / 80 Def / 96 SpA / 80 SpD  
+Calm Nature  
+- Stealth Rock  
+- Knock Off  
+- Surf  
+- Roost  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Scorching Sands  
+- Flamethrower  
+- Hurricane  
+- U-turn  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 248 HP / 252 Def / 4 SpD / 4 Spe  
+Bold Nature  
+- Matcha Gotcha  
+- Calm Mind  
+- Shadow Ball  
+- Scald  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 244 HP / 252 SpD / 12 Spe  
+Careful Nature  
+- Spikes  
+- Earthquake  
+- Protect  
+- Facade  
+
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- U-turn  
+- Triple Axel  
+- Sucker Punch  
+
+Slither Wing @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Morning Sun  
+- Close Combat  
+- First Impression

@@ -1,0 +1,62 @@
+Slowbro @ Focus Sash  
+Ability: Oblivious  
+Tera Type: Water  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Scald  
+- Rest  
+- Future Sight  
+- Thunder Wave  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Spikes  
+- Dragon Tail  
+- Earthquake  
+
+Blastoise @ Life Orb  
+Ability: Rain Dish  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Rain Dance  
+- Ice Beam  
+- Surf  
+- Flash Cannon  
+
+Magmar @ Life Orb  
+Ability: Flame Body  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Fire Punch  
+- Belly Drum  
+- Mach Punch  
+- Thunder Punch  
+
+Venusaur @ Leftovers  
+Ability: Overgrow  
+Tera Type: Grass  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Synthesis  
+- Giga Drain  
+- Sludge Bomb  
+- Facade  
+
+Scizor  
+Ability: Technician  
+Shiny: Yes  
+Tera Type: Bug  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Bullet Punch  
+- U-turn  
+- Knock Off  
+- Close Combat

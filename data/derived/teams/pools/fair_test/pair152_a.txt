@@ -1,0 +1,59 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Will-O-Wisp  
+- Court Change  
+- Sucker Punch  
+
+Kyurem @ Never-Melt Ice  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+- Ice Beam  
+- Earth Power  
+- Freeze-Dry  
+- Body Press  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Toxic  
+- Chilly Reception  
+- Flamethrower  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Stealth Rock  
+- Bulk Up  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fire  
+EVs: 192 HP / 216 Atk / 100 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Iron Head  
+- Kowtow Cleave  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Giga Drain  
+- Earth Power  
+- Nasty Plot  
+- Draco Meteor

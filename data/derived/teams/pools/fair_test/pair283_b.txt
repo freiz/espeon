@@ -1,0 +1,59 @@
+Clefable @ Life Orb  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 176 HP / 252 Def / 80 Spe  
+Bold Nature  
+- Stealth Rock  
+- Knock Off  
+- Moonblast  
+- Flamethrower  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Def  
+Adamant Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Body Press  
+- Stealth Rock  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Hardy Nature  
+- U-turn  
+- Leech Life  
+- Knock Off  
+- Throat Chop  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Future Sight  
+- Sludge Wave  
+- Sludge Bomb  
+- Ice Beam  
+
+Alomomola @ Leftovers  
+Ability: Regenerator  
+Tera Type: Ground  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Scald  
+- Protect  
+- Wish  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Ground  
+EVs: 248 HP / 108 SpD / 152 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Earthquake  
+- Ice Spinner  
+- Outrage

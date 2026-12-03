@@ -1,0 +1,63 @@
+Clodsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 4 HP / 252 Def / 252 SpD  
+Careful Nature  
+- Bulldoze  
+- Recover  
+- Curse  
+- Counter  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Foul Play  
+- Malignant Chain  
+- Parting Shot  
+- Recover  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Dragon  
+EVs: 252 HP / 220 Def / 36 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Will-O-Wisp  
+- Flamethrower  
+- Defog  
+- Roost  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Will-O-Wisp  
+- Defog  
+- Pain Split  
+- Toxic Spikes  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ice  
+EVs: 244 HP / 36 Def / 228 SpD  
+Impish Nature  
+- Spikes  
+- Toxic  
+- Knock Off  
+- Protect  
+
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Flamethrower  
+- Soft-Boiled  
+- Stealth Rock

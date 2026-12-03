@@ -1,0 +1,61 @@
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Grass  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Curse  
+- Rest  
+- Avalanche  
+- Body Press  
+
+Rillaboom @ Terrain Extender  
+Ability: Grassy Surge  
+Tera Type: Water  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Grassy Glide  
+- Knock Off  
+- Wood Hammer  
+- U-turn  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Thunderbolt  
+- Thunderclap  
+- Draco Meteor  
+- Volt Switch  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Spikes  
+- U-turn  
+- Ivy Cudgel  
+- Power Whip  
+
+Blissey (F) @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Soft-Boiled  
+- Thunder Wave  
+- Seismic Toss  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Flying  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Defog  
+- U-turn  
+- Roost  
+- Body Press

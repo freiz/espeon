@@ -1,0 +1,59 @@
+Toxapex @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+- Toxic  
+- Recover  
+- Toxic Spikes  
+- Haze  
+
+Iron Crown @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fighting  
+EVs: 180 HP / 116 SpA / 8 SpD / 200 Spe  
+Timid Nature  
+- Tachyon Cutter  
+- Focus Blast  
+- Psychic  
+- Stored Power  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- U-turn  
+- Stone Edge  
+- Acrobatics  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 236 Def / 12 SpD / 16 Spe  
+Impish Nature  
+- Spikes  
+- Earthquake  
+- Toxic  
+- Protect  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Calm Mind  
+- Shadow Ball  
+- Matcha Gotcha  
+- Strength Sap  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 248 HP / 8 Def / 252 SpD  
+Timid Nature  
+- Earth Power  
+- Will-O-Wisp  
+- Stealth Rock  
+- Power Gem

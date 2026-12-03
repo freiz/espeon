@@ -1,0 +1,63 @@
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Soft-Boiled  
+- Calm Mind  
+- Stealth Rock  
+- Seismic Toss  
+
+Cyclizar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 HP / 88 SpD / 168 Spe  
+Jolly Nature  
+- Knock Off  
+- Rapid Spin  
+- U-turn  
+- Temper Flare  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 12 HP / 252 Def / 244 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Wish  
+- Protect  
+- Scald  
+- Flip Turn  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Avalanche  
+- Rest  
+- Sleep Talk  
+- Curse  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 164 HP / 252 Def / 92 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Roost  
+- Will-O-Wisp  
+- Defog  
+- Flamethrower  
+
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Pain Split  
+- Will-O-Wisp  
+- Defog  
+- Sludge Bomb

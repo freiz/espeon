@@ -1,0 +1,59 @@
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Dazzling Gleam  
+- Sludge Wave  
+- Whirlwind  
+- Toxic Spikes  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Shadow Ball  
+- Make It Rain  
+- Focus Blast  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+- Ice Spinner  
+
+Kyurem @ Choice Scarf  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Hasty Nature  
+- Freeze-Dry  
+- Earth Power  
+- Icicle Spear  
+- Draco Meteor  
+
+Kingambit @ Assault Vest  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 160 HP / 252 Atk / 96 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Stone Edge  
+- Iron Head  
+- Low Kick  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Acrobatics  
+- Knock Off  
+- U-turn  
+- Earthquake

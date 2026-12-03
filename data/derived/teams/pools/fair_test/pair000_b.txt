@@ -1,0 +1,59 @@
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Def / 252 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Body Slam  
+- Scald  
+- Aqua Jet  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Parting Shot  
+- Recover  
+- Malignant Chain  
+- Toxic  
+
+Landorus-Therian @ Light Ball  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Earthquake  
+- Hammer Arm  
+- Stealth Rock  
+- Taunt  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Sucker Punch  
+- Smack Down  
+- High Jump Kick  
+- Court Change  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Knock Off  
+- Vacuum Wave  
+- Spirit Break  
+
+Hoopa-Unbound @ Expert Belt  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 40 HP / 252 Atk / 216 Spe  
+Adamant Nature  
+- Knock Off  
+- Hyperspace Fury  
+- Psychic  
+- Zen Headbutt

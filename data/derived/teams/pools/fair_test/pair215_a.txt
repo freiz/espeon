@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Scale Shot  
+- Earthquake  
+- Roost  
+- Dragon Dance  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Weather Ball  
+- U-turn  
+- Hydro Pump  
+- Hurricane  
+
+Greninja @ Life Orb  
+Ability: Battle Bond  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Ice Beam  
+- Dark Pulse  
+- Hydro Pump  
+- Gunk Shot  
+
+Quaquaval @ Heavy-Duty Boots  
+Ability: Moxie  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Aqua Step  
+- Rapid Spin  
+- Close Combat  
+- Aqua Jet  
+
+Floatzel @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Flip Turn  
+- Wave Crash  
+- Low Kick  
+- Ice Spinner  
+
+Regieleki @ Choice Specs  
+Ability: Transistor  
+Tera Type: Flying  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Thunder Cage  
+- Thunder  
+- Rapid Spin  
+- Volt Switch

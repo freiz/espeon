@@ -1,0 +1,59 @@
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Psychic  
+- Ice Beam  
+- Focus Blast  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Play Rough  
+- Scald  
+- Body Slam  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Rapid Spin  
+- Ice Spinner  
+- Earthquake  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 248 HP / 108 Atk / 152 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Extreme Speed  
+- Earthquake  
+- Ice Spinner  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 228 HP / 252 Def / 28 Spe  
+Bold Nature  
+- Recover  
+- Parting Shot  
+- Malignant Chain  
+- Shadow Ball  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Flying  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- U-turn  
+- Pyro Ball  
+- High Jump Kick

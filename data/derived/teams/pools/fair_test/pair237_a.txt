@@ -1,0 +1,59 @@
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Moonlight  
+- Moonblast  
+- Stealth Rock  
+- Trick  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Roost  
+- Drill Peck  
+- Defog  
+- Brave Bird  
+
+Sinistcha-Masterpiece @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 124 HP / 124 Def / 248 SpA / 12 Spe  
+Modest Nature  
+- Calm Mind  
+- Shadow Ball  
+- Hex  
+- Strength Sap  
+
+Garchomp @ Loaded Dice  
+Ability: Rough Skin  
+Tera Type: Water  
+EVs: 252 HP / 216 Def / 40 Spe  
+Impish Nature  
+- Swords Dance  
+- Scale Shot  
+- Liquidation  
+- Stomping Tantrum  
+
+Galvantula @ Focus Sash  
+Ability: Compound Eyes  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Sticky Web  
+- Bug Buzz  
+- Leech Life  
+- Energy Ball  
+
+Incineroar @ Leftovers  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 104 Def / 152 SpD  
+Careful Nature  
+- Parting Shot  
+- Flare Blitz  
+- Close Combat  
+- Knock Off

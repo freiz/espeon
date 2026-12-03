@@ -1,0 +1,59 @@
+Iron Treads @ Focus Sash  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 240 HP / 52 Def / 24 SpD / 192 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Knock Off  
+- Earthquake  
+
+Venusaur @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Fire  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Weather Ball  
+- Growth  
+- Giga Drain  
+- Sludge Bomb  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Crunch  
+- Stone Edge  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 248 HP / 20 Def / 240 Spe  
+Timid Nature  
+- Flamethrower  
+- Encore  
+- Healing Wish  
+- Fire Blast  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Flip Turn  
+- Dragon Pulse  
+- Hydro Steam  
+- Draco Meteor  
+
+Lilligant-Hisui @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Poison  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Solar Blade  
+- Triple Axel  
+- Close Combat

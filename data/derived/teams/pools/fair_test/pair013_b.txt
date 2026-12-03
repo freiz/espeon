@@ -1,0 +1,59 @@
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 176 HP / 92 SpD / 240 Spe  
+Timid Nature  
+- Heat Wave  
+- U-turn  
+- Psychic  
+- Knock Off  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Close Combat  
+- Taunt  
+
+Garganacl @ Leftovers  
+Ability: Clear Body  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Salt Cure  
+- Protect  
+- Curse  
+- Recover  
+
+Hatterene @ Assault Vest  
+Ability: Magic Bounce  
+Tera Type: Normal  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Nuzzle  
+- Mystical Fire  
+- Psychic Noise  
+- Psyshock  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 148 HP / 184 Def / 176 SpD  
+Hardy Nature  
+- Superpower  
+- Dark Pulse  
+- Psycho Boost  
+- Stealth Rock  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 180 Atk / 76 SpA / 252 Spe  
+Naughty Nature  
+- Dragon Dance  
+- Icicle Spear  
+- Scale Shot  
+- Focus Blast

@@ -1,0 +1,59 @@
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Heavy Slam  
+- Reflect  
+- Crunch  
+- Iron Defense  
+
+Raging Bolt @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Volt Switch  
+- Protect  
+- Draco Meteor  
+- Thunderclap  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Blizzard  
+- Flash Cannon  
+- Draco Meteor  
+
+Dragapult @ Life Orb  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Hasty Nature  
+- Dragon Darts  
+- Will-O-Wisp  
+- Phantom Force  
+- Shadow Ball  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Earthquake  
+- Psychic  
+- Earth Power  
+- Grass Knot  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Acrobatics  
+- Substitute  
+- Knock Off

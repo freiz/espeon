@@ -1,0 +1,59 @@
+Jolteon @ Choice Specs  
+Ability: Volt Absorb  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Alluring Voice  
+- Thunderbolt  
+- Shadow Ball  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Psyshock  
+- Future Sight  
+- Psychic Noise  
+- Sludge Bomb  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Stealth Rock  
+- Headlong Rush  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 196 HP / 252 SpA / 60 SpD  
+Modest Nature  
+- Flamethrower  
+- Roost  
+- Air Slash  
+- Roar  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Bug  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Iron Head  
+- Kowtow Cleave  
+- Sucker Punch  
+- Low Kick  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fire  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Giga Drain  
+- Draco Meteor  
+- Earth Power  
+- Dragon Tail

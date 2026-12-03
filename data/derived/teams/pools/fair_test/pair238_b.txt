@@ -1,0 +1,59 @@
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Def / 252 SpD  
+Relaxed Nature  
+- Protect  
+- Tickle  
+- Wish  
+- Aqua Jet  
+
+Ogerpon-Cornerstone @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Counter  
+- Power Whip  
+- Horn Leech  
+
+Tyranitar @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Bug  
+EVs: 240 HP / 16 Atk / 252 SpD  
+Careful Nature  
+- Knock Off  
+- Low Kick  
+- Roar  
+- Ice Beam  
+
+Iron Crown @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 84 HP / 172 SpA / 252 Spe  
+Timid Nature  
+- Psyshock  
+- Focus Blast  
+- Stored Power  
+- Psychic  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+- U-turn  
+- Roost  
+- Flamethrower  
+- Roar  
+
+Clodsire @ Black Sludge  
+Ability: Water Absorb  
+Tera Type: Poison  
+EVs: 248 HP / 8 Atk / 252 SpD  
+Careful Nature  
+- Spikes  
+- Poison Jab  
+- Recover  
+- Amnesia

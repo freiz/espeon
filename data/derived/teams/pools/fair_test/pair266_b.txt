@@ -1,0 +1,59 @@
+Azumarill @ Heavy-Duty Boots  
+Ability: Huge Power  
+Tera Type: Steel  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Brave Nature  
+- Liquidation  
+- Knock Off  
+- Aqua Jet  
+- Play Rough  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ghost  
+EVs: 252 HP / 184 Def / 72 Spe  
+Impish Nature  
+- Protect  
+- Swords Dance  
+- Facade  
+- Knock Off  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Whirlwind  
+- Payback  
+- Ruination  
+
+Tinkaton @ Air Balloon  
+Ability: Mold Breaker  
+Tera Type: Water  
+EVs: 252 HP / 24 SpD / 232 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Gigaton Hammer  
+- Encore  
+- Knock Off  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Grass  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Malignant Chain  
+- Recover  
+- Shadow Ball  
+- Parting Shot  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA  
+Modest Nature  
+- Dragon Pulse  
+- Volt Switch  
+- Thunderclap  
+- Draco Meteor

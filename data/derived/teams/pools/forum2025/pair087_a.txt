@@ -1,0 +1,59 @@
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Grass  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+- Stealth Rock  
+- Seismic Toss  
+- Thunder Wave  
+- Soft-Boiled  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ghost  
+EVs: 244 HP / 252 Def / 12 SpD  
+Impish Nature  
+- Knock Off  
+- Toxic  
+- Earthquake  
+- Protect  
+
+Skeledirge @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Hex  
+- Will-O-Wisp  
+- Slack Off  
+- Torch Song  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Recover  
+- Toxic  
+- Haze  
+- Chilling Water  
+
+Clodsire @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Steel  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Spikes  
+- Toxic  
+- Recover  
+- Earthquake  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Whirlwind  
+- Ruination  
+- Spikes

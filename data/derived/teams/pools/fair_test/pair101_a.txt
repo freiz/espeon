@@ -1,0 +1,59 @@
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 124 Def / 4 SpA / 124 SpD  
+Quiet Nature  
+- Future Sight  
+- Toxic Spikes  
+- Toxic  
+- Trick  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Icicle Spear  
+- Ice Beam  
+- Earth Power  
+- Roar  
+
+Zarude @ Heavy-Duty Boots  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Power Whip  
+- Trailblaze  
+- Synthesis  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Crunch  
+- Roar  
+- Light Screen  
+- Heavy Slam  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Knock Off  
+- Rapid Spin  
+- Earth Power  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 196 HP / 204 Atk / 108 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Fire Punch  
+- Earthquake  
+- Dragon Tail

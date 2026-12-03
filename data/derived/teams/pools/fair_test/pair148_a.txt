@@ -1,0 +1,59 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Steel  
+EVs: 244 HP / 236 Def / 12 SpD / 16 Spe  
+Impish Nature  
+- Knock Off  
+- Protect  
+- Swords Dance  
+- Earthquake  
+
+Blissey @ Expert Belt  
+Ability: Natural Cure  
+Tera Type: Water  
+EVs: 20 HP / 252 Def / 236 SpD  
+Calm Nature  
+- Seismic Toss  
+- Shadow Ball  
+- Heal Bell  
+- Calm Mind  
+
+Skarmory @ Leftovers  
+Ability: Sturdy  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Body Press  
+- Iron Defense  
+- Roost  
+- Spikes  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Grass  
+EVs: 248 HP / 56 Def / 204 SpD  
+Careful Nature  
+- Salt Cure  
+- Protect  
+- Recover  
+- Ice Punch  
+
+Amoonguss @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 172 Def / 84 SpD  
+Relaxed Nature  
+- Clear Smog  
+- Giga Drain  
+- Toxic  
+- Sludge Bomb  
+
+Skeledirge @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 252 HP / 124 Def / 124 SpA / 4 SpD  
+Modest Nature  
+- Shadow Ball  
+- Slack Off  
+- Night Shade  
+- Hex

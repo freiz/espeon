@@ -1,0 +1,59 @@
+Sinistcha @ Leftovers  
+Ability: Heatproof  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Calm Mind  
+- Strength Sap  
+- Matcha Gotcha  
+- Shadow Ball  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Moonlight  
+- Calm Mind  
+- Moonblast  
+- Thunder Wave  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Close Combat  
+- Headlong Rush  
+- Knock Off  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Mortal Spin  
+- Meteor Beam  
+- Earth Power  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Trick  
+- Shadow Ball  
+- Make It Rain  
+- Focus Blast  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Encore  
+- Knock Off

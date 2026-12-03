@@ -1,0 +1,61 @@
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Flower Trick  
+- Knock Off  
+- U-turn  
+- Triple Axel  
+
+Slowking-Galar @ Rocky Helmet  
+Ability: Regenerator  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Atk  
+- Thunder Wave  
+- Psyshock  
+- Sludge Bomb  
+- Chilly Reception  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 248 Atk / 8 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Close Combat  
+
+Rillaboom @ Terrain Extender  
+Ability: Grassy Surge  
+Tera Type: Fighting  
+EVs: 172 HP / 252 Atk / 84 Spe  
+Adamant Nature  
+- Grassy Glide  
+- Knock Off  
+- U-turn  
+- Low Kick  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 8 Def / 252 SpA / 8 SpD / 240 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Overheat  
+- Earth Power  
+- Power Gem  
+- Stealth Rock  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Volt Switch  
+- Thunder Wave  
+- Roost

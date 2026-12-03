@@ -1,0 +1,58 @@
+Regidrago @ Choice Scarf  
+Ability: Dragon's Maw  
+Tera Type: Dragon  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Dragon Energy  
+- Draco Meteor  
+- Dragon Pulse  
+- Earth Power  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 120 HP / 136 Atk / 252 Def  
+Relaxed Nature  
+IVs: 0 Spe  
+- Wish  
+- Protect  
+- Body Slam  
+- Flip Turn  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+EVs: 120 HP / 252 Def / 68 SpD / 68 Spe  
+Impish Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Knock Off  
+- Body Press  
+
+Heatran @ Assault Vest  
+Ability: Flash Fire  
+EVs: 236 HP / 20 SpA / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Flash Cannon  
+- Fire Blast  
+- Earth Power  
+- Dark Pulse  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Grassy Glide  
+- Knock Off  
+- U-turn  
+- Wood Hammer  
+
+Tornadus-Therian (M) @ Heavy-Duty Boots  
+Ability: Regenerator  
+EVs: 76 HP / 180 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Bleakwind Storm  
+- Sludge Bomb  
+- Heat Wave

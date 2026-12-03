@@ -1,0 +1,59 @@
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Shadow Ball  
+- Dazzling Gleam  
+- Make It Rain  
+- Trick  
+
+Glimmora @ Heavy-Duty Boots  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Mortal Spin  
+- Earth Power  
+- Energy Ball  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Destiny Bond  
+- Moonblast  
+- Close Combat  
+- Calm Mind  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Sacred Sword  
+- Ceaseless Edge  
+- Razor Shell  
+- Knock Off  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Acrobatics  
+- Earthquake  
+- Knock Off  
+- Outrage  
+
+Dragonite @ Choice Band  
+Ability: Multiscale  
+Tera Type: Ground  
+EVs: 248 HP / 104 Atk / 52 Def / 104 Spe  
+Adamant Nature  
+- Ice Spinner  
+- Earthquake  
+- Low Kick  
+- Scale Shot

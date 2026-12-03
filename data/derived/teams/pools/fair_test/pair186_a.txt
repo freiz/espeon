@@ -1,0 +1,59 @@
+Weavile @ Heavy-Duty Boots  
+Ability: Pickpocket  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Low Kick  
+- Swords Dance  
+- Ice Shard  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 36 HP / 252 SpA / 4 SpD / 216 Spe  
+Timid Nature  
+- Dragon Pulse  
+- Thunderclap  
+- Volt Switch  
+- Thunderbolt  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Brave Bird  
+- Roost  
+- Defog  
+- Iron Defense  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 156 Def / 180 SpA / 172 SpD  
+Gentle Nature  
+- Draining Kiss  
+- Mystical Fire  
+- Dazzling Gleam  
+- Psychic Noise  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Ruination  
+- Earthquake  
+- Spikes  
+
+Alomomola @ Leftovers  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Protect  
+- Wish  
+- Body Slam

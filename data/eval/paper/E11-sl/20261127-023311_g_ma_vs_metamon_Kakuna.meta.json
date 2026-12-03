@@ -1,0 +1,43 @@
+{
+ "commit": "f3a37cd0",
+ "dirty": false,
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_ML_A": "0.005,0.03,0.5,0",
+  "ALPHA_ML_B": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/v6arch-pp-v75",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_SEARCH_ITERATIONS": "1600",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1"
+ },
+ "args": {
+  "opp": {
+   "kind": "metamon",
+   "agent": "Kakuna",
+   "temperature": null,
+   "gpu": true,
+   "login_wait": 45,
+   "attention": "flash"
+  },
+  "n_pairs": 300,
+  "pool": "data/derived/teams/pools/fair_test",
+  "ports": [
+   8000,
+   8001,
+   8002,
+   8003
+  ],
+  "lanes": 4,
+  "seed": 0,
+  "pairs": true,
+  "resume": "",
+  "run_dir": "data/eval/paper/E11-sl/external/20261127-023311_g_ma_vs_metamon_Kakuna"
+ },
+ "bots": {
+  "g_ma": "('batched', {'model': 'data/train/v75/runs/v6arch-pp-v75', 'dtype': None, 'iters': None, 'ml': '0.005,0.03,0.5,0', 'root_rm': None, 'mix': None, 'belief': None, 'ratings': None, 'worlds': None, 'by_value': None, 'lcb': None, 'move_beta': None, 'lead_ms': None, 'lead_scan': None, 'progress': None, 'progress_margin': None, 'plan': None, 'determinize': None, 'oracle': None})",
+  "external": "'baseline'"
+ }
+}

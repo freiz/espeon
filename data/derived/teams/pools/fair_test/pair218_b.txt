@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 40 HP / 100 Atk / 252 Def / 116 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Taunt  
+- Acrobatics  
+- Knock Off  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Bulk Up  
+- Head Smash  
+
+Breloom @ Focus Sash  
+Ability: Technician  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Bullet Seed  
+- Mach Punch  
+- Bulldoze  
+- Rock Tomb  
+
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Light Screen  
+- Reflect  
+- Parting Shot  
+- Taunt  
+
+Iron Moth @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Dazzling Gleam  
+- Energy Ball  
+- Fiery Dance  
+- Acid Spray  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 84 HP / 172 SpA / 252 Spe  
+Timid Nature  
+- Psyshock  
+- Calm Mind  
+- Psychic Noise  
+- Focus Blast

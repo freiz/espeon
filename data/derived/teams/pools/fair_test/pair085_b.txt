@@ -1,0 +1,59 @@
+Greninja @ Life Orb  
+Ability: Battle Bond  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Sludge Wave  
+- Water Shuriken  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Ice  
+EVs: 104 HP / 252 Atk / 152 Spe  
+Jolly Nature  
+- Crunch  
+- Close Combat  
+- Heavy Slam  
+- Iron Defense  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 12 Def / 248 Spe  
+Timid Nature  
+- U-turn  
+- Stone Edge  
+- Grass Knot  
+- Earth Power  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Energy Ball  
+- Sludge Wave  
+- Toxic Spikes  
+
+Deoxys-Speed @ Red Card  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Skill Swap  
+- Nasty Plot  
+- Calm Mind  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Calm Mind  
+- Weather Ball  
+- Draco Meteor

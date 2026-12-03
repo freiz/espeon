@@ -1,0 +1,59 @@
+Greninja @ Expert Belt  
+Ability: Protean  
+Tera Type: Water  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Sludge Wave  
+- Hydro Pump  
+- Ice Beam  
+- Surf  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 240 HP / 252 Atk / 16 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Iron Head  
+- Sucker Punch  
+- Low Kick  
+
+Slowking-Galar @ Eject Button  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 204 Def / 52 SpA  
+Relaxed Nature  
+- Chilly Reception  
+- Thunder Wave  
+- Blizzard  
+- Future Sight  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- U-turn  
+- Volt Switch  
+- Hurricane  
+- Thunder  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Stealth Rock  
+- Ice Spinner  
+- Close Combat  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 32 HP / 252 Atk / 224 Spe  
+Jolly Nature  
+- Knock Off  
+- Close Combat  
+- Energy Ball  
+- Aura Sphere

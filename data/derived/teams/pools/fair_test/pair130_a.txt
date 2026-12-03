@@ -1,0 +1,59 @@
+Wo-Chien @ Leftovers  
+Ability: Tablets of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Leech Seed  
+- Ruination  
+- Foul Play  
+- Knock Off  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Calm Mind  
+- Lunar Blessing  
+- Moonblast  
+- Stored Power  
+
+Iron Treads @ Rocky Helmet  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 12 SpA / 104 SpD / 140 Spe  
+Naive Nature  
+- Stealth Rock  
+- Knock Off  
+- Earthquake  
+- Ice Spinner  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Trailblaze  
+- Synthesis  
+- Ivy Cudgel  
+- Swords Dance  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Reflect  
+- Light Screen  
+- Stone Edge  
+- Substitute  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 92 HP / 164 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Earth Power  
+- Scale Shot  
+- Ice Beam

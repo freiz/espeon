@@ -1,0 +1,59 @@
+Espeon @ Choice Scarf  
+Ability: Magic Bounce  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Alluring Voice  
+- Expanding Force  
+- Trick  
+- Psychic  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 140 HP / 192 Atk / 176 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Earthquake  
+- Iron Head  
+
+Primarina @ Choice Specs  
+Ability: Liquid Voice  
+Tera Type: Fairy  
+EVs: 248 HP / 208 SpA / 52 SpD  
+Modest Nature  
+- Surf  
+- Moonblast  
+- Sparkling Aria  
+- Psychic Noise  
+
+Zapdos-Galar @ Leftovers  
+Ability: Defiant  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Thunderous Kick  
+- Substitute  
+- Bulk Up  
+- Knock Off  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Calm Mind  
+- Matcha Gotcha  
+- Strength Sap  
+- Shadow Ball  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 248 HP / 84 Atk / 124 SpD / 52 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Ceaseless Edge  
+- Flip Turn  
+- Knock Off

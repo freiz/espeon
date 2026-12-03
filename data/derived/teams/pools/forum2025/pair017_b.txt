@@ -1,0 +1,64 @@
+Deoxys-Speed @ Leftovers  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 248 HP / 200 SpD / 60 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Stored Power  
+- Calm Mind  
+- Iron Defense  
+- Recover  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Sludge Bomb  
+- Ice Beam  
+- Trick  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Rapid Spin  
+- Stealth Rock  
+
+Corviknight (F) @ Light Clay  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Body Press  
+- Light Screen  
+- Roost  
+- U-turn  
+
+Toxapex (F) @ Rocky Helmet  
+Ability: Regenerator  
+Shiny: Yes  
+Tera Type: Flying  
+EVs: 248 HP / 56 Def / 200 SpD / 4 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Surf  
+- Toxic  
+- Haze  
+- Recover  
+
+Dragonite (F) @ Leftovers  
+Ability: Multiscale  
+Tera Type: Steel  
+EVs: 64 HP / 144 Atk / 80 SpA / 220 Spe  
+Naughty Nature  
+- Low Kick  
+- Hurricane  
+- Encore  
+- Fire Spin

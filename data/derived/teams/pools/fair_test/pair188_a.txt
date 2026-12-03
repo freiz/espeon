@@ -1,0 +1,59 @@
+Clodsire @ Red Card  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 248 HP / 4 Def / 252 SpD / 4 Spe  
+Careful Nature  
+- Earthquake  
+- Stealth Rock  
+- Toxic  
+- Spikes  
+
+Toxapex @ Leftovers  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 SpD  
+Bold Nature  
+- Infestation  
+- Poison Jab  
+- Toxic Spikes  
+- Sludge Bomb  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 44 Atk / 212 Def  
+Impish Nature  
+- Defog  
+- Brave Bird  
+- Protect  
+- Air Slash  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Curse  
+- Crunch  
+- Rest  
+- Sleep Talk  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Wish  
+- Moonblast  
+- Calm Mind  
+- Moonlight  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Protect  
+- Knock Off  
+- Toxic  
+- Acrobatics

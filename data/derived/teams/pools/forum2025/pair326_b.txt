@@ -1,0 +1,62 @@
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Poison  
+EVs: 252 HP / 76 Atk / 180 Def  
+Quiet Nature  
+- Knock Off  
+- Psychic Noise  
+- Drain Punch  
+- Gunk Shot  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+
+Zamazenta @ Chesto Berry  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Body Press  
+- Crunch  
+- Rest  
+- Iron Defense  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Electric  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Volt Switch  
+- Heat Wave  
+- Roost  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Curious Medicine  
+Tera Type: Poison  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Atk  
+- Chilly Reception  
+- Sludge Bomb  
+- Future Sight  
+- Toxic  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Meteor Beam  
+- Stealth Rock  
+- Mortal Spin  
+- Earth Power

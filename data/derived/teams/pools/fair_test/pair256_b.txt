@@ -1,0 +1,59 @@
+Jolteon @ Heavy-Duty Boots  
+Ability: Volt Absorb  
+Tera Type: Electric  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Substitute  
+- Thunderbolt  
+- Calm Mind  
+- Weather Ball  
+
+Slowking-Galar @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Psyshock  
+- Ice Beam  
+- Slack Off  
+- Chilly Reception  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Headlong Rush  
+- Close Combat  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fire  
+EVs: 248 HP / 16 Atk / 232 Def / 12 Spe  
+Adamant Nature  
+- Will-O-Wisp  
+- Roost  
+- Flamethrower  
+- Scorching Sands  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fire  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Iron Head  
+- Sucker Punch  
+- Swords Dance  
+- Low Kick  
+
+Hydrapple @ Leftovers  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 244 HP / 172 Def / 88 SpA / 4 Spe  
+Bold Nature  
+- Nasty Plot  
+- Giga Drain  
+- Earth Power  
+- Fickle Beam

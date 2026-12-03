@@ -1,0 +1,59 @@
+Serperior @ Leftovers  
+Ability: Contrary  
+Tera Type: Steel  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Glare  
+- Leaf Storm  
+- Iron Tail  
+- Knock Off  
+
+Rillaboom @ Lum Berry  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- U-turn  
+- Grassy Glide  
+- Swords Dance  
+- Knock Off  
+
+Kommo-o @ Throat Spray  
+Ability: Soundproof  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Shadow Claw  
+- Drain Punch  
+- Dragon Claw  
+- Boomburst  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Grass  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Freeze-Dry  
+- Moonblast  
+- Encore  
+
+Incineroar @ Assault Vest  
+Ability: Intimidate  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- U-turn  
+- Flare Blitz  
+- Close Combat  
+- Knock Off  
+
+Deoxys-Defense @ Leftovers  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 48 HP / 128 Atk / 252 Def / 24 SpA / 56 SpD  
+Impish Nature  
+- Cosmic Power  
+- Recover  
+- Meteor Beam  
+- Spikes

@@ -1,0 +1,59 @@
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Steel  
+EVs: 252 HP / 208 SpA / 48 SpD  
+Modest Nature  
+- Psychic Noise  
+- Shadow Ball  
+- Moonblast  
+- Ice Beam  
+
+Heatran @ Air Balloon  
+Ability: Flash Fire  
+Tera Type: Ghost  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Lava Plume  
+- Earth Power  
+- Stealth Rock  
+- Power Gem  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Megahorn  
+- Stealth Rock  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Low Kick  
+- Synthesis  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Parting Shot  
+- Shadow Ball  
+- Recover  
+- Malignant Chain  
+
+Weavile @ Life Orb  
+Ability: Pickpocket  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ice Shard  
+- Triple Axel  
+- Low Kick

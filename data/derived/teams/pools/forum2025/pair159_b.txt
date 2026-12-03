@@ -1,0 +1,61 @@
+Exeggcute @ Colbur Berry  
+Ability: Harvest  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Psychic Noise  
+- Block  
+- Skill Swap  
+- Synthesis  
+
+Hoopa @ Throat Spray  
+Ability: Magician  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Rash Nature  
+- Substitute  
+- Psychic Noise  
+- Taunt  
+- Drain Punch  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Taunt  
+- Horn Leech  
+
+Deoxys-Speed @ Light Clay  
+Ability: Pressure  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Light Screen  
+- Reflect  
+- Taunt  
+- Teleport  
+
+Gholdengo @ Leftovers  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpA  
+Modest Nature  
+IVs: 0 Atk  
+- Recover  
+- Nasty Plot  
+- Shadow Ball  
+- Psyshock  
+
+Forretress @ Heavy-Duty Boots  
+Ability: Sturdy  
+Tera Type: Bug  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Spikes  
+- Stealth Rock  
+- Volt Switch  
+- Rapid Spin

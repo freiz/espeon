@@ -1,0 +1,59 @@
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Horn Leech  
+- Play Rough  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Draco Meteor  
+- Weather Ball  
+- Flip Turn  
+
+Torkoal (M) @ Heat Rock  
+Ability: Drought  
+Tera Type: Flying  
+EVs: 248 HP / 8 Def / 252 Spe  
+Bold Nature  
+- Lava Plume  
+- Rapid Spin  
+- Stealth Rock  
+- Will-O-Wisp  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Earthquake  
+- Knock Off  
+- Rapid Spin  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Recover  
+- Salt Cure  
+- Body Press  
+- Protect  
+
+Corviknight @ Heavy-Duty Boots  
+Ability: Mirror Armor  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Sunny Day  
+- Defog  
+- Iron Head  
+- U-turn

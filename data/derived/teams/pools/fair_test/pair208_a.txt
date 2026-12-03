@@ -1,0 +1,59 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+- Toxic  
+- Protect  
+- Knock Off  
+- Spikes  
+
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Stealth Rock  
+- Shadow Ball  
+- Soft-Boiled  
+- Calm Mind  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Avalanche  
+- Rest  
+- Sleep Talk  
+- Curse  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Iron Defense  
+- Roost  
+- Body Press  
+- Defog  
+
+Clodsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 SpD  
+Adamant Nature  
+- Earthquake  
+- Toxic  
+- Amnesia  
+- Spikes  
+
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Will-O-Wisp  
+- Pain Split  
+- Sludge Bomb  
+- Clear Smog

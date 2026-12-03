@@ -1,0 +1,62 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpA  
+Relaxed Nature  
+IVs: 0 Spe  
+- Surf  
+- Hurricane  
+- U-turn  
+- Ice Beam  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Ghost  
+EVs: 252 Def / 128 SpA / 128 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Draining Kiss  
+- Psychic Noise  
+- Healing Wish  
+- Psyshock  
+
+Barraskewda @ Mystic Water  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 28 Def / 228 Spe  
+Adamant Nature  
+- Liquidation  
+- Poison Jab  
+- Close Combat  
+- Flip Turn  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Power Whip  
+- Play Rough  
+- Encore  
+
+Zapdos @ Assault Vest  
+Ability: Static  
+Tera Type: Electric  
+EVs: 252 SpA / 40 SpD / 216 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Hurricane  
+- Thunder  
+- Weather Ball  
+
+Beartic @ Loaded Dice  
+Ability: Swift Swim  
+Tera Type: Ground  
+EVs: 252 Atk / 28 Def / 228 Spe  
+Adamant Nature  
+- Icicle Spear  
+- Close Combat  
+- Earthquake  
+- Substitute

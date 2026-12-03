@@ -1,0 +1,59 @@
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Mirror Coat  
+- Flip Turn  
+- Scald  
+- Tickle  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Focus Blast  
+- Trick  
+- Ice Beam  
+
+Garchomp @ Loaded Dice  
+Ability: Rough Skin  
+Tera Type: Steel  
+EVs: 248 HP / 216 Def / 44 Spe  
+Impish Nature  
+- Earthquake  
+- Dragon Tail  
+- Stealth Rock  
+- Draco Meteor  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Flying  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- U-turn  
+- Bulk Up  
+- Brave Bird  
+- Iron Defense  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+- Defog  
+- Sludge Bomb  
+- Toxic  
+- Strange Steam  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Encore  
+- Ivy Cudgel  
+- U-turn  
+- Superpower

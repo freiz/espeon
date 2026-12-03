@@ -1,0 +1,62 @@
+Latios @ Soul Dew  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Flip Turn  
+- Draco Meteor  
+- Psychic Noise  
+- Simple Beam  
+
+Gardevoir @ Leftovers  
+Ability: Trace  
+Tera Type: Steel  
+EVs: 252 Def / 164 SpA / 92 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Draining Kiss  
+- Stored Power  
+- Substitute  
+- Calm Mind  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Iron Defense  
+- Defog  
+- Body Press  
+- Roost  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Stealth Rock  
+- Moonblast  
+- Moonlight  
+- Knock Off  
+
+Pecharunt @ Colbur Berry  
+Ability: Poison Puppeteer  
+Tera Type: Dark  
+EVs: 248 HP / 228 Def / 32 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Malignant Chain  
+- Hex  
+- Parting Shot  
+- Recover  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Mud-Slap  
+- Earthquake  
+- U-turn  
+- Taunt

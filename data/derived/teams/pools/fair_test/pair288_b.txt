@@ -1,0 +1,59 @@
+Dragapult @ Life Orb  
+Ability: Infiltrator  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Shadow Ball  
+- Phantom Force  
+- Hex  
+- Thunderbolt  
+
+Hydreigon @ Scope Lens  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Taunt  
+- Dark Pulse  
+- Draco Meteor  
+
+Tauros-Paldea-Aqua @ Choice Band  
+Ability: Intimidate  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Earthquake  
+- Liquidation  
+- Outrage  
+
+Tentacruel @ Black Sludge  
+Ability: Clear Body  
+Tera Type: Water  
+EVs: 236 Def / 176 SpA / 96 SpD  
+Modest Nature  
+- Knock Off  
+- Flip Turn  
+- Sludge Bomb  
+- Ice Beam  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+- Stealth Rock  
+- Toxic  
+- Knock Off  
+- Facade  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Kowtow Cleave  
+- Iron Head  
+- Swords Dance

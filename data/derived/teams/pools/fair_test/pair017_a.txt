@@ -1,0 +1,59 @@
+Goodra-Hisui @ Assault Vest  
+Ability: Gooey  
+Tera Type: Flying  
+EVs: 252 HP / 176 Def / 80 SpA  
+Quiet Nature  
+- Surf  
+- Draco Meteor  
+- Dragon Tail  
+- Flamethrower  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Close Combat  
+- Headlong Rush  
+- Knock Off  
+
+Samurott-Hisui @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 248 HP / 84 Atk / 124 SpD / 52 Spe  
+Adamant Nature  
+- Knock Off  
+- Sucker Punch  
+- Ceaseless Edge  
+- Aqua Jet  
+
+Clefable @ Rocky Helmet  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Thunder Wave  
+- Moonblast  
+- Fire Blast  
+- Stealth Rock  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fire  
+EVs: 248 HP / 156 SpA / 104 Spe  
+Modest Nature  
+- Flamethrower  
+- Roar  
+- Roost  
+- Scorching Sands  
+
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Fire  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Triple Axel  
+- Knock Off  
+- U-turn  
+- Flower Trick

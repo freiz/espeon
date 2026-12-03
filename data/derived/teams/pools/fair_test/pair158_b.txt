@@ -1,0 +1,59 @@
+Brambleghast @ Life Orb  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Shadow Sneak  
+- Phantom Force  
+- Poltergeist  
+- Rapid Spin  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 252 SpD  
+Careful Nature  
+- Grassy Glide  
+- Knock Off  
+- U-turn  
+- Wood Hammer  
+
+Dragonite @ Leftovers  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 116 HP / 108 Def / 252 SpA / 32 SpD  
+Modest Nature  
+- Extreme Speed  
+- Outrage  
+- Earthquake  
+- Roost  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Headlong Rush  
+- Rapid Spin  
+
+Iron Crown @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Psychic Noise  
+- Tachyon Cutter  
+- Focus Blast  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Dragon Darts  
+- Shadow Ball  
+- Will-O-Wisp

@@ -1,0 +1,59 @@
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Roost  
+- Dragon Dance  
+- Earthquake  
+- Extreme Speed  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Cursed Body  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- U-turn  
+- Shadow Ball  
+- Flamethrower  
+
+Tyranitar @ Leftovers  
+Ability: Sand Stream  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Impish Nature  
+- Stealth Rock  
+- Knock Off  
+- Dragon Tail  
+- Stone Edge  
+
+Metagross @ Choice Band  
+Ability: Clear Body  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Earthquake  
+- Bullet Punch  
+- Heavy Slam  
+- Meteor Beam  
+
+Goodra-Hisui @ Choice Specs  
+Ability: Gooey  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 SpD  
+Modest Nature  
+- Flash Cannon  
+- Ice Beam  
+- Thunderbolt  
+- Knock Off  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 252 HP / 208 Def / 40 Spe  
+Hardy Nature  
+- Spikes  
+- Earthquake  
+- Fire Fang  
+- Scale Shot

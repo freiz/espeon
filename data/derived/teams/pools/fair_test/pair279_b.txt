@@ -1,0 +1,59 @@
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 148 HP / 252 SpA / 108 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Calm Mind  
+- Thunderbolt  
+- Thunderclap  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Taunt  
+- Knock Off  
+- Swords Dance  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Reflect  
+- Body Press  
+- Light Screen  
+- Psychic Fangs  
+
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Water  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Calm Mind  
+- Lunar Blessing  
+- Stored Power  
+- Moonlight  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Stealth Rock  
+- Earth Power  
+- Mortal Spin  
+- Spikes  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fire  
+EVs: 136 HP / 252 Atk / 120 Def  
+Impish Nature  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave  
+- Sucker Punch

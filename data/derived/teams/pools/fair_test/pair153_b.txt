@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Hurricane  
+- Ice Beam  
+- Weather Ball  
+- Roost  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Gale Wings  
+Tera Type: Fire  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Naive Nature  
+- Air Slash  
+- Will-O-Wisp  
+- Defog  
+- Roost  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Fire  
+EVs: 252 HP / 216 Def / 32 SpD / 8 Spe  
+Bold Nature  
+- Nuzzle  
+- Psychic Noise  
+- Draining Kiss  
+- Dazzling Gleam  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ghost  
+EVs: 124 HP / 128 Atk / 128 Def / 128 SpA  
+Jolly Nature  
+- U-turn  
+- Earthquake  
+- Grass Knot  
+- Stone Edge  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Gunk Shot  
+- Court Change  
+- High Jump Kick  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Rock  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Crunch  
+- Iron Defense  
+- Body Press  
+- Close Combat

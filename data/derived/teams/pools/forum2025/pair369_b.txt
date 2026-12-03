@@ -1,0 +1,61 @@
+Weavile @ Choice Band  
+Ability: Pickpocket  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Triple Axel  
+- Low Kick  
+- Ice Shard  
+
+Volcanion @ Shuca Berry  
+Ability: Water Absorb  
+Tera Type: Ground  
+EVs: 184 HP / 108 SpA / 216 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Steam Eruption  
+- Flamethrower  
+- Earth Power  
+- Will-O-Wisp  
+
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 8 HP / 108 Atk / 140 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+- Rapid Spin  
+
+Hatterene @ Rocky Helmet  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 196 Def / 64 Spe  
+Bold Nature  
+- Psychic Noise  
+- Draining Kiss  
+- Nuzzle  
+- Healing Wish  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Make It Rain  
+- Focus Blast  
+- Trick  
+
+Dragonite @ Leftovers  
+Ability: Multiscale  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Ice Spinner  
+- Dragon Dance  
+- Encore

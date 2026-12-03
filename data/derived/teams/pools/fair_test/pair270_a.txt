@@ -1,0 +1,59 @@
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Stone Edge  
+- Earthquake  
+- Swords Dance  
+- Dragon Tail  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- U-turn  
+- Defog  
+- Roost  
+- Body Press  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Power Whip  
+- Ivy Cudgel  
+- Horn Leech  
+- Swords Dance  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 SpD / 12 Spe  
+Calm Nature  
+- Flamethrower  
+- Roost  
+- Roar  
+- Hurricane  
+
+Enamorus @ Life Orb  
+Ability: Contrary  
+Tera Type: Ground  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Moonblast  
+- Calm Mind  
+- Mystical Fire  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Fairy  
+EVs: 252 HP / 208 SpA / 48 SpD  
+Modest Nature  
+- Surf  
+- Moonblast  
+- Flip Turn  
+- Psychic Noise

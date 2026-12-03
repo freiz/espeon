@@ -1,0 +1,62 @@
+Weezing-Galar (F) @ Air Balloon  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 Spe  
+Impish Nature  
+- Thief  
+- Defog  
+- Pain Split  
+- Will-O-Wisp  
+
+Hawlucha (F) @ Rocky Helmet  
+Ability: Mold Breaker  
+Tera Type: Steel  
+EVs: 176 HP / 4 Atk / 252 Def / 76 Spe  
+Jolly Nature  
+- Drain Punch  
+- Encore  
+- Roost  
+- Defog  
+
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 24 HP / 224 Def / 252 SpD / 8 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Flamethrower  
+- Calm Mind  
+- Soft-Boiled  
+- Heal Bell  
+
+Dondozo (F) @ Leftovers  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+IVs: 18 Spe  
+- Waterfall  
+- Body Press  
+- Curse  
+- Rest  
+
+Toxapex (F) @ Leftovers  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 136 Def / 108 SpD / 12 Spe  
+Impish Nature  
+- Poison Jab  
+- Baneful Bunker  
+- Recover  
+- Haze  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 244 HP / 12 Def / 252 SpD  
+Careful Nature  
+IVs: 25 Spe  
+- Sand Tomb  
+- Stealth Rock  
+- Spikes  
+- Rest

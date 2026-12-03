@@ -1,0 +1,59 @@
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earth Power  
+- U-turn  
+- Stealth Rock  
+- Grass Knot  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Earthquake  
+- Roost  
+- Acrobatics  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Malignant Chain  
+- Hex  
+- Parting Shot  
+- Recover  
+
+Iron Hands @ Punching Glove  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 252 HP / 56 Def / 200 SpD  
+Careful Nature  
+- Thunder Punch  
+- Supercell Slam  
+- Drain Punch  
+- Wild Charge  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Shadow Ball  
+- Swords Dance  
+- Spirit Break  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Sucker Punch  
+- Kowtow Cleave  
+- Metal Burst  
+- Swords Dance

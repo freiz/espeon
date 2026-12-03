@@ -1,0 +1,59 @@
+Zamazenta @ Heavy-Duty Boots  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 64 HP / 56 Atk / 136 Def / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Heavy Slam  
+- Roar  
+- Body Press  
+
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Ice Beam  
+- Sludge Bomb  
+- Focus Blast  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Wish  
+- Protect  
+- Flip Turn  
+- Scald  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Court Change  
+- Gunk Shot  
+- Will-O-Wisp  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Ice  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Encore  
+- Blizzard  
+- Moonblast  
+
+Skeledirge @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpA  
+Relaxed Nature  
+- Will-O-Wisp  
+- Slack Off  
+- Torch Song  
+- Hex

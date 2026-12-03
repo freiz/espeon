@@ -1,0 +1,62 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Dark  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Earthquake  
+- Knock Off  
+- Spikes  
+- Protect  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Ghost  
+EVs: 252 HP / 140 SpD / 116 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Magma Storm  
+- Earth Power  
+- Stealth Rock  
+- Will-O-Wisp  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Fairy  
+EVs: 252 HP / 160 Def / 96 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Strength Sap  
+- Shadow Ball  
+- Matcha Gotcha  
+- Calm Mind  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 216 Def / 44 SpD  
+Impish Nature  
+- Iron Defense  
+- Brave Bird  
+- U-turn  
+- Roost  
+
+Tentacruel @ Heavy-Duty Boots  
+Ability: Liquid Ooze  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Rapid Spin  
+- Knock Off  
+- Surf  
+- Sludge Bomb  
+
+Darkrai @ Black Glasses  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Knock Off  
+- Dark Pulse  
+- Ice Beam  
+- Sucker Punch

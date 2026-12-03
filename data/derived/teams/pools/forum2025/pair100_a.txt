@@ -1,0 +1,63 @@
+Blissey (F) @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Soft-Boiled  
+- Calm Mind  
+- Stealth Rock  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Fairy  
+EVs: 252 HP / 156 Def / 100 SpA  
+Quiet Nature  
+- Knock Off  
+- Psychic Noise  
+- Drain Punch  
+- Thunderbolt  
+
+Quagsire @ Leftovers  
+Ability: Unaware  
+Tera Type: Grass  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Counter  
+- Earthquake  
+- Recover  
+- Toxic  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Dragon  
+EVs: 4 HP / 252 Def / 252 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Play Rough  
+- Flip Turn  
+- Wish  
+- Protect  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 60 HP / 252 Def / 196 Spe  
+Impish Nature  
+IVs: 0 Atk  
+- Body Press  
+- Iron Defense  
+- Roost  
+- Defog  
+
+Weezing-Galar @ Heavy-Duty Boots  
+Ability: Neutralizing Gas  
+Tera Type: Ghost  
+EVs: 252 HP / 240 Def / 16 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Strange Steam  
+- Defog  
+- Pain Split  
+- Will-O-Wisp

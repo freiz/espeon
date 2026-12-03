@@ -1,0 +1,59 @@
+Dragonite @ Leftovers  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Earthquake  
+- Roost  
+- Encore  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Flying  
+EVs: 248 HP / 8 Atk / 16 Def / 4 SpD / 232 Spe  
+Jolly Nature  
+- Court Change  
+- Will-O-Wisp  
+- High Jump Kick  
+- U-turn  
+
+Skeledirge @ Leftovers  
+Ability: Unaware  
+Tera Type: Normal  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Overheat  
+- Slack Off  
+- Hex  
+- Roar  
+
+Primarina @ Grassy Seed  
+Ability: Torrent  
+Tera Type: Grass  
+EVs: 72 HP / 252 SpA / 184 Spe  
+Modest Nature  
+- Hydro Pump  
+- Sparkling Aria  
+- Flip Turn  
+- Ice Beam  
+
+Slowking-Galar @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Chilly Reception  
+- Sludge Bomb  
+- Toxic  
+- Surf  
+
+Haxorus @ Life Orb  
+Ability: Mold Breaker  
+Tera Type: Steel  
+EVs: 48 HP / 252 Atk / 208 Spe  
+Jolly Nature  
+- Outrage  
+- Scale Shot  
+- Swords Dance  
+- Dragon Dance

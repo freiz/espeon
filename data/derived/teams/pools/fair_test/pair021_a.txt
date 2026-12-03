@@ -1,0 +1,59 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Close Combat  
+- Rapid Spin  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Iron Head  
+- Scale Shot  
+- Earth Power  
+- Freeze-Dry  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Scald  
+- Wish  
+- Mirror Coat  
+- Flip Turn  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Bug  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Trick  
+- Flamethrower  
+- Sludge Bomb  
+- Future Sight  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Court Change  
+- U-turn  
+- Pyro Ball  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Brave Bird  
+- Defog  
+- Roost  
+- Iron Defense

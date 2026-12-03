@@ -1,0 +1,59 @@
+Regieleki @ Choice Specs  
+Ability: Transistor  
+Tera Type: Electric  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Rash Nature  
+- Thunderbolt  
+- Explosion  
+- Volt Switch  
+- Supercell Slam  
+
+Grafaiai @ Ring Target  
+Ability: Prankster  
+Tera Type: Poison  
+EVs: 200 HP / 56 Atk / 252 SpD  
+Careful Nature  
+- U-turn  
+- Switcheroo  
+- Encore  
+- Low Kick  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 32 HP / 32 Def  
+Relaxed Nature  
+- Brave Bird  
+- Roost  
+- U-turn  
+- Defog  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Reflect  
+- Stone Edge  
+- Iron Defense  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 248 HP / 8 Def / 252 SpD  
+Relaxed Nature  
+- Mirror Coat  
+- Flip Turn  
+- Aqua Jet  
+- Scald  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ground  
+EVs: 244 HP / 248 Def / 16 SpD  
+Impish Nature  
+- Earthquake  
+- Knock Off  
+- Swords Dance  
+- Protect

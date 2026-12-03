@@ -1,0 +1,59 @@
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Draco Meteor  
+- Hydro Steam  
+- Flamethrower  
+
+Cresselia @ Eject Button  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 4 HP / 252 Def / 252 SpD  
+Bold Nature  
+- Thunder Wave  
+- Psychic  
+- Calm Mind  
+- Lunar Blessing  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Overheat  
+- Healing Wish  
+- Will-O-Wisp  
+- Weather Ball  
+
+Zarude @ Leftovers  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 252 Atk / 56 SpD / 200 Spe  
+Jolly Nature  
+- Power Whip  
+- Synthesis  
+- Swords Dance  
+- Knock Off  
+
+Ceruledge @ Focus Sash  
+Ability: Flash Fire  
+Tera Type: Fighting  
+EVs: 76 HP / 252 Atk / 180 Spe  
+Adamant Nature  
+- Close Combat  
+- Swords Dance  
+- Bitter Blade  
+- Poltergeist  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Close Combat  
+- Stealth Rock

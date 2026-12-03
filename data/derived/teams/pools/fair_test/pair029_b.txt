@@ -1,0 +1,59 @@
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Hydro Steam  
+- Flamethrower  
+- Dragon Pulse  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Hurricane  
+- Weather Ball  
+- U-turn  
+- Surf  
+
+Fezandipiti @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Poison  
+EVs: 248 HP / 152 Atk / 44 SpD / 64 Spe  
+Careful Nature  
+- Moonblast  
+- U-turn  
+- Heat Wave  
+- Gunk Shot  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Liquidation  
+- Flip Turn  
+- Aqua Jet  
+- Crunch  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Avalanche  
+- Liquidation  
+- Wave Crash  
+- Rest  
+
+Mandibuzz @ Heavy-Duty Boots  
+Ability: Overcoat  
+Tera Type: Steel  
+EVs: 248 HP / 244 Def / 16 Spe  
+Impish Nature  
+- Toxic  
+- Roost  
+- Defog  
+- Knock Off

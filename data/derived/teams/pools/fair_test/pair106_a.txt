@@ -1,0 +1,59 @@
+Hawlucha @ Grassy Seed  
+Ability: Unburden  
+Tera Type: Steel  
+EVs: 184 HP / 252 Atk / 8 SpD / 64 Spe  
+Adamant Nature  
+- Swords Dance  
+- Acrobatics  
+- Close Combat  
+- Roost  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Bug  
+EVs: 248 HP / 84 Atk / 124 SpD / 52 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Razor Shell  
+- Sacred Sword  
+
+Rillaboom @ Assault Vest  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 204 HP / 252 Atk / 52 Spe  
+Adamant Nature  
+- Knock Off  
+- Wood Hammer  
+- High Horsepower  
+- Grassy Glide  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Psyshock  
+- Dazzling Gleam  
+- Trick  
+
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 24 HP / 252 SpA / 232 Spe  
+Modest Nature  
+- Ice Beam  
+- Focus Blast  
+- Iron Head  
+- Flash Cannon  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Dragon  
+EVs: 120 HP / 252 Atk / 136 Def  
+Adamant Nature  
+- Stealth Rock  
+- Taunt  
+- Earth Power  
+- U-turn

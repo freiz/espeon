@@ -1,0 +1,59 @@
+Zarude-Dada @ Heavy-Duty Boots  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 32 HP / 252 Atk / 4 Def / 16 SpD / 204 Spe  
+Jolly Nature  
+- Jungle Healing  
+- Power Whip  
+- Close Combat  
+- Knock Off  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fighting  
+EVs: 248 HP / 8 SpA / 252 SpD  
+Calm Nature  
+- U-turn  
+- Roost  
+- Roar  
+- Flamethrower  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Fairy  
+EVs: 104 Atk / 152 SpA / 252 Spe  
+Hasty Nature  
+- Will-O-Wisp  
+- Dragon Dance  
+- Draco Meteor  
+- U-turn  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Focus Blast  
+- Thunderbolt  
+- Thunder Wave  
+- Shadow Ball  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 248 HP / 216 Def / 44 Spe  
+Impish Nature  
+- Earthquake  
+- Stealth Rock  
+- Rock Slide  
+- Spikes  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Calm Nature  
+- Flip Turn  
+- Psychic  
+- Hyper Voice  
+- Psychic Noise

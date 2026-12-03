@@ -1,0 +1,60 @@
+Samurott-Hisui @ Rindo Berry  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- X-Scissor  
+- Aqua Jet  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 252 HP / 12 Def / 244 SpA  
+Modest Nature  
+IVs: 0 Atk  
+- Make It Rain  
+- Shadow Ball  
+- Recover  
+- Nasty Plot  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Taunt  
+- Stealth Rock  
+- Earthquake  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 200 HP / 252 Atk / 56 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Low Kick  
+- Swords Dance  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Extreme Speed  
+- Ice Spinner  
+- Earthquake  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Knock Off  
+- Close Combat  
+- Moonblast  
+- Encore

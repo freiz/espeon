@@ -1,0 +1,59 @@
+Darkrai @ Life Orb  
+Ability: Bad Dreams  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Focus Blast  
+- Sucker Punch  
+
+Primarina @ Leftovers  
+Ability: Liquid Voice  
+Tera Type: Poison  
+EVs: 252 HP / 172 SpA / 60 SpD / 24 Spe  
+Modest Nature  
+- Draining Kiss  
+- Psychic Noise  
+- Flip Turn  
+- Encore  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Stealth Rock  
+- Brave Bird  
+- Roost  
+- Spikes  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- U-turn  
+- Pyro Ball  
+- Court Change  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Throat Chop  
+- Earthquake  
+- Spikes  
+- Sand Tomb  
+
+Volcanion @ Choice Specs  
+Ability: Water Absorb  
+Tera Type: Ground  
+EVs: 248 HP / 144 Def / 8 SpA / 108 Spe  
+Bold Nature  
+- Steam Eruption  
+- Earth Power  
+- Flamethrower  
+- Sludge Bomb

@@ -1,0 +1,60 @@
+Metagross @ Assault Vest  
+Ability: Clear Body  
+Tera Type: Water  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Ice Punch  
+- Bullet Punch  
+- Earthquake  
+- Rock Slide  
+
+Primarina @ Leftovers  
+Ability: Torrent  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Calm Mind  
+- Surf  
+- Flip Turn  
+- Moonblast  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Flip Turn  
+- Wish  
+- Scald  
+- Play Rough  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Low Kick  
+- Knock Off  
+- First Impression  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- U-turn  
+- Brave Bird  
+- Defog  
+- Roost  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 20 Atk  
+- Dragon Pulse  
+- Thunderbolt  
+- Thunderclap  
+- Calm Mind

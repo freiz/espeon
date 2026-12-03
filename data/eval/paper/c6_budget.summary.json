@@ -1,0 +1,42 @@
+{
+ "one_tree": {
+  "iterations": {
+   "median": 1609.0,
+   "mean": 1611.605
+  },
+  "evals": {
+   "median": 3280.0,
+   "mean": 2946.2
+  },
+  "seconds": {
+   "median": 0.30393282249997355,
+   "mean": 0.287
+  }
+ },
+ "determinized": {
+  "iterations": {
+   "median": 1600.0,
+   "mean": 1600
+  },
+  "evals": {
+   "median": 3264.0,
+   "mean": 3071.6
+  },
+  "seconds": {
+   "median": 0.07051026850012931,
+   "mean": 0.07
+  }
+ },
+ "ratio_determinized_to_one_tree": {
+  "iterations": 0.993,
+  "evals": 1.043,
+  "seconds": 0.244
+ },
+ "decisions": 200,
+ "scheme": {
+  "worlds": 32,
+  "trees": 32,
+  "per_tree": 50,
+  "exact": true
+ }
+}

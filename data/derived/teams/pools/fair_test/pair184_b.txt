@@ -1,0 +1,59 @@
+Cryogonal @ Heavy-Duty Boots  
+Ability: Levitate  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Blizzard  
+- Aurora Veil  
+- Freeze-Dry  
+- Rapid Spin  
+
+Slowking-Galar @ Icy Rock  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Thunder Wave  
+- Chilly Reception  
+- Psychic  
+- Flamethrower  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def  
+Hardy Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Stealth Rock  
+- Close Combat  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Encore  
+- Moonblast  
+- Knock Off  
+- Shadow Ball  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- U-turn  
+- Flamethrower  
+- Roost  
+- Will-O-Wisp  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Dragon Tail  
+- Earth Power  
+- Draco Meteor

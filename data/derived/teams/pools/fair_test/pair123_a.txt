@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Dragon Dance  
+- Roost  
+- Taunt  
+
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Taunt  
+- U-turn  
+- Stone Edge  
+- Stealth Rock  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- U-turn  
+- Defog  
+- Roost  
+- Iron Defense  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Thunderbolt  
+- Calm Mind  
+- Vacuum Wave  
+- Shadow Ball  
+
+Gholdengo @ Metal Coat  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 HP / 44 SpA / 212 SpD  
+Modest Nature  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+- Thunderbolt  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 HP / 92 Atk / 76 SpD / 88 Spe  
+Adamant Nature  
+- Knock Off  
+- Sucker Punch  
+- Flip Turn  
+- Razor Shell

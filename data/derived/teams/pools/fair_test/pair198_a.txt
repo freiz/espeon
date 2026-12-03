@@ -1,0 +1,59 @@
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fire  
+EVs: 56 HP / 68 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Sludge Wave  
+- Discharge  
+- Dazzling Gleam  
+- Energy Ball  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Swords Dance  
+- Earthquake  
+- X-Scissor  
+- Facade  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Quiet Nature  
+- Draining Kiss  
+- Calm Mind  
+- Stored Power  
+- Psychic Noise  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Trailblaze  
+- Play Rough  
+
+Raging Bolt @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Calm Mind  
+- Dragon Pulse  
+- Thunder  
+- Taunt  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Light Screen  
+- Close Combat  
+- Ice Fang  
+- Roar

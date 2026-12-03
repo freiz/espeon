@@ -1,0 +1,59 @@
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Iron Head  
+- Kowtow Cleave  
+- Sucker Punch  
+- Swords Dance  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 244 Def / 252 SpA / 12 Spe  
+Modest Nature  
+- Ice Beam  
+- Draco Meteor  
+- Earth Power  
+- Icicle Spear  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Flying  
+EVs: 252 HP / 168 Def / 88 SpD  
+Impish Nature  
+- Roost  
+- U-turn  
+- Iron Defense  
+- Defog  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Dragon  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Body Press  
+- Wave Crash  
+- Curse  
+- Order Up  
+
+Slowking-Galar @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Future Sight  
+- Trick  
+- Chilly Reception  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Spikes  
+- Earthquake  
+- Payback  
+- Ruination

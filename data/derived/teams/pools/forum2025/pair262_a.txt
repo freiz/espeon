@@ -1,0 +1,63 @@
+Floatzel @ Choice Scarf  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Wave Crash  
+- Flip Turn  
+- Ice Spinner  
+- Aqua Jet  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Gunk Shot  
+- Court Change  
+
+Golurk @ Choice Band  
+Ability: No Guard  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 SpA  
+Brave Nature  
+- Poltergeist  
+- Earth Power  
+- Stone Edge  
+- Close Combat  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Make It Rain  
+- Hex  
+- Shadow Ball  
+- Poltergeist  
+
+Toxtricity @ Choice Specs  
+Ability: Punk Rock  
+Tera Type: Normal  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Boomburst  
+- Overdrive  
+- Snarl  
+- Volt Switch  
+
+Lilligant @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Encore  
+- Solar Beam  
+- Weather Ball  
+- Growth

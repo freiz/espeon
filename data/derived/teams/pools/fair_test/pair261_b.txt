@@ -1,0 +1,59 @@
+Haxorus @ Lum Berry  
+Ability: Mold Breaker  
+Tera Type: Steel  
+EVs: 168 HP / 144 Atk / 196 Spe  
+Adamant Nature  
+- Swords Dance  
+- Scale Shot  
+- Iron Head  
+- Dragon Claw  
+
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- U-turn  
+- Bullet Punch  
+- Close Combat  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 104 HP / 140 Atk / 12 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Ice Spinner  
+- Close Combat  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Thunder Wave  
+- Sludge Bomb  
+- Psyshock  
+
+Tornadus-Therian @ Choice Specs  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Bleakwind Storm  
+- Knock Off  
+- U-turn  
+- Heat Wave  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Court Change  
+- U-turn  
+- Sucker Punch  
+- Will-O-Wisp

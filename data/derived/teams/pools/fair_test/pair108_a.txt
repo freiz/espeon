@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Freeze-Dry  
+- Encore  
+- Pain Split  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Earthquake  
+- Knock Off  
+- Stone Edge  
+
+Volcanion @ Eject Pack  
+Ability: Water Absorb  
+Tera Type: Ground  
+EVs: 160 HP / 252 SpA / 96 Spe  
+Modest Nature  
+- Will-O-Wisp  
+- Steam Eruption  
+- Overheat  
+- Flash Cannon  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 168 HP / 88 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Crunch  
+- Ice Fang  
+- Iron Defense  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 96 Def / 112 SpD / 52 Spe  
+Bold Nature  
+- Calm Mind  
+- Nuzzle  
+- Draining Kiss  
+- Healing Wish  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 244 HP / 12 Def / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Facade  
+- Earthquake  
+- Protect

@@ -1,0 +1,59 @@
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Ice Beam  
+- Freeze-Dry  
+- Substitute  
+- Icicle Spear  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 80 HP / 252 Atk / 176 Spe  
+Adamant Nature  
+- U-turn  
+- Knock Off  
+- Wood Hammer  
+- Brick Break  
+
+Garganacl @ Leftovers  
+Ability: Sturdy  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Stealth Rock  
+- Ice Punch  
+- Recover  
+- Protect  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Recover  
+- Parting Shot  
+- Malignant Chain  
+- Foul Play  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 248 HP / 228 SpD / 32 Spe  
+Careful Nature  
+- Volt Switch  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Ice Fang  
+- Substitute  
+- Crunch  
+- Stone Edge

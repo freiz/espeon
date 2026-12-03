@@ -1,0 +1,59 @@
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 252 SpD / 4 Spe  
+Adamant Nature  
+- U-turn  
+- Wood Hammer  
+- Knock Off  
+- Low Kick  
+
+Hawlucha @ Grassy Seed  
+Ability: Unburden  
+Tera Type: Flying  
+EVs: 192 HP / 252 Atk / 64 Spe  
+Adamant Nature  
+- Acrobatics  
+- Swords Dance  
+- Close Combat  
+- Defog  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Ice  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Flamethrower  
+- Future Sight  
+- Sludge Bomb  
+- Sludge Wave  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Modest Nature  
+- Freeze-Dry  
+- Draco Meteor  
+- Earth Power  
+- Ice Beam  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Psychic  
+EVs: 216 Atk / 252 Def / 40 SpD  
+Quiet Nature  
+- Knock Off  
+- Psychic  
+- Focus Blast  
+- Drain Punch  
+
+Heatran @ Leftovers  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 216 Def / 44 Spe  
+Bold Nature  
+- Stealth Rock  
+- Iron Defense  
+- Magma Storm  
+- Body Press

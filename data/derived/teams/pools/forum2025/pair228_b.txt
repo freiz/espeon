@@ -1,0 +1,62 @@
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Focus Blast  
+- Encore  
+
+Okidogi @ Assault Vest  
+Ability: Toxic Chain  
+Tera Type: Water  
+EVs: 240 HP / 252 Atk / 16 Spe  
+Adamant Nature  
+- Drain Punch  
+- Gunk Shot  
+- Knock Off  
+- Ice Punch  
+
+Scrafty @ Leftovers  
+Ability: Intimidate  
+Tera Type: Poison  
+EVs: 192 HP / 176 Atk / 136 Def / 4 Spe  
+Adamant Nature  
+- Knock Off  
+- Drain Punch  
+- Bulk Up  
+- Protect  
+
+Cobalion @ Leftovers  
+Ability: Justified  
+Tera Type: Electric  
+EVs: 184 HP / 28 Def / 176 SpA / 120 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Flash Cannon  
+- Focus Blast  
+- Volt Switch  
+- Stealth Rock  
+
+Blaziken @ Razor Claw  
+Ability: Speed Boost  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Overheat  
+- Aura Sphere  
+- Focus Energy  
+- Protect  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ice  
+EVs: 248 HP / 8 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Bulk Up  
+- Rapid Spin

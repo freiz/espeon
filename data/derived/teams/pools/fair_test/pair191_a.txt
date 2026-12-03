@@ -1,0 +1,59 @@
+Ninetales-Alola @ Heavy-Duty Boots  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Freeze-Dry  
+- Moonblast  
+- Snowscape  
+
+Klefki @ Light Clay  
+Ability: Prankster  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Reflect  
+- Thunder Wave  
+- Light Screen  
+- Flash Cannon  
+
+Maushold-Four @ Wide Lens  
+Ability: Technician  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Tidy Up  
+- Population Bomb  
+- Encore  
+- Bite  
+
+Latias @ Weakness Policy  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Agility  
+- Calm Mind  
+- Stored Power  
+- Thunder Wave  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Swords Dance  
+- Trailblaze  
+- Power Whip  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Dragon Dance  
+- Earthquake  
+- Brick Break

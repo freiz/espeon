@@ -1,0 +1,3569 @@
+{
+ "mix": {
+  "share": {
+   "balance": 0.561,
+   "hyper offense": 0.246,
+   "bulky offense": 0.127,
+   "hazard stack": 0.245,
+   "volt-turn": 0.145,
+   "screens": 0.124,
+   "stall": 0.066,
+   "sun": 0.075,
+   "rain": 0.031,
+   "sand": 0.046,
+   "snow": 0.034,
+   "trick room": 0.046,
+   "webs": 0.029,
+   "burn": 0.049
+  },
+  "teams": {
+   "team_001": {
+    "overall": 0.6848,
+    "se": 0.0249,
+    "n": 400,
+    "worst_tag": "sun",
+    "worst": 0.6596,
+    "score_eps0": 0.6848,
+    "score_eps15": 0.681,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.713,
+      197
+     ],
+     "hyper offense": [
+      0.636,
+      81
+     ],
+     "bulky offense": [
+      0.667,
+      42
+     ],
+     "hazard stack": [
+      0.726,
+      115
+     ],
+     "volt-turn": [
+      0.824,
+      51
+     ],
+     "screens": [
+      0.698,
+      43
+     ],
+     "stall": [
+      0.738,
+      80
+     ],
+     "sun": [
+      0.537,
+      27
+     ],
+     "rain": [
+      0.45,
+      10
+     ],
+     "sand": [
+      0.944,
+      18
+     ],
+     "snow": [
+      0.667,
+      12
+     ],
+     "trick room": [
+      0.733,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.792,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.676,
+     "hyper offense": 0.716,
+     "bulky offense": 0.697,
+     "hazard stack": 0.688,
+     "volt-turn": 0.7,
+     "screens": 0.729,
+     "stall": 0.705,
+     "sun": 0.66,
+     "rain": 0.725,
+     "sand": 0.798,
+     "snow": 0.775,
+     "trick room": 0.744,
+     "webs": 0.744,
+     "burn": 0.671
+    }
+   },
+   "team_007": {
+    "overall": 0.7159,
+    "se": 0.0241,
+    "n": 400,
+    "worst_tag": "hazard stack",
+    "worst": 0.6766,
+    "score_eps0": 0.7159,
+    "score_eps15": 0.71,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.695,
+      197
+     ],
+     "hyper offense": [
+      0.827,
+      81
+     ],
+     "bulky offense": [
+      0.571,
+      42
+     ],
+     "hazard stack": [
+      0.683,
+      115
+     ],
+     "volt-turn": [
+      0.667,
+      51
+     ],
+     "screens": [
+      0.826,
+      43
+     ],
+     "stall": [
+      0.725,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.583,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.867,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.722,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.707,
+     "hyper offense": 0.751,
+     "bulky offense": 0.715,
+     "hazard stack": 0.677,
+     "volt-turn": 0.731,
+     "screens": 0.765,
+     "stall": 0.704,
+     "sun": 0.722,
+     "rain": 0.805,
+     "sand": 0.674,
+     "snow": 0.806,
+     "trick room": 0.775,
+     "webs": 0.775,
+     "burn": 0.7
+    }
+   },
+   "team_011": {
+    "overall": 0.7439,
+    "se": 0.0234,
+    "n": 400,
+    "worst_tag": "hazard stack",
+    "worst": 0.6906,
+    "score_eps0": 0.7439,
+    "score_eps15": 0.7359,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.782,
+      197
+     ],
+     "hyper offense": [
+      0.741,
+      81
+     ],
+     "bulky offense": [
+      0.619,
+      42
+     ],
+     "hazard stack": [
+      0.687,
+      115
+     ],
+     "volt-turn": [
+      0.843,
+      51
+     ],
+     "screens": [
+      0.814,
+      43
+     ],
+     "stall": [
+      0.7,
+      80
+     ],
+     "sun": [
+      0.852,
+      27
+     ],
+     "rain": [
+      1.0,
+      10
+     ],
+     "sand": [
+      0.889,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.733,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.778,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.735,
+     "hyper offense": 0.776,
+     "bulky offense": 0.744,
+     "hazard stack": 0.691,
+     "volt-turn": 0.759,
+     "screens": 0.791,
+     "stall": 0.691,
+     "sun": 0.806,
+     "rain": 0.862,
+     "sand": 0.817,
+     "snow": 0.834,
+     "trick room": 0.803,
+     "webs": 0.803,
+     "burn": 0.728
+    }
+   },
+   "team_012": {
+    "overall": 0.7221,
+    "se": 0.024,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5589,
+    "score_eps0": 0.7221,
+    "score_eps15": 0.6976,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.685,
+      197
+     ],
+     "hyper offense": [
+      0.79,
+      81
+     ],
+     "bulky offense": [
+      0.81,
+      42
+     ],
+     "hazard stack": [
+      0.574,
+      115
+     ],
+     "volt-turn": [
+      0.725,
+      51
+     ],
+     "screens": [
+      0.837,
+      43
+     ],
+     "stall": [
+      0.537,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.556,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.933,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.611,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.713,
+     "hyper offense": 0.756,
+     "bulky offense": 0.745,
+     "hazard stack": 0.615,
+     "volt-turn": 0.738,
+     "screens": 0.771,
+     "stall": 0.559,
+     "sun": 0.726,
+     "rain": 0.794,
+     "sand": 0.666,
+     "snow": 0.812,
+     "trick room": 0.781,
+     "webs": 0.781,
+     "burn": 0.702
+    }
+   },
+   "team_018": {
+    "overall": 0.7594,
+    "se": 0.0229,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5998,
+    "score_eps0": 0.7594,
+    "score_eps15": 0.7354,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.756,
+      197
+     ],
+     "hyper offense": [
+      0.759,
+      81
+     ],
+     "bulky offense": [
+      0.857,
+      42
+     ],
+     "hazard stack": [
+      0.674,
+      115
+     ],
+     "volt-turn": [
+      0.824,
+      51
+     ],
+     "screens": [
+      0.86,
+      43
+     ],
+     "stall": [
+      0.581,
+      80
+     ],
+     "sun": [
+      0.815,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.556,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.819,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.751,
+     "hyper offense": 0.792,
+     "bulky offense": 0.784,
+     "hazard stack": 0.689,
+     "volt-turn": 0.775,
+     "screens": 0.808,
+     "stall": 0.6,
+     "sun": 0.803,
+     "rain": 0.858,
+     "sand": 0.683,
+     "snow": 0.85,
+     "trick room": 0.819,
+     "webs": 0.819,
+     "burn": 0.745
+    }
+   },
+   "team_021": {
+    "overall": 0.6454,
+    "se": 0.0256,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.3988,
+    "score_eps0": 0.6454,
+    "score_eps15": 0.6084,
+    "veto": [
+     "stall"
+    ],
+    "tags_raw": {
+     "balance": [
+      0.621,
+      197
+     ],
+     "hyper offense": [
+      0.772,
+      81
+     ],
+     "bulky offense": [
+      0.643,
+      42
+     ],
+     "hazard stack": [
+      0.493,
+      115
+     ],
+     "volt-turn": [
+      0.592,
+      51
+     ],
+     "screens": [
+      0.682,
+      43
+     ],
+     "stall": [
+      0.348,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.717,
+      10
+     ],
+     "sand": [
+      0.694,
+      18
+     ],
+     "snow": [
+      1.0,
+      12
+     ],
+     "trick room": [
+      0.767,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.537,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.637,
+     "hyper offense": 0.68,
+     "bulky offense": 0.659,
+     "hazard stack": 0.539,
+     "volt-turn": 0.661,
+     "screens": 0.691,
+     "stall": 0.399,
+     "sun": 0.712,
+     "rain": 0.733,
+     "sand": 0.677,
+     "snow": 0.736,
+     "trick room": 0.705,
+     "webs": 0.705,
+     "burn": 0.626
+    }
+   },
+   "team_024": {
+    "overall": 0.6947,
+    "se": 0.0247,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6356,
+    "score_eps0": 0.6947,
+    "score_eps15": 0.6858,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.67,
+      197
+     ],
+     "hyper offense": [
+      0.747,
+      81
+     ],
+     "bulky offense": [
+      0.714,
+      42
+     ],
+     "hazard stack": [
+      0.709,
+      115
+     ],
+     "volt-turn": [
+      0.657,
+      51
+     ],
+     "screens": [
+      0.791,
+      43
+     ],
+     "stall": [
+      0.644,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.75,
+      18
+     ],
+     "snow": [
+      0.667,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.583,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.686,
+     "hyper offense": 0.728,
+     "bulky offense": 0.71,
+     "hazard stack": 0.682,
+     "volt-turn": 0.71,
+     "screens": 0.743,
+     "stall": 0.636,
+     "sun": 0.747,
+     "rain": 0.787,
+     "sand": 0.729,
+     "snow": 0.785,
+     "trick room": 0.754,
+     "webs": 0.754,
+     "burn": 0.675
+    }
+   },
+   "team_026": {
+    "overall": 0.743,
+    "se": 0.0234,
+    "n": 400,
+    "worst_tag": "hazard stack",
+    "worst": 0.7042,
+    "score_eps0": 0.743,
+    "score_eps15": 0.7372,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.725,
+      197
+     ],
+     "hyper offense": [
+      0.776,
+      81
+     ],
+     "bulky offense": [
+      0.738,
+      42
+     ],
+     "hazard stack": [
+      0.71,
+      115
+     ],
+     "volt-turn": [
+      0.817,
+      51
+     ],
+     "screens": [
+      0.837,
+      43
+     ],
+     "stall": [
+      0.738,
+      80
+     ],
+     "sun": [
+      0.698,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.898,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.681,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.734,
+     "hyper offense": 0.776,
+     "bulky offense": 0.756,
+     "hazard stack": 0.704,
+     "volt-turn": 0.759,
+     "screens": 0.791,
+     "stall": 0.72,
+     "sun": 0.75,
+     "rain": 0.828,
+     "sand": 0.82,
+     "snow": 0.833,
+     "trick room": 0.802,
+     "webs": 0.802,
+     "burn": 0.725
+    }
+   },
+   "team_028": {
+    "overall": 0.6481,
+    "se": 0.0256,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5243,
+    "score_eps0": 0.6481,
+    "score_eps15": 0.6295,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.673,
+      197
+     ],
+     "hyper offense": [
+      0.642,
+      81
+     ],
+     "bulky offense": [
+      0.651,
+      42
+     ],
+     "hazard stack": [
+      0.551,
+      115
+     ],
+     "volt-turn": [
+      0.673,
+      51
+     ],
+     "screens": [
+      0.628,
+      43
+     ],
+     "stall": [
+      0.512,
+      80
+     ],
+     "sun": [
+      0.654,
+      27
+     ],
+     "rain": [
+      0.55,
+      10
+     ],
+     "sand": [
+      0.593,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.7,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.708,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.639,
+     "hyper offense": 0.68,
+     "bulky offense": 0.662,
+     "hazard stack": 0.573,
+     "volt-turn": 0.664,
+     "screens": 0.691,
+     "stall": 0.524,
+     "sun": 0.675,
+     "rain": 0.711,
+     "sand": 0.64,
+     "snow": 0.738,
+     "trick room": 0.707,
+     "webs": 0.707,
+     "burn": 0.633
+    }
+   },
+   "team_033": {
+    "overall": 0.6913,
+    "se": 0.0247,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5914,
+    "score_eps0": 0.6913,
+    "score_eps15": 0.6763,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.685,
+      197
+     ],
+     "hyper offense": [
+      0.765,
+      81
+     ],
+     "bulky offense": [
+      0.643,
+      42
+     ],
+     "hazard stack": [
+      0.591,
+      115
+     ],
+     "volt-turn": [
+      0.765,
+      51
+     ],
+     "screens": [
+      0.558,
+      43
+     ],
+     "stall": [
+      0.588,
+      80
+     ],
+     "sun": [
+      0.852,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.722,
+      18
+     ],
+     "snow": [
+      0.667,
+      12
+     ],
+     "trick room": [
+      0.733,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.75,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.682,
+     "hyper offense": 0.725,
+     "bulky offense": 0.7,
+     "hazard stack": 0.614,
+     "volt-turn": 0.707,
+     "screens": 0.729,
+     "stall": 0.591,
+     "sun": 0.769,
+     "rain": 0.8,
+     "sand": 0.716,
+     "snow": 0.781,
+     "trick room": 0.751,
+     "webs": 0.751,
+     "burn": 0.676
+    }
+   },
+   "team_037": {
+    "overall": 0.6255,
+    "se": 0.0259,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5001,
+    "score_eps0": 0.6255,
+    "score_eps15": 0.6066,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.604,
+      197
+     ],
+     "hyper offense": [
+      0.654,
+      81
+     ],
+     "bulky offense": [
+      0.69,
+      42
+     ],
+     "hazard stack": [
+      0.574,
+      115
+     ],
+     "volt-turn": [
+      0.725,
+      51
+     ],
+     "screens": [
+      0.581,
+      43
+     ],
+     "stall": [
+      0.487,
+      80
+     ],
+     "sun": [
+      0.481,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.667,
+      18
+     ],
+     "snow": [
+      0.583,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.528,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.617,
+     "hyper offense": 0.659,
+     "bulky offense": 0.645,
+     "hazard stack": 0.576,
+     "volt-turn": 0.641,
+     "screens": 0.668,
+     "stall": 0.5,
+     "sun": 0.605,
+     "rain": 0.713,
+     "sand": 0.653,
+     "snow": 0.716,
+     "trick room": 0.685,
+     "webs": 0.685,
+     "burn": 0.606
+    }
+   },
+   "team_040": {
+    "overall": 0.6812,
+    "se": 0.0249,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6083,
+    "score_eps0": 0.6812,
+    "score_eps15": 0.6703,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.701,
+      197
+     ],
+     "hyper offense": [
+      0.654,
+      81
+     ],
+     "bulky offense": [
+      0.667,
+      42
+     ],
+     "hazard stack": [
+      0.678,
+      115
+     ],
+     "volt-turn": [
+      0.706,
+      51
+     ],
+     "screens": [
+      0.767,
+      43
+     ],
+     "stall": [
+      0.613,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.611,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.667,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.672,
+     "hyper offense": 0.713,
+     "bulky offense": 0.693,
+     "hazard stack": 0.659,
+     "volt-turn": 0.697,
+     "screens": 0.729,
+     "stall": 0.608,
+     "sun": 0.737,
+     "rain": 0.791,
+     "sand": 0.666,
+     "snow": 0.771,
+     "trick room": 0.741,
+     "webs": 0.741,
+     "burn": 0.664
+    }
+   },
+   "team_042": {
+    "overall": 0.6798,
+    "se": 0.025,
+    "n": 400,
+    "worst_tag": "balance",
+    "worst": 0.671,
+    "score_eps0": 0.6798,
+    "score_eps15": 0.6785,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.619,
+      197
+     ],
+     "hyper offense": [
+      0.741,
+      81
+     ],
+     "bulky offense": [
+      0.762,
+      42
+     ],
+     "hazard stack": [
+      0.765,
+      115
+     ],
+     "volt-turn": [
+      0.608,
+      51
+     ],
+     "screens": [
+      0.837,
+      43
+     ],
+     "stall": [
+      0.8,
+      80
+     ],
+     "sun": [
+      0.63,
+      27
+     ],
+     "rain": [
+      0.6,
+      10
+     ],
+     "sand": [
+      0.889,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.867,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.639,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.671,
+     "hyper offense": 0.714,
+     "bulky offense": 0.701,
+     "hazard stack": 0.708,
+     "volt-turn": 0.695,
+     "screens": 0.731,
+     "stall": 0.752,
+     "sun": 0.687,
+     "rain": 0.744,
+     "sand": 0.773,
+     "snow": 0.77,
+     "trick room": 0.739,
+     "webs": 0.739,
+     "burn": 0.662
+    }
+   },
+   "team_007_1": {
+    "overall": 0.7845,
+    "se": 0.022,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6287,
+    "score_eps0": 0.7845,
+    "score_eps15": 0.7612,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.797,
+      197
+     ],
+     "hyper offense": [
+      0.753,
+      81
+     ],
+     "bulky offense": [
+      0.833,
+      42
+     ],
+     "hazard stack": [
+      0.696,
+      115
+     ],
+     "volt-turn": [
+      0.863,
+      51
+     ],
+     "screens": [
+      0.767,
+      43
+     ],
+     "stall": [
+      0.613,
+      80
+     ],
+     "sun": [
+      0.852,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.778,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.694,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.776,
+     "hyper offense": 0.816,
+     "bulky offense": 0.804,
+     "hazard stack": 0.711,
+     "volt-turn": 0.8,
+     "screens": 0.827,
+     "stall": 0.629,
+     "sun": 0.833,
+     "rain": 0.842,
+     "sand": 0.793,
+     "snow": 0.875,
+     "trick room": 0.844,
+     "webs": 0.844,
+     "burn": 0.765
+    }
+   },
+   "team_021_1": {
+    "overall": 0.5857,
+    "se": 0.0264,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5371,
+    "score_eps0": 0.5857,
+    "score_eps15": 0.5784,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.589,
+      197
+     ],
+     "hyper offense": [
+      0.593,
+      81
+     ],
+     "bulky offense": [
+      0.571,
+      42
+     ],
+     "hazard stack": [
+      0.539,
+      115
+     ],
+     "volt-turn": [
+      0.549,
+      51
+     ],
+     "screens": [
+      0.674,
+      43
+     ],
+     "stall": [
+      0.55,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.722,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.5,
+      10
+     ],
+     "burn": [
+      0.583,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.577,
+     "hyper offense": 0.618,
+     "bulky offense": 0.598,
+     "hazard stack": 0.539,
+     "volt-turn": 0.601,
+     "screens": 0.633,
+     "stall": 0.537,
+     "sun": 0.636,
+     "rain": 0.707,
+     "sand": 0.648,
+     "snow": 0.676,
+     "trick room": 0.645,
+     "webs": 0.645,
+     "burn": 0.569
+    }
+   },
+   "team_021_2": {
+    "overall": 0.6294,
+    "se": 0.0259,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.3972,
+    "score_eps0": 0.6294,
+    "score_eps15": 0.5946,
+    "veto": [
+     "stall"
+    ],
+    "tags_raw": {
+     "balance": [
+      0.599,
+      197
+     ],
+     "hyper offense": [
+      0.728,
+      81
+     ],
+     "bulky offense": [
+      0.738,
+      42
+     ],
+     "hazard stack": [
+      0.496,
+      115
+     ],
+     "volt-turn": [
+      0.569,
+      51
+     ],
+     "screens": [
+      0.767,
+      43
+     ],
+     "stall": [
+      0.35,
+      80
+     ],
+     "sun": [
+      0.926,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.444,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.6,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.667,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.621,
+     "hyper offense": 0.664,
+     "bulky offense": 0.653,
+     "hazard stack": 0.534,
+     "volt-turn": 0.645,
+     "screens": 0.679,
+     "stall": 0.397,
+     "sun": 0.748,
+     "rain": 0.731,
+     "sand": 0.573,
+     "snow": 0.72,
+     "trick room": 0.689,
+     "webs": 0.689,
+     "burn": 0.614
+    }
+   },
+   "team_024_2": {
+    "overall": 0.7098,
+    "se": 0.0243,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6537,
+    "score_eps0": 0.7098,
+    "score_eps15": 0.7014,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.711,
+      197
+     ],
+     "hyper offense": [
+      0.691,
+      81
+     ],
+     "bulky offense": [
+      0.714,
+      42
+     ],
+     "hazard stack": [
+      0.704,
+      115
+     ],
+     "volt-turn": [
+      0.686,
+      51
+     ],
+     "screens": [
+      0.744,
+      43
+     ],
+     "stall": [
+      0.662,
+      80
+     ],
+     "sun": [
+      0.704,
+      27
+     ],
+     "rain": [
+      1.0,
+      10
+     ],
+     "sand": [
+      0.944,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.556,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.701,
+     "hyper offense": 0.742,
+     "bulky offense": 0.724,
+     "hazard stack": 0.687,
+     "volt-turn": 0.725,
+     "screens": 0.755,
+     "stall": 0.654,
+     "sun": 0.731,
+     "rain": 0.832,
+     "sand": 0.816,
+     "snow": 0.8,
+     "trick room": 0.769,
+     "webs": 0.769,
+     "burn": 0.689
+    }
+   },
+   "team_025_1": {
+    "overall": 0.629,
+    "se": 0.0259,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5481,
+    "score_eps0": 0.629,
+    "score_eps15": 0.6169,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.599,
+      197
+     ],
+     "hyper offense": [
+      0.691,
+      81
+     ],
+     "bulky offense": [
+      0.738,
+      42
+     ],
+     "hazard stack": [
+      0.591,
+      115
+     ],
+     "volt-turn": [
+      0.608,
+      51
+     ],
+     "screens": [
+      0.628,
+      43
+     ],
+     "stall": [
+      0.55,
+      80
+     ],
+     "sun": [
+      0.556,
+      27
+     ],
+     "rain": [
+      1.0,
+      10
+     ],
+     "sand": [
+      0.611,
+      18
+     ],
+     "snow": [
+      0.5,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.722,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.62,
+     "hyper offense": 0.663,
+     "bulky offense": 0.652,
+     "hazard stack": 0.587,
+     "volt-turn": 0.645,
+     "screens": 0.673,
+     "stall": 0.548,
+     "sun": 0.63,
+     "rain": 0.76,
+     "sand": 0.635,
+     "snow": 0.719,
+     "trick room": 0.688,
+     "webs": 0.688,
+     "burn": 0.615
+    }
+   },
+   "team_028_1": {
+    "overall": 0.663,
+    "se": 0.0253,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5276,
+    "score_eps0": 0.663,
+    "score_eps15": 0.6427,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.66,
+      197
+     ],
+     "hyper offense": [
+      0.753,
+      81
+     ],
+     "bulky offense": [
+      0.595,
+      42
+     ],
+     "hazard stack": [
+      0.583,
+      115
+     ],
+     "volt-turn": [
+      0.667,
+      51
+     ],
+     "screens": [
+      0.674,
+      43
+     ],
+     "stall": [
+      0.512,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.556,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.611,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.654,
+     "hyper offense": 0.697,
+     "bulky offense": 0.67,
+     "hazard stack": 0.597,
+     "volt-turn": 0.679,
+     "screens": 0.707,
+     "stall": 0.528,
+     "sun": 0.725,
+     "rain": 0.745,
+     "sand": 0.634,
+     "snow": 0.753,
+     "trick room": 0.722,
+     "webs": 0.722,
+     "burn": 0.645
+    }
+   },
+   "team_036_1": {
+    "overall": 0.5766,
+    "se": 0.0264,
+    "n": 400,
+    "worst_tag": "balance",
+    "worst": 0.5677,
+    "score_eps0": 0.5766,
+    "score_eps15": 0.5752,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.551,
+      197
+     ],
+     "hyper offense": [
+      0.562,
+      81
+     ],
+     "bulky offense": [
+      0.69,
+      42
+     ],
+     "hazard stack": [
+      0.635,
+      115
+     ],
+     "volt-turn": [
+      0.559,
+      51
+     ],
+     "screens": [
+      0.558,
+      43
+     ],
+     "stall": [
+      0.631,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.5,
+      10
+     ],
+     "sand": [
+      0.611,
+      18
+     ],
+     "snow": [
+      0.5,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.625,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.568,
+     "hyper offense": 0.609,
+     "bulky offense": 0.6,
+     "hazard stack": 0.586,
+     "volt-turn": 0.592,
+     "screens": 0.62,
+     "stall": 0.595,
+     "sun": 0.629,
+     "rain": 0.644,
+     "sand": 0.602,
+     "snow": 0.667,
+     "trick room": 0.636,
+     "webs": 0.636,
+     "burn": 0.561
+    }
+   }
+  }
+ },
+ "1700": {
+  "share": {
+   "balance": 0.505,
+   "hyper offense": 0.201,
+   "bulky offense": 0.144,
+   "hazard stack": 0.371,
+   "volt-turn": 0.124,
+   "screens": 0.038,
+   "stall": 0.15,
+   "sun": 0.076,
+   "rain": 0.058,
+   "sand": 0.073,
+   "snow": 0.0,
+   "trick room": 0.0,
+   "webs": 0.0,
+   "burn": 0.053
+  },
+  "teams": {
+   "team_001": {
+    "overall": 0.5806,
+    "se": 0.0775,
+    "n": 400,
+    "worst_tag": "sun",
+    "worst": 0.5948,
+    "score_eps0": 0.5806,
+    "score_eps15": 0.5828,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.713,
+      197
+     ],
+     "hyper offense": [
+      0.636,
+      81
+     ],
+     "bulky offense": [
+      0.667,
+      42
+     ],
+     "hazard stack": [
+      0.726,
+      115
+     ],
+     "volt-turn": [
+      0.824,
+      51
+     ],
+     "screens": [
+      0.698,
+      43
+     ],
+     "stall": [
+      0.738,
+      80
+     ],
+     "sun": [
+      0.537,
+      27
+     ],
+     "rain": [
+      0.45,
+      10
+     ],
+     "sand": [
+      0.944,
+      18
+     ],
+     "snow": [
+      0.667,
+      12
+     ],
+     "trick room": [
+      0.733,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.792,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.701,
+     "hyper offense": 0.656,
+     "bulky offense": 0.666,
+     "hazard stack": 0.683,
+     "volt-turn": 0.764,
+     "screens": 0.697,
+     "stall": 0.684,
+     "sun": 0.595,
+     "rain": 0.728,
+     "sand": 0.758,
+     "snow": 0.73,
+     "trick room": 0.71,
+     "webs": 0.71,
+     "burn": 0.702
+    }
+   },
+   "team_007": {
+    "overall": 0.8256,
+    "se": 0.0596,
+    "n": 400,
+    "worst_tag": "bulky offense",
+    "worst": 0.6644,
+    "score_eps0": 0.8256,
+    "score_eps15": 0.8014,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.695,
+      197
+     ],
+     "hyper offense": [
+      0.827,
+      81
+     ],
+     "bulky offense": [
+      0.571,
+      42
+     ],
+     "hazard stack": [
+      0.683,
+      115
+     ],
+     "volt-turn": [
+      0.667,
+      51
+     ],
+     "screens": [
+      0.826,
+      43
+     ],
+     "stall": [
+      0.725,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.583,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.867,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.722,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.717,
+     "hyper offense": 0.857,
+     "bulky offense": 0.664,
+     "hazard stack": 0.723,
+     "volt-turn": 0.732,
+     "screens": 0.871,
+     "stall": 0.742,
+     "sun": 0.738,
+     "rain": 0.973,
+     "sand": 0.769,
+     "snow": 0.97,
+     "trick room": 0.955,
+     "webs": 0.955,
+     "burn": 0.79
+    }
+   },
+   "team_011": {
+    "overall": 0.707,
+    "se": 0.0715,
+    "n": 400,
+    "worst_tag": "bulky offense",
+    "worst": 0.6799,
+    "score_eps0": 0.707,
+    "score_eps15": 0.7029,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.782,
+      197
+     ],
+     "hyper offense": [
+      0.741,
+      81
+     ],
+     "bulky offense": [
+      0.619,
+      42
+     ],
+     "hazard stack": [
+      0.687,
+      115
+     ],
+     "volt-turn": [
+      0.843,
+      51
+     ],
+     "screens": [
+      0.814,
+      43
+     ],
+     "stall": [
+      0.7,
+      80
+     ],
+     "sun": [
+      0.852,
+      27
+     ],
+     "rain": [
+      1.0,
+      10
+     ],
+     "sand": [
+      0.889,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.733,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.778,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.78,
+     "hyper offense": 0.767,
+     "bulky offense": 0.68,
+     "hazard stack": 0.7,
+     "volt-turn": 0.826,
+     "screens": 0.818,
+     "stall": 0.697,
+     "sun": 0.838,
+     "rain": 0.874,
+     "sand": 0.83,
+     "snow": 0.861,
+     "trick room": 0.836,
+     "webs": 0.836,
+     "burn": 0.769
+    }
+   },
+   "team_012": {
+    "overall": 0.5518,
+    "se": 0.0781,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5368,
+    "score_eps0": 0.5518,
+    "score_eps15": 0.5495,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.685,
+      197
+     ],
+     "hyper offense": [
+      0.79,
+      81
+     ],
+     "bulky offense": [
+      0.81,
+      42
+     ],
+     "hazard stack": [
+      0.574,
+      115
+     ],
+     "volt-turn": [
+      0.725,
+      51
+     ],
+     "screens": [
+      0.837,
+      43
+     ],
+     "stall": [
+      0.537,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.556,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.933,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.611,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.672,
+     "hyper offense": 0.733,
+     "bulky offense": 0.742,
+     "hazard stack": 0.574,
+     "volt-turn": 0.692,
+     "screens": 0.749,
+     "stall": 0.537,
+     "sun": 0.663,
+     "rain": 0.712,
+     "sand": 0.615,
+     "snow": 0.742,
+     "trick room": 0.681,
+     "webs": 0.681,
+     "burn": 0.608
+    }
+   },
+   "team_018": {
+    "overall": 0.6755,
+    "se": 0.0735,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6033,
+    "score_eps0": 0.6755,
+    "score_eps15": 0.6647,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.756,
+      197
+     ],
+     "hyper offense": [
+      0.759,
+      81
+     ],
+     "bulky offense": [
+      0.857,
+      42
+     ],
+     "hazard stack": [
+      0.674,
+      115
+     ],
+     "volt-turn": [
+      0.824,
+      51
+     ],
+     "screens": [
+      0.86,
+      43
+     ],
+     "stall": [
+      0.581,
+      80
+     ],
+     "sun": [
+      0.815,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.556,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.819,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.753,
+     "hyper offense": 0.767,
+     "bulky offense": 0.822,
+     "hazard stack": 0.682,
+     "volt-turn": 0.801,
+     "screens": 0.827,
+     "stall": 0.603,
+     "sun": 0.803,
+     "rain": 0.839,
+     "sand": 0.694,
+     "snow": 0.849,
+     "trick room": 0.805,
+     "webs": 0.805,
+     "burn": 0.77
+    }
+   },
+   "team_021": {
+    "overall": 0.5946,
+    "se": 0.0771,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.4178,
+    "score_eps0": 0.5946,
+    "score_eps15": 0.5681,
+    "veto": [
+     "stall"
+    ],
+    "tags_raw": {
+     "balance": [
+      0.621,
+      197
+     ],
+     "hyper offense": [
+      0.772,
+      81
+     ],
+     "bulky offense": [
+      0.643,
+      42
+     ],
+     "hazard stack": [
+      0.493,
+      115
+     ],
+     "volt-turn": [
+      0.592,
+      51
+     ],
+     "screens": [
+      0.682,
+      43
+     ],
+     "stall": [
+      0.348,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.717,
+      10
+     ],
+     "sand": [
+      0.694,
+      18
+     ],
+     "snow": [
+      1.0,
+      12
+     ],
+     "trick room": [
+      0.767,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.537,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.627,
+     "hyper offense": 0.741,
+     "bulky offense": 0.657,
+     "hazard stack": 0.536,
+     "volt-turn": 0.625,
+     "screens": 0.697,
+     "stall": 0.418,
+     "sun": 0.748,
+     "rain": 0.753,
+     "sand": 0.688,
+     "snow": 0.792,
+     "trick room": 0.724,
+     "webs": 0.724,
+     "burn": 0.599
+    }
+   },
+   "team_024": {
+    "overall": 0.6881,
+    "se": 0.0728,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6515,
+    "score_eps0": 0.6881,
+    "score_eps15": 0.6826,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.67,
+      197
+     ],
+     "hyper offense": [
+      0.747,
+      81
+     ],
+     "bulky offense": [
+      0.714,
+      42
+     ],
+     "hazard stack": [
+      0.709,
+      115
+     ],
+     "volt-turn": [
+      0.657,
+      51
+     ],
+     "screens": [
+      0.791,
+      43
+     ],
+     "stall": [
+      0.644,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.75,
+      18
+     ],
+     "snow": [
+      0.667,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.583,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.683,
+     "hyper offense": 0.764,
+     "bulky offense": 0.735,
+     "hazard stack": 0.709,
+     "volt-turn": 0.698,
+     "screens": 0.797,
+     "stall": 0.652,
+     "sun": 0.784,
+     "rain": 0.846,
+     "sand": 0.769,
+     "snow": 0.818,
+     "trick room": 0.818,
+     "webs": 0.818,
+     "burn": 0.668
+    }
+   },
+   "team_026": {
+    "overall": 0.6648,
+    "se": 0.0742,
+    "n": 400,
+    "worst_tag": "burn",
+    "worst": 0.7008,
+    "score_eps0": 0.6648,
+    "score_eps15": 0.6702,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.725,
+      197
+     ],
+     "hyper offense": [
+      0.776,
+      81
+     ],
+     "bulky offense": [
+      0.738,
+      42
+     ],
+     "hazard stack": [
+      0.71,
+      115
+     ],
+     "volt-turn": [
+      0.817,
+      51
+     ],
+     "screens": [
+      0.837,
+      43
+     ],
+     "stall": [
+      0.738,
+      80
+     ],
+     "sun": [
+      0.698,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.898,
+      18
+     ],
+     "snow": [
+      0.917,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.681,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.725,
+     "hyper offense": 0.773,
+     "bulky offense": 0.742,
+     "hazard stack": 0.703,
+     "volt-turn": 0.793,
+     "screens": 0.809,
+     "stall": 0.712,
+     "sun": 0.724,
+     "rain": 0.824,
+     "sand": 0.803,
+     "snow": 0.84,
+     "trick room": 0.794,
+     "webs": 0.794,
+     "burn": 0.701
+    }
+   },
+   "team_028": {
+    "overall": 0.5604,
+    "se": 0.078,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5221,
+    "score_eps0": 0.5604,
+    "score_eps15": 0.5546,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.673,
+      197
+     ],
+     "hyper offense": [
+      0.642,
+      81
+     ],
+     "bulky offense": [
+      0.651,
+      42
+     ],
+     "hazard stack": [
+      0.551,
+      115
+     ],
+     "volt-turn": [
+      0.673,
+      51
+     ],
+     "screens": [
+      0.628,
+      43
+     ],
+     "stall": [
+      0.512,
+      80
+     ],
+     "sun": [
+      0.654,
+      27
+     ],
+     "rain": [
+      0.55,
+      10
+     ],
+     "sand": [
+      0.593,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.7,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.708,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.664,
+     "hyper offense": 0.651,
+     "bulky offense": 0.649,
+     "hazard stack": 0.562,
+     "volt-turn": 0.663,
+     "screens": 0.653,
+     "stall": 0.522,
+     "sun": 0.659,
+     "rain": 0.713,
+     "sand": 0.632,
+     "snow": 0.725,
+     "trick room": 0.69,
+     "webs": 0.69,
+     "burn": 0.654
+    }
+   },
+   "team_033": {
+    "overall": 0.627,
+    "se": 0.076,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5943,
+    "score_eps0": 0.627,
+    "score_eps15": 0.6221,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.685,
+      197
+     ],
+     "hyper offense": [
+      0.765,
+      81
+     ],
+     "bulky offense": [
+      0.643,
+      42
+     ],
+     "hazard stack": [
+      0.591,
+      115
+     ],
+     "volt-turn": [
+      0.765,
+      51
+     ],
+     "screens": [
+      0.558,
+      43
+     ],
+     "stall": [
+      0.588,
+      80
+     ],
+     "sun": [
+      0.852,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.722,
+      18
+     ],
+     "snow": [
+      0.667,
+      12
+     ],
+     "trick room": [
+      0.733,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.75,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.686,
+     "hyper offense": 0.751,
+     "bulky offense": 0.669,
+     "hazard stack": 0.611,
+     "volt-turn": 0.745,
+     "screens": 0.652,
+     "stall": 0.594,
+     "sun": 0.807,
+     "rain": 0.792,
+     "sand": 0.719,
+     "snow": 0.769,
+     "trick room": 0.756,
+     "webs": 0.756,
+     "burn": 0.711
+    }
+   },
+   "team_037": {
+    "overall": 0.5428,
+    "se": 0.0783,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.4995,
+    "score_eps0": 0.5428,
+    "score_eps15": 0.5363,
+    "veto": [
+     "stall"
+    ],
+    "tags_raw": {
+     "balance": [
+      0.604,
+      197
+     ],
+     "hyper offense": [
+      0.654,
+      81
+     ],
+     "bulky offense": [
+      0.69,
+      42
+     ],
+     "hazard stack": [
+      0.574,
+      115
+     ],
+     "volt-turn": [
+      0.725,
+      51
+     ],
+     "screens": [
+      0.581,
+      43
+     ],
+     "stall": [
+      0.487,
+      80
+     ],
+     "sun": [
+      0.481,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.667,
+      18
+     ],
+     "snow": [
+      0.583,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.528,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.604,
+     "hyper offense": 0.651,
+     "bulky offense": 0.666,
+     "hazard stack": 0.571,
+     "volt-turn": 0.688,
+     "screens": 0.622,
+     "stall": 0.499,
+     "sun": 0.547,
+     "rain": 0.703,
+     "sand": 0.644,
+     "snow": 0.685,
+     "trick room": 0.672,
+     "webs": 0.672,
+     "burn": 0.567
+    }
+   },
+   "team_040": {
+    "overall": 0.5513,
+    "se": 0.0781,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5884,
+    "score_eps0": 0.5513,
+    "score_eps15": 0.5568,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.701,
+      197
+     ],
+     "hyper offense": [
+      0.654,
+      81
+     ],
+     "bulky offense": [
+      0.667,
+      42
+     ],
+     "hazard stack": [
+      0.678,
+      115
+     ],
+     "volt-turn": [
+      0.706,
+      51
+     ],
+     "screens": [
+      0.767,
+      43
+     ],
+     "stall": [
+      0.613,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.611,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.8,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.667,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.685,
+     "hyper offense": 0.654,
+     "bulky offense": 0.655,
+     "hazard stack": 0.641,
+     "volt-turn": 0.679,
+     "screens": 0.715,
+     "stall": 0.588,
+     "sun": 0.731,
+     "rain": 0.72,
+     "sand": 0.632,
+     "snow": 0.717,
+     "trick room": 0.681,
+     "webs": 0.681,
+     "burn": 0.631
+    }
+   },
+   "team_042": {
+    "overall": 0.6522,
+    "se": 0.0748,
+    "n": 400,
+    "worst_tag": "balance",
+    "worst": 0.635,
+    "score_eps0": 0.6522,
+    "score_eps15": 0.6497,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.619,
+      197
+     ],
+     "hyper offense": [
+      0.741,
+      81
+     ],
+     "bulky offense": [
+      0.762,
+      42
+     ],
+     "hazard stack": [
+      0.765,
+      115
+     ],
+     "volt-turn": [
+      0.608,
+      51
+     ],
+     "screens": [
+      0.837,
+      43
+     ],
+     "stall": [
+      0.8,
+      80
+     ],
+     "sun": [
+      0.63,
+      27
+     ],
+     "rain": [
+      0.6,
+      10
+     ],
+     "sand": [
+      0.889,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.867,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.639,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.635,
+     "hyper offense": 0.747,
+     "bulky offense": 0.753,
+     "hazard stack": 0.735,
+     "volt-turn": 0.655,
+     "screens": 0.803,
+     "stall": 0.752,
+     "sun": 0.677,
+     "rain": 0.803,
+     "sand": 0.791,
+     "snow": 0.816,
+     "trick room": 0.782,
+     "webs": 0.782,
+     "burn": 0.675
+    }
+   },
+   "team_007_1": {
+    "overall": 0.6258,
+    "se": 0.076,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.6115,
+    "score_eps0": 0.6258,
+    "score_eps15": 0.6236,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.797,
+      197
+     ],
+     "hyper offense": [
+      0.753,
+      81
+     ],
+     "bulky offense": [
+      0.833,
+      42
+     ],
+     "hazard stack": [
+      0.696,
+      115
+     ],
+     "volt-turn": [
+      0.863,
+      51
+     ],
+     "screens": [
+      0.767,
+      43
+     ],
+     "stall": [
+      0.613,
+      80
+     ],
+     "sun": [
+      0.852,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.778,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.9,
+      10
+     ],
+     "burn": [
+      0.694,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.778,
+     "hyper offense": 0.743,
+     "bulky offense": 0.787,
+     "hazard stack": 0.679,
+     "volt-turn": 0.807,
+     "screens": 0.754,
+     "stall": 0.612,
+     "sun": 0.807,
+     "rain": 0.782,
+     "sand": 0.736,
+     "snow": 0.78,
+     "trick room": 0.755,
+     "webs": 0.755,
+     "burn": 0.686
+    }
+   },
+   "team_021_1": {
+    "overall": 0.4773,
+    "se": 0.0785,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5222,
+    "score_eps0": 0.4773,
+    "score_eps15": 0.484,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.589,
+      197
+     ],
+     "hyper offense": [
+      0.593,
+      81
+     ],
+     "bulky offense": [
+      0.571,
+      42
+     ],
+     "hazard stack": [
+      0.539,
+      115
+     ],
+     "volt-turn": [
+      0.549,
+      51
+     ],
+     "screens": [
+      0.674,
+      43
+     ],
+     "stall": [
+      0.55,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.9,
+      10
+     ],
+     "sand": [
+      0.722,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.5,
+      10
+     ],
+     "burn": [
+      0.583,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.58,
+     "hyper offense": 0.587,
+     "bulky offense": 0.568,
+     "hazard stack": 0.525,
+     "volt-turn": 0.554,
+     "screens": 0.632,
+     "stall": 0.522,
+     "sun": 0.634,
+     "rain": 0.649,
+     "sand": 0.616,
+     "snow": 0.666,
+     "trick room": 0.607,
+     "webs": 0.607,
+     "burn": 0.553
+    }
+   },
+   "team_021_2": {
+    "overall": 0.452,
+    "se": 0.0782,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.3764,
+    "score_eps0": 0.452,
+    "score_eps15": 0.4407,
+    "veto": [
+     "hazard stack",
+     "stall"
+    ],
+    "tags_raw": {
+     "balance": [
+      0.599,
+      197
+     ],
+     "hyper offense": [
+      0.728,
+      81
+     ],
+     "bulky offense": [
+      0.738,
+      42
+     ],
+     "hazard stack": [
+      0.496,
+      115
+     ],
+     "volt-turn": [
+      0.569,
+      51
+     ],
+     "screens": [
+      0.767,
+      43
+     ],
+     "stall": [
+      0.35,
+      80
+     ],
+     "sun": [
+      0.926,
+      27
+     ],
+     "rain": [
+      0.8,
+      10
+     ],
+     "sand": [
+      0.444,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.6,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.667,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.584,
+     "hyper offense": 0.656,
+     "bulky offense": 0.659,
+     "hazard stack": 0.488,
+     "volt-turn": 0.557,
+     "screens": 0.663,
+     "stall": 0.376,
+     "sun": 0.782,
+     "rain": 0.62,
+     "sand": 0.512,
+     "snow": 0.645,
+     "trick room": 0.581,
+     "webs": 0.581,
+     "burn": 0.575
+    }
+   },
+   "team_024_2": {
+    "overall": 0.751,
+    "se": 0.0679,
+    "n": 400,
+    "worst_tag": "burn",
+    "worst": 0.6797,
+    "score_eps0": 0.751,
+    "score_eps15": 0.7403,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.711,
+      197
+     ],
+     "hyper offense": [
+      0.691,
+      81
+     ],
+     "bulky offense": [
+      0.714,
+      42
+     ],
+     "hazard stack": [
+      0.704,
+      115
+     ],
+     "volt-turn": [
+      0.686,
+      51
+     ],
+     "screens": [
+      0.744,
+      43
+     ],
+     "stall": [
+      0.662,
+      80
+     ],
+     "sun": [
+      0.704,
+      27
+     ],
+     "rain": [
+      1.0,
+      10
+     ],
+     "sand": [
+      0.944,
+      18
+     ],
+     "snow": [
+      0.833,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.8,
+      10
+     ],
+     "burn": [
+      0.556,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.725,
+     "hyper offense": 0.749,
+     "bulky offense": 0.754,
+     "hazard stack": 0.725,
+     "volt-turn": 0.734,
+     "screens": 0.8,
+     "stall": 0.681,
+     "sun": 0.754,
+     "rain": 0.916,
+     "sand": 0.88,
+     "snow": 0.897,
+     "trick room": 0.88,
+     "webs": 0.88,
+     "burn": 0.68
+    }
+   },
+   "team_025_1": {
+    "overall": 0.6573,
+    "se": 0.0746,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5763,
+    "score_eps0": 0.6573,
+    "score_eps15": 0.6451,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.599,
+      197
+     ],
+     "hyper offense": [
+      0.691,
+      81
+     ],
+     "bulky offense": [
+      0.738,
+      42
+     ],
+     "hazard stack": [
+      0.591,
+      115
+     ],
+     "volt-turn": [
+      0.608,
+      51
+     ],
+     "screens": [
+      0.628,
+      43
+     ],
+     "stall": [
+      0.55,
+      80
+     ],
+     "sun": [
+      0.556,
+      27
+     ],
+     "rain": [
+      1.0,
+      10
+     ],
+     "sand": [
+      0.611,
+      18
+     ],
+     "snow": [
+      0.5,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.722,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.619,
+     "hyper offense": 0.719,
+     "bulky offense": 0.74,
+     "hazard stack": 0.621,
+     "volt-turn": 0.657,
+     "screens": 0.7,
+     "stall": 0.576,
+     "sun": 0.632,
+     "rain": 0.826,
+     "sand": 0.702,
+     "snow": 0.767,
+     "trick room": 0.787,
+     "webs": 0.787,
+     "burn": 0.716
+    }
+   },
+   "team_028_1": {
+    "overall": 0.5012,
+    "se": 0.0785,
+    "n": 400,
+    "worst_tag": "stall",
+    "worst": 0.5038,
+    "score_eps0": 0.5012,
+    "score_eps15": 0.5016,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.66,
+      197
+     ],
+     "hyper offense": [
+      0.753,
+      81
+     ],
+     "bulky offense": [
+      0.595,
+      42
+     ],
+     "hazard stack": [
+      0.583,
+      115
+     ],
+     "volt-turn": [
+      0.667,
+      51
+     ],
+     "screens": [
+      0.674,
+      43
+     ],
+     "stall": [
+      0.512,
+      80
+     ],
+     "sun": [
+      0.778,
+      27
+     ],
+     "rain": [
+      0.7,
+      10
+     ],
+     "sand": [
+      0.556,
+      18
+     ],
+     "snow": [
+      0.75,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.7,
+      10
+     ],
+     "burn": [
+      0.611,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.642,
+     "hyper offense": 0.69,
+     "bulky offense": 0.592,
+     "hazard stack": 0.562,
+     "volt-turn": 0.636,
+     "screens": 0.644,
+     "stall": 0.504,
+     "sun": 0.711,
+     "rain": 0.663,
+     "sand": 0.58,
+     "snow": 0.674,
+     "trick room": 0.631,
+     "webs": 0.631,
+     "burn": 0.579
+    }
+   },
+   "team_036_1": {
+    "overall": 0.5249,
+    "se": 0.0784,
+    "n": 400,
+    "worst_tag": "balance",
+    "worst": 0.5571,
+    "score_eps0": 0.5249,
+    "score_eps15": 0.5297,
+    "veto": [],
+    "tags_raw": {
+     "balance": [
+      0.551,
+      197
+     ],
+     "hyper offense": [
+      0.562,
+      81
+     ],
+     "bulky offense": [
+      0.69,
+      42
+     ],
+     "hazard stack": [
+      0.635,
+      115
+     ],
+     "volt-turn": [
+      0.559,
+      51
+     ],
+     "screens": [
+      0.558,
+      43
+     ],
+     "stall": [
+      0.631,
+      80
+     ],
+     "sun": [
+      0.667,
+      27
+     ],
+     "rain": [
+      0.5,
+      10
+     ],
+     "sand": [
+      0.611,
+      18
+     ],
+     "snow": [
+      0.5,
+      12
+     ],
+     "trick room": [
+      0.667,
+      15
+     ],
+     "webs": [
+      0.6,
+      10
+     ],
+     "burn": [
+      0.625,
+      36
+     ]
+    },
+    "tags_shrunk": {
+     "balance": 0.557,
+     "hyper offense": 0.59,
+     "bulky offense": 0.659,
+     "hazard stack": 0.604,
+     "volt-turn": 0.579,
+     "screens": 0.601,
+     "stall": 0.593,
+     "sun": 0.653,
+     "rain": 0.677,
+     "sand": 0.614,
+     "snow": 0.658,
+     "trick room": 0.654,
+     "webs": 0.654,
+     "burn": 0.598
+    }
+   }
+  }
+ },
+ "families": {
+  "team_001": "team_001",
+  "team_007": "team_007",
+  "team_011": "team_011",
+  "team_012": "team_012",
+  "team_018": "team_018",
+  "team_021": "team_021",
+  "team_024": "team_024",
+  "team_026": "team_026",
+  "team_028": "team_028",
+  "team_033": "team_033",
+  "team_037": "team_037",
+  "team_040": "team_040",
+  "team_042": "team_042",
+  "team_007_1": "team_007",
+  "team_021_1": "team_021",
+  "team_021_2": "team_021",
+  "team_024_2": "team_024",
+  "team_025_1": "team_025",
+  "team_028_1": "team_028",
+  "team_036_1": "team_036"
+ },
+ "overlap4": [
+  [
+   "team_021",
+   "team_042",
+   4
+  ],
+  [
+   "team_042",
+   "team_021_1",
+   4
+  ],
+  [
+   "team_042",
+   "team_021_2",
+   4
+  ]
+ ],
+ "tags": {
+  "team_001": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_007": {
+   "style": "balance",
+   "features": []
+  },
+  "team_011": {
+   "style": "balance",
+   "features": []
+  },
+  "team_012": {
+   "style": "balance",
+   "features": [
+    "volt-turn"
+   ]
+  },
+  "team_018": {
+   "style": "balance",
+   "features": [
+    "sand"
+   ]
+  },
+  "team_021": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_024": {
+   "style": "balance",
+   "features": [
+    "volt-turn"
+   ]
+  },
+  "team_026": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_028": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_033": {
+   "style": "bulky offense",
+   "features": [
+    "sand"
+   ]
+  },
+  "team_037": {
+   "style": "balance",
+   "features": [
+    "hazard stack",
+    "volt-turn"
+   ]
+  },
+  "team_040": {
+   "style": "balance",
+   "features": [
+    "volt-turn"
+   ]
+  },
+  "team_042": {
+   "style": "hyper offense",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_007_1": {
+   "style": "balance",
+   "features": []
+  },
+  "team_021_1": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_021_2": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_024_2": {
+   "style": "balance",
+   "features": [
+    "volt-turn"
+   ]
+  },
+  "team_025_1": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_028_1": {
+   "style": "balance",
+   "features": [
+    "hazard stack"
+   ]
+  },
+  "team_036_1": {
+   "style": "hyper offense",
+   "features": [
+    "hazard stack"
+   ]
+  }
+ }
+}

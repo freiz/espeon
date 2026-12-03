@@ -1,0 +1,65 @@
+Clefable @ Sticky Barb  
+Ability: Magic Guard  
+Shiny: Yes  
+Tera Type: Electric  
+EVs: 252 HP / 140 Def / 116 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Moonblast  
+- Thunderbolt  
+- Trick  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpD  
+Impish Nature  
+- Earthquake  
+- Payback  
+- Sleep Talk  
+- Rest  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Ground  
+EVs: 252 HP / 100 Def / 60 SpA / 96 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Volt Switch  
+- Roost  
+- Thunder Wave  
+- Hurricane  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Meteor Beam  
+- Stealth Rock  
+- Sludge Bomb  
+- Earth Power  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Shiny: Yes  
+Tera Type: Dragon  
+EVs: 252 HP / 140 Def / 116 SpD  
+Careful Nature  
+- Dragon Dance  
+- Iron Head  
+- Scale Shot  
+- Roost  
+
+Rotom-Wash @ Choice Scarf  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 252 Spe  
+Jolly Nature  
+IVs: 0 Atk  
+- Trick  
+- Discharge  
+- Will-O-Wisp  
+- Volt Switch

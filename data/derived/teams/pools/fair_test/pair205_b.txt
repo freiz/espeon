@@ -1,0 +1,59 @@
+Cloyster @ Focus Sash  
+Ability: Skill Link  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ice Shard  
+- Waterfall  
+- Shell Smash  
+- Drill Run  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Steel  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Encore  
+- Aurora Veil  
+- Freeze-Dry  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 16 Def / 4 SpA / 236 Spe  
+Naive Nature  
+- Freeze-Dry  
+- Earth Power  
+- Blizzard  
+- Shadow Claw  
+
+Skeledirge @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Normal  
+EVs: 248 HP / 12 Def / 120 SpD / 128 Spe  
+Calm Nature  
+- Will-O-Wisp  
+- Torch Song  
+- Slack Off  
+- Shadow Ball  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 248 HP / 8 Def / 252 SpD  
+Calm Nature  
+- Shadow Ball  
+- Trick  
+- Hex  
+- Make It Rain  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+- Stealth Rock

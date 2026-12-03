@@ -1,0 +1,59 @@
+Toxtricity @ Throat Spray  
+Ability: Punk Rock  
+Tera Type: Normal  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Shift Gear  
+- Boomburst  
+- Overdrive  
+- Volt Switch  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 20 HP / 236 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Scald  
+- Body Slam  
+- Mirror Coat  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Wood Hammer  
+- High Horsepower  
+- Grassy Glide  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Taunt  
+- Swords Dance  
+- Shadow Ball  
+- Moonblast  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Close Combat  
+- Stealth Rock  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Earth Power  
+- Overheat  
+- Taunt  
+- Magma Storm

@@ -1,0 +1,61 @@
+Tyranitar @ Rocky Helmet  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 4 Atk / 252 Def / 252 SpD  
+Impish Nature  
+- Thunder Wave  
+- Knock Off  
+- Stealth Rock  
+- Ice Punch  
+
+Rillaboom @ Life Orb  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Grassy Glide  
+- Wood Hammer  
+- Knock Off  
+
+Excadrill (M) @ Air Balloon  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Rapid Spin  
+- High Horsepower  
+- Swords Dance  
+- Iron Head  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Fickle Beam  
+- Giga Drain  
+- Nasty Plot  
+- Earth Power  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 4 Atk / 252 Def / 252 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Crunch  
+- Roar  
+
+Rotom-Wash @ Light Clay  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Light Screen  
+- Will-O-Wisp  
+- Thunderbolt  
+- Hydro Pump

@@ -1,0 +1,59 @@
+Clefable @ Heavy-Duty Boots  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 180 Def / 76 SpA  
+Bold Nature  
+- Moonblast  
+- Stealth Rock  
+- Moonlight  
+- Knock Off  
+
+Clodsire @ Leftovers  
+Ability: Water Absorb  
+Tera Type: Poison  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Recover  
+- Toxic  
+- Poison Jab  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Defog  
+- Body Press  
+- Roost  
+- U-turn  
+
+Volcanion @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Flying  
+EVs: 248 HP / 68 Def / 8 SpA / 184 Spe  
+Modest Nature  
+- Will-O-Wisp  
+- Earth Power  
+- Sludge Bomb  
+- Flamethrower  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Shard  
+- Hone Claws  
+- Triple Axel  
+- Low Kick  
+
+Chesnaught @ Heavy-Duty Boots  
+Ability: Bulletproof  
+Tera Type: Fire  
+EVs: 32 HP / 252 Def / 224 Spe  
+Impish Nature  
+- Body Press  
+- Synthesis  
+- Iron Defense  
+- Drain Punch

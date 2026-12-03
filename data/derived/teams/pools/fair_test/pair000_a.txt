@@ -1,0 +1,59 @@
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- U-turn  
+- Court Change  
+- Low Kick  
+
+Slowking-Galar @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 68 Def / 188 SpD  
+Sassy Nature  
+- Chilly Reception  
+- Ice Beam  
+- Sludge Bomb  
+- Psychic Noise  
+
+Alomomola @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 4 Atk / 252 Def / 252 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Body Slam  
+- Play Rough  
+- Mirror Coat  
+
+Dudunsparce-Three-Segment @ Throat Spray  
+Ability: Serene Grace  
+Tera Type: Normal  
+EVs: 4 Def / 252 SpA / 252 SpD  
+Modest Nature  
+- Stealth Rock  
+- Boomburst  
+- Earth Power  
+- Shadow Ball  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Close Combat  
+- Stone Edge  
+- Heavy Slam  
+
+Meowscarada @ Choice Scarf  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Knock Off  
+- U-turn  
+- Flower Trick

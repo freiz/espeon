@@ -1,0 +1,59 @@
+Rabsca @ Heavy-Duty Boots  
+Ability: Synchronize  
+Tera Type: Fire  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Struggle Bug  
+- Bug Buzz  
+- Memento  
+- Rest  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Sandsear Storm  
+- U-turn  
+- Stone Edge  
+- Earthquake  
+
+Excadrill @ Choice Band  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Earthquake  
+- Rapid Spin  
+- Rock Blast  
+
+Darkrai @ Leftovers  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 Spe  
+Careful Nature  
+- Will-O-Wisp  
+- Dark Pulse  
+- Focus Blast  
+- Ice Beam  
+
+Tyranitar @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Flying  
+EVs: 52 HP / 204 Atk / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Low Kick  
+- Ice Punch  
+- Roar  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- U-turn  
+- Thunderbolt  
+- Thunder  
+- Roost

@@ -1,0 +1,38 @@
+{
+ "commit": "daa43995",
+ "dirty": false,
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_SEARCH_MS": "1000",
+  "ALPHA_SEARCH_THREADS": "4",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1"
+ },
+ "args": {
+  "pool": "data/derived/teams/pools/fair_test",
+  "pairs": 300,
+  "procs": 2,
+  "lanes": 1,
+  "ports": [
+   8000,
+   8001,
+   8002,
+   8003
+  ],
+  "log_dir": "data/eval/paper/E4-leaf-r2",
+  "other": "",
+  "run": "r",
+  "replays": false,
+  "resume": "",
+  "fixed_sides": false,
+  "once": false
+ },
+ "bots": {
+  "s_ismcts": "('search', {'worlds': 32})",
+  "s_ismcts_ma": "('search', {'worlds': 32, 'net_policy': 'both', 'model': 'data/train/v75/runs/r2-gen1-spall', 'belief': None, 'progress': None, 'progress_margin': None, 'opp_mix': None})"
+ }
+}

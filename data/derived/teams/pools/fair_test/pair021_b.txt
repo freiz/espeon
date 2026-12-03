@@ -1,0 +1,59 @@
+Darkrai @ Leftovers  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Dark Pulse  
+- Focus Blast  
+- Sludge Bomb  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Stone Edge  
+- Ruination  
+- Stealth Rock  
+- Heavy Slam  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Trailblaze  
+- Ivy Cudgel  
+- Low Kick  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 120 HP / 192 SpA / 196 Spe  
+Modest Nature  
+- Shadow Ball  
+- Hex  
+- Make It Rain  
+- Focus Blast  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Roost  
+- Stone Edge  
+- Outrage  
+- Extreme Speed  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Ice Spinner  
+- Headlong Rush  
+- Close Combat

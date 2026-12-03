@@ -1,0 +1,63 @@
+Gengar @ Choice Specs  
+Ability: Cursed Body  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Psychic  
+- Sludge Wave  
+- Dazzling Gleam  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 200 HP / 252 Atk / 56 Spe  
+Adamant Nature  
+- Swords Dance  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+IVs: 0 Atk  
+- Defog  
+- Roost  
+- Iron Defense  
+- Body Press  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Fairy  
+EVs: 252 HP / 52 Def / 204 SpD  
+Careful Nature  
+- Protect  
+- Salt Cure  
+- Recover  
+- Stealth Rock  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Electric  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 20 Atk  
+- Thunderclap  
+- Thunderbolt  
+- Draco Meteor  
+- Calm Mind  
+
+Kyurem @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Ice Beam  
+- Freeze-Dry  
+- Earth Power  
+- Substitute

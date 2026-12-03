@@ -1,0 +1,59 @@
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 172 HP / 252 SpA / 84 Spe  
+Modest Nature  
+- Calm Mind  
+- Moonlight  
+- Thunderbolt  
+- Psychic  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Grass  
+EVs: 244 HP / 176 Def / 88 Spe  
+Bold Nature  
+- Stealth Rock  
+- Mortal Spin  
+- Earth Power  
+- Rock Polish  
+
+Samurott-Hisui @ Choice Band  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+- Sacred Sword  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpA  
+Bold Nature  
+- Trick  
+- Make It Rain  
+- Shadow Ball  
+- Dazzling Gleam  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Close Combat  
+- Ice Spinner  
+- Taunt  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Dragon Tail  
+- Extreme Speed  
+- Earthquake  
+- Roost

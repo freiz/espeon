@@ -1,0 +1,59 @@
+Okidogi @ Choice Scarf  
+Ability: Toxic Chain  
+Tera Type: Stellar  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Drain Punch  
+- Gunk Shot  
+- Ice Punch  
+- High Horsepower  
+
+Weavile @ Focus Sash  
+Ability: Pressure  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Triple Axel  
+- Low Kick  
+- Ice Shard  
+
+Dondozo @ Choice Band  
+Ability: Unaware  
+Tera Type: Bug  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Wave Crash  
+- Heavy Slam  
+- Crunch  
+- Earthquake  
+
+Raboot @ Eviolite  
+Ability: Libero  
+Tera Type: Electric  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Flare Blitz  
+- High Jump Kick  
+- Super Fang  
+
+Ogerpon @ Red Card  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Swords Dance  
+- Play Rough  
+- Knock Off  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Stealth Rock  
+- Recover  
+- Body Press  
+- Salt Cure

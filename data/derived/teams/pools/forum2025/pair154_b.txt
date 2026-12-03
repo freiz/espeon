@@ -1,0 +1,57 @@
+Clodsire @ Sitrus Berry  
+Ability: Water Absorb  
+EVs: 184 HP / 1 Atk / 181 Def / 1 SpA / 140 SpD / 1 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Toxic Spikes  
+- Body Press  
+- Recover  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+EVs: 1 HP / 252 Atk / 1 Def / 1 SpD / 252 Spe  
+Adamant Nature  
+- Agility  
+- Drain Punch  
+- Fire Punch  
+- Protect  
+
+Skeledirge @ Leftovers  
+Ability: Unaware  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Torch Song  
+- Shadow Ball  
+- Protect  
+- Earth Power  
+
+Zamazenta @ Clear Amulet  
+Ability: Dauntless Shield  
+EVs: 124 HP / 1 Atk / 172 Def / 84 SpD / 127 Spe  
+Impish Nature  
+- Body Press  
+- Iron Defense  
+- Protect  
+- Iron Head  
+
+Amoonguss @ Leftovers  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 248 HP / 200 Def / 60 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Foul Play  
+- Giga Drain  
+- Sludge Bomb  
+- Clear Smog  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 HP / 1 Atk / 248 Def / 1 SpA / 1 SpD / 4 Spe  
+- Knock Off  
+- Rapid Spin  
+- Headlong Rush  
+- Ice Spinner

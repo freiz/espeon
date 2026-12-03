@@ -1,0 +1,59 @@
+Garchomp @ Loaded Dice  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Fire Fang  
+- Earthquake  
+- Dragon Tail  
+- Spikes  
+
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Knock Off  
+- Flower Trick  
+- Low Kick  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 8 HP / 248 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Close Combat  
+- Play Rough  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Normal  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Wish  
+- Protect  
+- Alluring Voice  
+
+Slowking-Galar @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Sludge Bomb  
+- Trick  
+- Psychic Noise  
+- Future Sight  
+
+Rotom-Heat @ Rocky Helmet  
+Ability: Levitate  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Will-O-Wisp  
+- Volt Switch  
+- Overheat

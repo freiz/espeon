@@ -1,0 +1,59 @@
+Clefable @ Covert Cloak  
+Ability: Magic Guard  
+Tera Type: Fire  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Stealth Rock  
+- Moonlight  
+- Calm Mind  
+- Moonblast  
+
+Clodsire @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Earthquake  
+- Toxic  
+- Recover  
+- Poison Jab  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+Tera Type: Ghost  
+EVs: 252 HP / 232 Def / 24 Spe  
+Impish Nature  
+- Spikes  
+- Roost  
+- Iron Defense  
+- Drill Peck  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Low Kick  
+- Ice Shard  
+- Icicle Crash  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Giga Drain  
+- Earth Power  
+- Leaf Storm  
+- Fickle Beam  
+
+Raging Bolt @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 72 HP / 252 SpA / 184 Spe  
+Modest Nature  
+- Volt Switch  
+- Thunderclap  
+- Weather Ball  
+- Calm Mind

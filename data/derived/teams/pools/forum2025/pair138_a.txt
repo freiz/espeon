@@ -1,0 +1,60 @@
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 160 HP / 252 Atk / 96 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Swords Dance  
+- Kowtow Cleave  
+- Iron Head  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Fairy  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Hurricane  
+- Discharge  
+- U-turn  
+- Roost  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Grass  
+EVs: 176 HP / 68 Def / 252 SpA / 12 Spe  
+Modest Nature  
+- Moonblast  
+- Psychic Noise  
+- Surf  
+- Flip Turn  
+
+Clodsire @ Shuca Berry  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Counter  
+- Earthquake  
+- Recover  
+- Toxic  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+
+Deoxys-Speed @ Choice Specs  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 40 HP / 248 SpA / 220 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Psycho Boost  
+- Focus Blast  
+- Shadow Ball  
+- Trick

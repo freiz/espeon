@@ -1,0 +1,62 @@
+Arcanine-Hisui @ Choice Band  
+Ability: Rock Head  
+Tera Type: Normal  
+EVs: 252 Atk / 24 SpD / 232 Spe  
+Jolly Nature  
+- Head Smash  
+- Flare Blitz  
+- Extreme Speed  
+- Stealth Rock  
+
+Sinistcha-Masterpiece @ Leftovers  
+Ability: Heatproof  
+Tera Type: Steel  
+EVs: 252 HP / 160 Def / 96 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Matcha Gotcha  
+- Strength Sap  
+- Shadow Ball  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk / 0 Spe  
+- Future Sight  
+- Chilly Reception  
+- Ice Beam  
+- Sludge Bomb  
+
+Zamazenta @ Heavy-Duty Boots  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 84 HP / 252 Atk / 172 Spe  
+Jolly Nature  
+- Crunch  
+- Stone Edge  
+- Close Combat  
+- Heavy Slam  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 232 HP / 20 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ice Spinner  
+- Earthquake  
+- Rapid Spin  
+
+Tornadus-Therian @ Life Orb  
+Ability: Regenerator  
+Tera Type: Dark  
+EVs: 16 HP / 252 SpA / 240 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Dark Pulse  
+- Hurricane  
+- Taunt

@@ -1,0 +1,59 @@
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 248 HP / 12 Def / 248 SpD  
+Careful Nature  
+- Earthquake  
+- Rapid Spin  
+- Ice Spinner  
+- Knock Off  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 168 Atk / 88 SpA / 252 Spe  
+Hasty Nature  
+- Protect  
+- Earth Power  
+- Substitute  
+- Blizzard  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Spikes  
+- Mortal Spin  
+- Power Gem  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Whirlwind  
+- Ruination  
+- Spikes  
+- Sleep Talk  
+
+Gholdengo @ Heavy-Duty Boots  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 252 HP / 184 Def / 40 SpA / 32 Spe  
+Modest Nature  
+- Shadow Ball  
+- Make It Rain  
+- Thunder Wave  
+- Recover  
+
+Araquanid @ Custap Berry  
+Ability: Water Bubble  
+Tera Type: Water  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Endure  
+- Sticky Web  
+- Hydro Pump  
+- Endeavor

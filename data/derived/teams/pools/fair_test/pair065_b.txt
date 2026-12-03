@@ -1,0 +1,59 @@
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 192 HP / 72 SpA / 244 Spe  
+Timid Nature  
+- Overheat  
+- Weather Ball  
+- Flamethrower  
+- Will-O-Wisp  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 SpD  
+Quiet Nature  
+- Psychic Noise  
+- Draining Kiss  
+- Trick Room  
+- Mystical Fire  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Fairy  
+EVs: 252 Atk / 8 SpD / 248 Spe  
+Jolly Nature  
+- Fire Punch  
+- Headlong Rush  
+- Ice Punch  
+- Facade  
+
+Walking Wake @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 244 SpA / 12 SpD / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Draco Meteor  
+- Flamethrower  
+- Hydro Pump  
+
+Great Tusk @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 28 HP / 132 Atk / 252 SpD / 96 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Head Smash  
+- Headlong Rush  
+- Stealth Rock  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Electric  
+EVs: 248 HP / 8 Def / 252 SpA  
+Modest Nature  
+- Weather Ball  
+- Dragon Pulse  
+- Draco Meteor  
+- Thunderclap

@@ -1,0 +1,59 @@
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 4 HP / 252 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Wish  
+- Scald  
+- Aqua Jet  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- U-turn  
+- Knock Off  
+- Wood Hammer  
+- Grassy Glide  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Stealth Rock  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- U-turn  
+- Fire Blast  
+- Shadow Ball  
+- Flamethrower  
+
+Slowking-Galar @ Icy Rock  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Psychic Noise  
+- Sludge Bomb  
+- Toxic  
+- Flamethrower  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Iron Head  
+- Kowtow Cleave  
+- Swords Dance  
+- Low Kick

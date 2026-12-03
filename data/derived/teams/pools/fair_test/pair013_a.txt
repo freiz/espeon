@@ -1,0 +1,59 @@
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Rock  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Power Gem  
+- Earth Power  
+- Toxic  
+- Stealth Rock  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Razor Shell  
+- Sucker Punch  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Acrobatics  
+- Dragon Dance  
+- Outrage  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Bold Nature  
+- Earthquake  
+- Ruination  
+- Rest  
+- Sleep Talk  
+
+Slowking-Galar @ Leftovers  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 16 Def / 244 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Chilly Reception  
+- Future Sight  
+- Sludge Wave  
+
+Weavile @ Focus Sash  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Knock Off  
+- Ice Shard  
+- Low Kick

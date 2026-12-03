@@ -1,0 +1,64 @@
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 8 HP / 4 Def / 244 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Hydro Steam  
+- Dragon Pulse  
+- Flamethrower  
+- Draco Meteor  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 248 HP / 20 Def / 240 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Weather Ball  
+- Will-O-Wisp  
+- Encore  
+- Healing Wish  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 120 HP / 252 SpA / 4 SpD / 132 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Draco Meteor  
+- Weather Ball  
+- Thunderclap  
+- Volt Switch  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 248 HP / 4 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Stealth Rock  
+- Rapid Spin  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Fire  
+EVs: 248 HP / 208 Def / 52 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Dazzling Gleam  
+- Mystical Fire  
+- Future Sight  
+- Healing Wish  
+
+Slither Wing @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Close Combat  
+- Flare Blitz  
+- First Impression

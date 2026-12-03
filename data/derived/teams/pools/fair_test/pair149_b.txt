@@ -1,0 +1,59 @@
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Water  
+EVs: 252 HP / 252 Atk / 4 Spe  
+Adamant Nature  
+- Knock Off  
+- U-turn  
+- Bullet Punch  
+- Close Combat  
+
+Landorus-Therian @ Expert Belt  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Earthquake  
+- Taunt  
+- Fling  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Volt Switch  
+- Thunderclap  
+- Thunderbolt  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Spikes  
+- Synthesis  
+- Swords Dance  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Court Change  
+- Sucker Punch  
+- Pyro Ball  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 200 Def / 56 SpD  
+Relaxed Nature  
+- Flamethrower  
+- Sludge Bomb  
+- Chilly Reception  
+- Ice Beam

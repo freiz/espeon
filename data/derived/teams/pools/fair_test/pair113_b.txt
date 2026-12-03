@@ -1,0 +1,59 @@
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Ivy Cudgel  
+- U-turn  
+- Play Rough  
+- Synthesis  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Salt Cure  
+- Stealth Rock  
+- Protect  
+- Recover  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 248 HP / 4 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Temper Flare  
+- Ice Spinner  
+
+Dragonite @ Loaded Dice  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Ice Spinner  
+- Dragon Dance  
+- Earthquake  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Flamethrower  
+- U-turn  
+- Roar  
+- Roost  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Psychic  
+- Psyshock

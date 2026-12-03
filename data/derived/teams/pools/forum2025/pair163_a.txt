@@ -1,0 +1,64 @@
+Heatran @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Ghost  
+EVs: 248 HP / 220 Def / 40 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Rest  
+- Lava Plume  
+- Stealth Rock  
+- Will-O-Wisp  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 244 HP / 252 Def / 12 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Fickle Beam  
+- Giga Drain  
+- Earth Power  
+- Nasty Plot  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Flamethrower  
+- Soft-Boiled  
+- Seismic Toss  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Wish  
+- Protect  
+- Scald  
+- Flip Turn  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Steel  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Careful Nature  
+- Protect  
+- Spikes  
+- Knock Off  
+- Toxic  
+
+Corviknight @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 72 HP / 240 Def / 196 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Roost  
+- Iron Defense  
+- Body Press  
+- Defog

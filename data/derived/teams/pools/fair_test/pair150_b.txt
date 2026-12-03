@@ -1,0 +1,59 @@
+Clodsire @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 248 HP / 8 Atk / 252 SpD  
+Careful Nature  
+- Poison Jab  
+- Recover  
+- Curse  
+- Spikes  
+
+Toxapex @ Leftovers  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 124 Def / 132 SpD  
+Calm Nature  
+- Poison Jab  
+- Infestation  
+- Baneful Bunker  
+- Recover  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Protect  
+- Roost  
+- Iron Defense  
+- Body Press  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Crunch  
+- Rest  
+- Sleep Talk  
+- Curse  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Magic Guard  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpA  
+Relaxed Nature  
+- Stealth Rock  
+- Knock Off  
+- Flamethrower  
+- Moonblast  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 252 HP / 252 Def  
+Impish Nature  
+- Knock Off  
+- Protect  
+- Toxic  
+- Substitute

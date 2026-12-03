@@ -1,0 +1,61 @@
+Volcanion @ Assault Vest  
+Ability: Water Absorb  
+Tera Type: Fairy  
+EVs: 160 Def / 80 SpA / 64 SpD / 204 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Steam Eruption  
+- Fire Spin  
+- Sludge Bomb  
+- Body Press  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Taunt  
+- Calm Mind  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 248 HP / 236 SpD / 24 Spe  
+Careful Nature  
+- Stealth Rock  
+- Earthquake  
+- Knock Off  
+- Rapid Spin  
+
+Kyurem @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 168 Atk / 88 SpA / 252 Spe  
+Hasty Nature  
+- Icicle Spear  
+- Freeze-Dry  
+- Earth Power  
+- Dragon Dance  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Electric  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Crunch  
+- Heavy Slam  
+- Stone Edge  
+
+Tornadus-Therian @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 8 Def / 32 SpD / 216 Spe  
+Timid Nature  
+- Bleakwind Storm  
+- U-turn  
+- Knock Off  
+- Taunt

@@ -1,0 +1,59 @@
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Flying  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Spikes  
+- Mortal Spin  
+- Mud Shot  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 124 Def / 132 SpA / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Dazzling Gleam  
+- Whirlwind  
+- Energy Ball  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Swords Dance  
+- Close Combat  
+- Destiny Bond  
+- Moonblast  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Acrobatics  
+- Dragon Dance  
+- Roost  
+
+Ogerpon-Cornerstone @ Cornerstone Mask  
+Ability: Sturdy  
+Tera Type: Rock  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Low Kick  
+- Power Whip  
+
+Gholdengo @ Covert Cloak  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Shadow Ball  
+- Dazzling Gleam  
+- Recover  
+- Nasty Plot

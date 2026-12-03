@@ -1,0 +1,61 @@
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Poison  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Spikes  
+- Earthquake  
+- Whirlwind  
+- Ruination  
+
+Sinistcha @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Matcha Gotcha  
+- Shadow Ball  
+- Strength Sap  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 52 Def / 204 SpD  
+Careful Nature  
+- Stealth Rock  
+- Salt Cure  
+- Recover  
+- Protect  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Flamethrower  
+- Roar  
+- Will-O-Wisp  
+- Roost  
+
+Okidogi @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Grass  
+EVs: 252 HP / 160 SpD / 96 Spe  
+Careful Nature  
+- Bulk Up  
+- Drain Punch  
+- Knock Off  
+- Poison Jab  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Low Kick  
+- Roost  
+- Extreme Speed  
+- Dragon Tail

@@ -1,0 +1,59 @@
+Manaphy @ Leftovers  
+Ability: Hydration  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Tail Glow  
+- Ice Beam  
+- Surf  
+- Energy Ball  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Substitute  
+- Fiery Dance  
+- Sludge Wave  
+- Whirlwind  
+
+Kingambit @ Air Balloon  
+Ability: Supreme Overlord  
+Tera Type: Fire  
+EVs: 108 HP / 252 Atk / 148 Spe  
+Adamant Nature  
+- Iron Head  
+- Swords Dance  
+- Kowtow Cleave  
+- Sucker Punch  
+
+Spidops @ Heavy-Duty Boots  
+Ability: Insomnia  
+Tera Type: Bug  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Sticky Web  
+- Spikes  
+- Block  
+- Knock Off  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Make It Rain  
+- Nasty Plot  
+- Trick  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+- Knock Off

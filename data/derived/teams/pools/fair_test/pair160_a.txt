@@ -1,0 +1,59 @@
+Clodsire @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Psychic  
+EVs: 248 HP / 8 Def / 252 SpD  
+Sassy Nature  
+- Haze  
+- Recover  
+- Liquidation  
+- Stealth Rock  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Rest  
+- Sleep Talk  
+- Curse  
+- Avalanche  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Protect  
+- Tickle  
+- Flip Turn  
+- Mirror Coat  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Flamethrower  
+- Flare Blitz  
+- U-turn  
+- Will-O-Wisp  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 248 HP / 136 Def / 124 SpD  
+Bold Nature  
+- Toxic  
+- Haze  
+- Recover  
+- Infestation  
+
+Blissey @ Heavy-Duty Boots  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 252 Def / 4 SpA / 252 SpD  
+Calm Nature  
+- Stealth Rock  
+- Seismic Toss  
+- Grass Knot  
+- Flamethrower

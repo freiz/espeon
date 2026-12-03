@@ -1,0 +1,48 @@
+{
+ "ladder people": {
+  "decisions": 311,
+  "missing": 0,
+  "games": 40,
+  "puct": -1.7005,
+  "rm": -2.3355,
+  "e1_prior": -1.305,
+  "rm_minus_puct": {
+   "mean": -0.635,
+   "ci95": [
+    -0.7777,
+    -0.4856
+   ]
+  },
+  "floors": {
+   "puct": 20,
+   "rm": 19
+  },
+  "iterations_median": {
+   "puct": 1610.0,
+   "rm": 1608.0
+  }
+ },
+ "Kakuna (Metamon)": {
+  "decisions": 235,
+  "missing": 25,
+  "games": 41,
+  "puct": -2.1765,
+  "rm": -2.6787,
+  "e1_prior": -1.5937,
+  "rm_minus_puct": {
+   "mean": -0.5022,
+   "ci95": [
+    -0.6442,
+    -0.3547
+   ]
+  },
+  "floors": {
+   "puct": 30,
+   "rm": 30
+  },
+  "iterations_median": {
+   "puct": 1608.0,
+   "rm": 1608.0
+  }
+ }
+}

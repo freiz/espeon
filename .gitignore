@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+/rust/**/target/
+/vendor
+# (built by conftest.py at the start of a test session)
+/tests/fixtures/tiny_net/best.safetensors*
+# (Foul Play's checkout, made by scripts/setup_foul_play.py; our patch is in foul-play-patch/)
+/external/foul-play/
+# data/ is the code's data root: only the released files are tracked; everything a run writes is
+# ignored (see README)
+/data/*
+!/data/eval/
+/data/eval/*
+!/data/eval/paper/
+!/data/derived/
+/data/derived/*
+!/data/derived/teams/
+/data/derived/teams/*
+!/data/derived/teams/pools/
+/data/derived/teams/pools/*
+!/data/derived/teams/pools/fair_test/
+!/data/derived/teams/pools/forum2025/
+.env

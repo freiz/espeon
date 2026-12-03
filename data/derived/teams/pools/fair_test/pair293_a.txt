@@ -1,0 +1,59 @@
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Rapid Spin  
+- Ice Spinner  
+
+Rillaboom @ Terrain Extender  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- U-turn  
+- Wood Hammer  
+- Swords Dance  
+- Grassy Glide  
+
+Basculegion @ Mystic Water  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Flip Turn  
+- Wave Crash  
+- Aqua Jet  
+- Phantom Force  
+
+Clefable @ Leftovers  
+Ability: Magic Guard  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Calm Mind  
+- Moonblast  
+- Knock Off  
+- Flamethrower  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Trick  
+- Make It Rain  
+- Shadow Ball  
+- Focus Blast  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 40 Atk / 216 Def / 4 SpD  
+Impish Nature  
+- Iron Defense  
+- Roost  
+- Defog  
+- U-turn

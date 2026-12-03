@@ -1,0 +1,125 @@
+{
+ "commit": "2dff90c7",
+ "dirty": false,
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1"
+ },
+ "args": {
+  "opp_a": {
+   "kind": "metamon",
+   "agent": "Kakuna",
+   "temperature": null,
+   "gpu": true,
+   "login_wait": 45,
+   "attention": "flash"
+  },
+  "opp_b": {
+   "kind": "foulplay",
+   "search_ms": 1000,
+   "parallelism": 4
+  },
+  "n_pairs": 300,
+  "pool": "data/derived/teams/pools/fair_test",
+  "port": 8010,
+  "lanes": 2,
+  "seed": 0,
+  "pairs": true,
+  "resume": "",
+  "run_dir": "data/eval/paper/E14/external/20261127-141702_metamon_Kakuna_vs_foulplay1000x4",
+  "server": "vendor/pokemon-showdown-logged"
+ },
+ "bots": {
+  "metamon_Kakuna": "'baseline'",
+  "foulplay1000x4": "'baseline'"
+ },
+ "resumes": [
+  {
+   "commit": "f7994862",
+   "dirty": false,
+   "env": {
+    "ALPHA_BELIEF": "setmodel",
+    "ALPHA_GAME_TIMEOUT": "7200",
+    "ALPHA_ML": "0.005,0.03,0.5,0",
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+    "ALPHA_YIELD_LADDER": "1"
+   },
+   "args": {
+    "opp_a": {
+     "kind": "metamon",
+     "agent": "Kakuna",
+     "temperature": null,
+     "gpu": true,
+     "login_wait": 45,
+     "attention": "flash"
+    },
+    "opp_b": {
+     "kind": "foulplay",
+     "search_ms": 1000,
+     "parallelism": 4
+    },
+    "n_pairs": 300,
+    "pool": "data/derived/teams/pools/fair_test",
+    "port": 8010,
+    "lanes": 2,
+    "seed": 0,
+    "pairs": true,
+    "resume": "data/eval/paper/E14/20261127-141702_metamon_Kakuna_vs_foulplay1000x4.jsonl",
+    "run_dir": "data/eval/paper/E14/external/20261127-213158_metamon_Kakuna_vs_foulplay1000x4",
+    "server": "vendor/pokemon-showdown-logged"
+   },
+   "bots": {
+    "metamon_Kakuna": "'baseline'",
+    "foulplay1000x4": "'baseline'"
+   }
+  },
+  {
+   "commit": "f7994862",
+   "dirty": false,
+   "env": {
+    "ALPHA_BELIEF": "setmodel",
+    "ALPHA_GAME_TIMEOUT": "7200",
+    "ALPHA_ML": "0.005,0.03,0.5,0",
+    "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+    "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+    "ALPHA_YIELD_LADDER": "1"
+   },
+   "args": {
+    "opp_a": {
+     "kind": "metamon",
+     "agent": "Kakuna",
+     "temperature": null,
+     "gpu": true,
+     "login_wait": 45,
+     "attention": "flash"
+    },
+    "opp_b": {
+     "kind": "foulplay",
+     "search_ms": 1000,
+     "parallelism": 4
+    },
+    "n_pairs": 300,
+    "pool": "data/derived/teams/pools/fair_test",
+    "port": 8010,
+    "lanes": 2,
+    "seed": 0,
+    "pairs": true,
+    "resume": "data/eval/paper/E14/20261127-141702_metamon_Kakuna_vs_foulplay1000x4.jsonl",
+    "run_dir": "data/eval/paper/E14/external/20261127-213301_metamon_Kakuna_vs_foulplay1000x4",
+    "server": "vendor/pokemon-showdown-logged"
+   },
+   "bots": {
+    "metamon_Kakuna": "'baseline'",
+    "foulplay1000x4": "'baseline'"
+   }
+  }
+ ]
+}

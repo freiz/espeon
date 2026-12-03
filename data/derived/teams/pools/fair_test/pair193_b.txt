@@ -1,0 +1,59 @@
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Grass  
+EVs: 248 HP / 244 Def / 16 Spe  
+Bold Nature  
+- Hurricane  
+- Thunder Wave  
+- Roost  
+- U-turn  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 52 HP / 252 SpA / 204 Spe  
+Modest Nature  
+- Trick  
+- Focus Blast  
+- Shadow Ball  
+- Make It Rain  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave  
+- Sucker Punch  
+
+Alomomola @ Lagging Tail  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Wish  
+- Protect  
+- Mirror Coat  
+- Body Slam  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 216 HP / 252 Def / 40 Spe  
+Impish Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Headlong Rush  
+- Close Combat  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 104 HP / 252 Def / 152 Spe  
+Jolly Nature  
+- Close Combat  
+- Crunch  
+- Ice Fang  
+- Iron Defense

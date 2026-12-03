@@ -1,0 +1,61 @@
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 128 Def / 128 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Light Screen  
+- Reflect  
+- Parting Shot  
+- Taunt  
+
+Zamazenta @ Chesto Berry  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Iron Defense  
+- Crunch  
+- Rest  
+
+Iron Crown @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 HP / 40 Def / 116 SpD / 100 Spe  
+Jolly Nature  
+IVs: 20 Atk  
+- Stored Power  
+- Focus Blast  
+- Iron Defense  
+- Calm Mind  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 20 Atk  
+- Thunderclap  
+- Thunderbolt  
+- Dragon Pulse  
+- Calm Mind  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Power Whip  
+- Trailblaze  
+- Swords Dance  
+
+Glimmora @ Red Card  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Earth Power  
+- Mortal Spin  
+- Spikes  
+- Stealth Rock

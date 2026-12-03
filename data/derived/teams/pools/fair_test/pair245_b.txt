@@ -1,0 +1,59 @@
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Dark  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Low Kick  
+- Ice Beam  
+- Psyshock  
+- Expanding Force  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 244 HP / 252 Atk / 12 Spe  
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Iron Head  
+- Low Kick  
+
+Samurott-Hisui @ Black Glasses  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 160 HP / 32 Atk / 248 SpD / 68 Spe  
+Adamant Nature  
+- Ceaseless Edge  
+- Razor Shell  
+- Sucker Punch  
+- Flip Turn  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Stealth Rock  
+- U-turn  
+- Taunt  
+- Grass Knot  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Shadow Ball  
+- Trick  
+- Thunderbolt  
+- Make It Rain  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 152 Atk / 104 SpA / 252 Spe  
+Naive Nature  
+- Knock Off  
+- Moonblast  
+- Vacuum Wave  
+- Close Combat

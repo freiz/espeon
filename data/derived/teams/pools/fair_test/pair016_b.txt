@@ -1,0 +1,59 @@
+Darkrai @ Choice Specs  
+Ability: Bad Dreams  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Trick  
+- Sludge Bomb  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Fire  
+EVs: 248 HP / 216 Def / 44 Spe  
+Impish Nature  
+- Stealth Rock  
+- Spikes  
+- Poison Jab  
+- Earthquake  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Flip Turn  
+- Wish  
+- Aqua Jet  
+- Protect  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Brave Bird  
+- U-turn  
+- Iron Head  
+- Roost  
+
+Weezing-Galar @ Leftovers  
+Ability: Neutralizing Gas  
+Tera Type: Electric  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+- Pain Split  
+- Will-O-Wisp  
+- Strange Steam  
+- Destiny Bond  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Encore  
+- Knock Off  
+- Synthesis

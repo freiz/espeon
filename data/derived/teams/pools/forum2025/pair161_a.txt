@@ -1,0 +1,65 @@
+Araquanid @ Leftovers  
+Ability: Water Bubble  
+Tera Type: Ghost  
+EVs: 252 HP / 216 Atk / 40 Def  
+Adamant Nature  
+IVs: 0 SpA  
+- Sticky Web  
+- Liquidation  
+- Leech Life  
+- Substitute  
+
+Kleavor @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+IVs: 0 SpA  
+- Stone Axe  
+- U-turn  
+- Fury Cutter  
+- Night Slash  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 172 HP / 252 Atk / 84 Spe  
+Adamant Nature  
+IVs: 0 SpA  
+- Ceaseless Edge  
+- Razor Shell  
+- Sacred Sword  
+- X-Scissor  
+
+Glimmora @ Black Sludge  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 0 Atk  
+- Power Gem  
+- Sludge Wave  
+- Mortal Spin  
+- Earth Power  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Hex  
+- Thunder Wave  
+- Recover  
+- Make It Rain  
+
+Sinistcha @ Leftovers  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 160 Def / 96 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Matcha Gotcha  
+- Hex  
+- Strength Sap

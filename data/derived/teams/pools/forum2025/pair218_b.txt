@@ -1,0 +1,61 @@
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 248 HP / 176 Def / 84 SpA  
+Modest Nature  
+IVs: 0 Atk  
+- Fickle Beam  
+- Recover  
+- Nasty Plot  
+- Giga Drain  
+
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Ground  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Wish  
+- Protect  
+- Scald  
+- Flip Turn  
+
+Latias @ Leftovers  
+Ability: Levitate  
+Tera Type: Fairy  
+EVs: 112 HP / 252 SpD / 144 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Thunder Wave  
+- Alluring Voice  
+- Draco Meteor  
+- Mist Ball  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+Tera Type: Flying  
+EVs: 252 HP / 56 SpA / 200 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Protect  
+- Magma Storm  
+- Earth Power  
+- Taunt  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Dragon Dance  
+- Extreme Speed  
+- Earthquake  
+- Roost  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+EVs: 88 HP / 252 Atk / 168 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Iron Head  
+- Earthquake  
+- Volt Switch

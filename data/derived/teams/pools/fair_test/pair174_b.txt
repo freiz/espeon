@@ -1,0 +1,59 @@
+Roaring Moon @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Acrobatics  
+- Fire Fang  
+- Outrage  
+
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 248 HP / 8 Def / 252 SpD  
+Relaxed Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Lava Plume  
+- Will-O-Wisp  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rapid Spin  
+- Ice Spinner  
+- Bulk Up  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 Def / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flamethrower  
+- Dragon Pulse  
+- Draco Meteor  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Weather Ball  
+- Volt Switch  
+- Thunderclap  
+- Draco Meteor  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 204 Def / 56 SpD  
+Bold Nature  
+- Nuzzle  
+- Pain Split  
+- Psychic Noise  
+- Healing Wish

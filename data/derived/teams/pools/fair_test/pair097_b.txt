@@ -1,0 +1,59 @@
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- U-turn  
+- Wood Hammer  
+- Knock Off  
+- Grassy Glide  
+
+Tyranitar @ Heavy-Duty Boots  
+Ability: Sand Stream  
+Tera Type: Ghost  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+- Knock Off  
+- Ice Beam  
+- Fire Blast  
+- Dragon Tail  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Razor Shell  
+- Ceaseless Edge  
+- Sacred Sword  
+- Sucker Punch  
+
+Slowking-Galar @ Colbur Berry  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Sludge Bomb  
+- Chilly Reception  
+- Flamethrower  
+- Toxic  
+
+Excadrill @ Leftovers  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Swords Dance  
+- Earthquake  
+- Rock Slide  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Ghost  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Ice Fang  
+- Reflect  
+- Close Combat  
+- Crunch

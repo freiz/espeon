@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- Weather Ball  
+- Roost  
+- Knock Off  
+- Hurricane  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Knock Off  
+- Acrobatics  
+- Roost  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Magic Guard  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Protect  
+- Thunder Wave  
+- Moonblast  
+- Knock Off  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 248 HP / 160 Def / 100 SpA  
+Quiet Nature  
+- Drain Punch  
+- Psychic  
+- Hyperspace Fury  
+- Zen Headbutt  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ground  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Knock Off  
+- Stealth Rock  
+- Rapid Spin  
+- Earthquake  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+- Hurricane  
+- Roost  
+- Volt Switch  
+- Ancient Power

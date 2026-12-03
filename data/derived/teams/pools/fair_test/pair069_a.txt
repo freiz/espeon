@@ -1,0 +1,59 @@
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Water  
+EVs: 64 HP / 252 Atk / 192 Spe  
+Adamant Nature  
+- Protect  
+- Toxic  
+- Spikes  
+- Earthquake  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def  
+Bold Nature  
+- Trick  
+- Shadow Ball  
+- Dazzling Gleam  
+- Make It Rain  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Extreme Speed  
+- Roost  
+- Earthquake  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Relaxed Nature  
+- Stealth Rock  
+- Throat Chop  
+- Whirlwind  
+- Stone Edge  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Ice Beam  
+- Knock Off  
+- Dark Pulse  
+- Trick  
+
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Fang  
+- Heavy Slam  
+- Crunch  
+- Close Combat

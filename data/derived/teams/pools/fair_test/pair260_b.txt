@@ -1,0 +1,59 @@
+Tinkaton @ Air Balloon  
+Ability: Pickpocket  
+Tera Type: Water  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- Ice Hammer  
+- Thunder Wave  
+- Stealth Rock  
+- Play Rough  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Poison  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Razor Shell  
+- Sucker Punch  
+- Ceaseless Edge  
+- Knock Off  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Rapid Spin  
+- Ice Spinner  
+- Knock Off  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Water  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Roost  
+- Volt Switch  
+- Heat Wave  
+- Hurricane  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Flamethrower  
+- Shadow Ball  
+- Hex  
+- Draco Meteor  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Future Sight  
+- Chilly Reception  
+- Flamethrower  
+- Sludge Bomb

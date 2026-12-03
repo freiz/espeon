@@ -1,0 +1,59 @@
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Shadow Ball  
+- U-turn  
+- Phantom Force  
+- Draco Meteor  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Dragon Dance  
+- Ice Spinner  
+- Roost  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Stealth Rock  
+- Rapid Spin  
+- Earthquake  
+
+Goodra-Hisui @ Assault Vest  
+Ability: Sap Sipper  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Quiet Nature  
+- Ice Beam  
+- Draco Meteor  
+- Acid Spray  
+- Knock Off  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Thunderbolt  
+- Moonblast  
+- Vacuum Wave  
+- Taunt  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Flying  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Roost  
+- Body Press  
+- Defog  
+- Iron Head

@@ -1,0 +1,61 @@
+Iron Hands @ Life Orb  
+Ability: Quark Drive  
+Tera Type: Fire  
+EVs: 252 Atk / 172 SpD / 84 Spe  
+Adamant Nature  
+- Wild Charge  
+- Drain Punch  
+- Ice Punch  
+- Stomping Tantrum  
+
+Alomomola (F) @ Heavy-Duty Boots  
+Ability: Regenerator  
+Level: 99  
+Tera Type: Ghost  
+EVs: 4 Atk / 252 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Spe  
+- Wish  
+- Flip Turn  
+- Body Slam  
+- Protect  
+
+Latios @ Soul Dew  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Psychic Noise  
+- Flip Turn  
+- Recover  
+
+Rillaboom (M) @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Grassy Glide  
+- Wood Hammer  
+- U-turn  
+- Knock Off  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Fairy  
+EVs: 248 HP / 248 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- Roar  
+- U-turn  
+- Roost

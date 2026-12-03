@@ -1,0 +1,62 @@
+Keldeo @ Choice Specs  
+Ability: Justified  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Flip Turn  
+- Hydro Pump  
+- Secret Sword  
+- Vacuum Wave  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Headlong Rush  
+- Ice Spinner  
+- Rapid Spin  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 216 SpD / 44 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Chilly Reception  
+- Future Sight  
+- Psychic Noise  
+- Sludge Bomb  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ice  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Stealth Rock  
+- U-turn  
+- Weather Ball  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Focus Blast  
+- Make It Rain  
+- Shadow Ball  
+- Trick  
+
+Darkrai @ Expert Belt  
+Ability: Bad Dreams  
+Tera Type: Poison  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Ice Beam  
+- Nasty Plot  
+- Sludge Bomb

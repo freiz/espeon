@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 252 SpA / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Moonblast  
+- Snowscape  
+- Encore  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Dark  
+EVs: 220 Atk / 36 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Earthquake  
+- Substitute  
+- Acrobatics  
+
+Maushold-Four @ Wide Lens  
+Ability: Technician  
+Tera Type: Normal  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Bite  
+- Population Bomb  
+- Encore  
+- Tidy Up  
+
+Cloyster @ White Herb  
+Ability: Skill Link  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Naughty Nature  
+- Rock Blast  
+- Ice Shard  
+- Icicle Spear  
+- Shell Smash  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Bulk Up  
+- Knock Off  
+- Close Combat  
+
+Latias @ Weakness Policy  
+Ability: Levitate  
+Tera Type: Steel  
+EVs: 252 SpA / 184 SpD / 72 Spe  
+Calm Nature  
+- Agility  
+- Calm Mind  
+- Stored Power  
+- Psyshock

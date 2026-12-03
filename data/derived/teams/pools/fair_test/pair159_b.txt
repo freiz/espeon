@@ -1,0 +1,59 @@
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Make It Rain  
+- Dazzling Gleam  
+- Focus Blast  
+- Thunderbolt  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Psychic Noise  
+- Sludge Bomb  
+- Future Sight  
+- Psyshock  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 232 HP / 24 Atk / 252 Spe  
+Jolly Nature  
+- Crunch  
+- Body Press  
+- Close Combat  
+- Ice Fang  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Taunt  
+- Spikes  
+- Ruination  
+
+Sinistcha @ Leftovers  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 200 HP / 192 Def / 100 SpA / 16 SpD  
+Modest Nature  
+- Matcha Gotcha  
+- Calm Mind  
+- Shadow Ball  
+- Strength Sap  
+
+Maushold-Four @ Wide Lens  
+Ability: Technician  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Population Bomb  
+- Tidy Up  
+- Bite  
+- U-turn

@@ -1,0 +1,59 @@
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ivy Cudgel  
+- U-turn  
+- Encore  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Fairy  
+EVs: 248 HP / 16 Def / 244 SpD  
+Impish Nature  
+- Stealth Rock  
+- Salt Cure  
+- Protect  
+- Iron Defense  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 16 Atk / 152 SpD / 88 Spe  
+Jolly Nature  
+- Knock Off  
+- Earthquake  
+- Volt Switch  
+- Earth Power  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 140 HP / 252 Atk / 116 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Swords Dance  
+- Iron Head  
+- Lash Out  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Roost  
+- U-turn  
+- Roar  
+- Flamethrower  
+
+Zamazenta @ Life Orb  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 68 HP / 16 Atk / 252 Def / 172 Spe  
+Jolly Nature  
+- Ice Fang  
+- Close Combat  
+- Crunch  
+- Roar

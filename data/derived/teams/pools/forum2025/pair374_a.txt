@@ -1,0 +1,60 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Steel  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Hurricane  
+- Surf  
+- Roost  
+- U-turn  
+
+Toxicroak @ Rocky Helmet  
+Ability: Dry Skin  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Drain Punch  
+- Knock Off  
+- Taunt  
+- Toxic  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Water  
+EVs: 248 HP / 108 Atk / 152 SpD  
+Adamant Nature  
+- Bullet Punch  
+- Knock Off  
+- Swords Dance  
+- U-turn  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 HP / 72 Def / 184 SpD  
+Impish Nature  
+- Stealth Rock  
+- Rapid Spin  
+- Earthquake  
+- Knock Off  
+
+Basculegion-F @ Choice Specs  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Hydro Pump  
+- Surf  
+- Shadow Ball  
+- Ice Beam  
+
+Raging Bolt @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 248 HP / 232 SpA / 28 Spe  
+Modest Nature  
+- Thunder  
+- Draco Meteor  
+- Weather Ball  
+- Thunderclap

@@ -1,0 +1,59 @@
+Walking Wake @ Wise Glasses  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Draco Meteor  
+- Flamethrower  
+- Hydro Steam  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Close Combat  
+- Ice Spinner  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Encore  
+- Overheat  
+- Flamethrower  
+- Healing Wish  
+
+Cresselia @ Eject Button  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Stored Power  
+- Lunar Dance  
+- Calm Mind  
+- Psyshock  
+
+Zarude @ Leftovers  
+Ability: Leaf Guard  
+Tera Type: Poison  
+EVs: 32 HP / 252 Atk / 4 Def / 16 SpD / 204 Spe  
+Jolly Nature  
+- Swords Dance  
+- Synthesis  
+- Power Whip  
+- Knock Off  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bitter Blade  
+- Poltergeist  
+- Shadow Sneak  
+- Swords Dance

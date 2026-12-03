@@ -1,0 +1,59 @@
+Luxray @ Flame Orb  
+Ability: Guts  
+Tera Type: Electric  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Supercell Slam  
+- Ice Fang  
+- Crunch  
+- Psychic Fangs  
+
+Ceruledge @ Life Orb  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bitter Blade  
+- Close Combat  
+- Swords Dance  
+- Shadow Sneak  
+
+Milotic @ Leftovers  
+Ability: Marvel Scale  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 Spe  
+Bold Nature  
+- Scald  
+- Dragon Tail  
+- Recover  
+- Flip Turn  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Water  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Moonblast  
+- Blizzard  
+- Encore  
+
+Garchomp @ Loaded Dice  
+Ability: Rough Skin  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Scale Shot  
+- Swords Dance  
+- Earthquake  
+- Dragon Tail  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Dual Wingbeat  
+- Bullet Punch  
+- U-turn  
+- Knock Off

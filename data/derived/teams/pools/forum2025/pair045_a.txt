@@ -1,0 +1,62 @@
+Torkoal @ Heat Rock  
+Ability: Drought  
+Tera Type: Ground  
+EVs: 252 HP / 4 Atk / 216 Def / 36 Spe  
+Relaxed Nature  
+- Stealth Rock  
+- Eruption  
+- Rapid Spin  
+- Earthquake  
+
+Venusaur @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Growth  
+- Giga Drain  
+- Weather Ball  
+- Sludge Bomb  
+
+Hatterene (F) @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Steel  
+EVs: 252 HP / 124 Def / 132 Spe  
+Bold Nature  
+- Healing Wish  
+- Psychic Noise  
+- Dazzling Gleam  
+- Nuzzle  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Brave Bird  
+- Body Press  
+- U-turn  
+- Roost  
+
+Walking Wake @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Hydro Steam  
+- Draco Meteor  
+- Flamethrower  
+- Dragon Pulse  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Hex  
+- Flamethrower  
+- Thunderbolt

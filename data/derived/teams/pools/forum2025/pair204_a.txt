@@ -1,0 +1,66 @@
+Rillaboom (F) @ Choice Band  
+Ability: Grassy Surge  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Grassy Glide  
+- U-turn  
+- Knock Off  
+- Wood Hammer  
+
+Samurott-Hisui (F) @ Heavy-Duty Boots  
+Ability: Sharpness  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Knock Off  
+- Encore  
+- Razor Shell  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Stealth Rock  
+- Rapid Spin  
+- Headlong Rush  
+
+Moltres @ Heavy-Duty Boots  
+Ability: Flame Body  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 244 HP / 252 Def / 12 Spe  
+Bold Nature  
+- Flamethrower  
+- U-turn  
+- Roost  
+- Roar  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 248 HP / 16 Def / 4 SpA / 240 SpD  
+Sassy Nature  
+IVs: 0 Atk / 0 Spe  
+- Chilly Reception  
+- Future Sight  
+- Sludge Bomb  
+- Thunder Wave  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Shiny: Yes  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Close Combat  
+- Knock Off  
+- Encore

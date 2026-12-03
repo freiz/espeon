@@ -1,0 +1,59 @@
+Blissey @ Leftovers  
+Ability: Natural Cure  
+Tera Type: Dark  
+EVs: 4 HP / 252 Def / 252 SpD  
+Calm Nature  
+- Stealth Rock  
+- Calm Mind  
+- Shadow Ball  
+- Stored Power  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Fairy  
+EVs: 152 HP / 176 Atk / 180 SpD  
+Careful Nature  
+- Protect  
+- Earthquake  
+- Swords Dance  
+- Facade  
+
+Dondozo @ Leftovers  
+Ability: Unaware  
+Tera Type: Dark  
+EVs: 252 HP / 4 Def / 252 SpD  
+Adamant Nature  
+- Curse  
+- Waterfall  
+- Rest  
+- Liquidation  
+
+Hydrapple @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 248 HP / 252 Def / 8 SpA  
+Relaxed Nature  
+- Fickle Beam  
+- Body Press  
+- Giga Drain  
+- Earth Power  
+
+Talonflame @ Heavy-Duty Boots  
+Ability: Flame Body  
+Tera Type: Dragon  
+EVs: 40 HP / 216 SpA / 252 Spe  
+Timid Nature  
+- Defog  
+- Fire Blast  
+- Flare Blitz  
+- Will-O-Wisp  
+
+Entei @ Heavy-Duty Boots  
+Ability: Inner Focus  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Sacred Fire  
+- Stomping Tantrum  
+- Extreme Speed  
+- Flare Blitz

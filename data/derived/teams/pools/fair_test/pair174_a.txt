@@ -1,0 +1,59 @@
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 124 HP / 252 SpA / 132 Spe  
+Modest Nature  
+- Calm Mind  
+- Solar Beam  
+- Dragon Pulse  
+- Thunderclap  
+
+Roaring Moon @ Choice Band  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Iron Head  
+- Acrobatics  
+- Earthquake  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 120 Atk / 20 Def / 116 SpD  
+Impish Nature  
+- Ruination  
+- Earthquake  
+- Sleep Talk  
+- Spikes  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 192 HP / 72 SpA / 244 Spe  
+Timid Nature  
+- Flamethrower  
+- Will-O-Wisp  
+- Overheat  
+- Scorching Sands  
+
+Walking Wake @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 8 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flamethrower  
+- Dragon Tail  
+- Draco Meteor  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Brave Bird  
+- U-turn  
+- Taunt  
+- Roost

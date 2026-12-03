@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- X-Scissor  
+- Earthquake  
+- Roost  
+
+Kommo-o @ Rocky Helmet  
+Ability: Soundproof  
+Tera Type: Normal  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Body Press  
+- Clanging Scales  
+- Boomburst  
+- Clangorous Soul  
+
+Azelf @ Focus Sash  
+Ability: Levitate  
+Tera Type: Ghost  
+EVs: 16 HP / 240 SpA / 252 Spe  
+Timid Nature  
+- Nasty Plot  
+- Encore  
+- Taunt  
+- Knock Off  
+
+Samurott-Hisui @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Steel  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Aqua Cutter  
+- Ceaseless Edge  
+- Sucker Punch  
+- Sacred Sword  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Low Kick  
+- Kowtow Cleave  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Knock Off  
+- Close Combat  
+- Drain Punch  
+- Brick Break

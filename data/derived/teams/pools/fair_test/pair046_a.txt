@@ -1,0 +1,59 @@
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 228 Def / 28 Spe  
+Bold Nature  
+- Malignant Chain  
+- Parting Shot  
+- Recover  
+- Shadow Ball  
+
+Kyurem @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 40 HP / 216 SpA / 252 Spe  
+Timid Nature  
+- Freeze-Dry  
+- Earth Power  
+- Blizzard  
+- Protect  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Grass  
+EVs: 240 HP / 52 Def / 24 SpD / 192 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Knock Off  
+- Volt Switch  
+- Stealth Rock  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Flying  
+EVs: 240 HP / 252 Def / 16 SpA  
+Bold Nature  
+- Psyshock  
+- Pain Split  
+- Draining Kiss  
+- Nuzzle  
+
+Zapdos @ Rocky Helmet  
+Ability: Static  
+Tera Type: Grass  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Volt Switch  
+- Thunder Wave  
+- Discharge  
+- Roost  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 88 Def / 168 Spe  
+Jolly Nature  
+- Iron Defense  
+- Body Press  
+- Roar  
+- Close Combat

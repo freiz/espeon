@@ -1,0 +1,57 @@
+Tyranitar @ Smooth Rock  
+Ability: Sand Stream  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Ice Beam  
+- Knock Off  
+- Stealth Rock  
+- Thunder Wave  
+
+Excadrill @ Air Balloon  
+Ability: Sand Rush  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- Rapid Spin  
+- Iron Head  
+- Swords Dance  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Steel  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Flip Turn  
+- Moonblast  
+- Psychic Noise  
+- Surf  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 SpD / 8 Spe  
+Calm Nature  
+- Defog  
+- Brave Bird  
+- U-turn  
+- Roost  
+
+Ogerpon-Cornerstone (F) @ Cornerstone Mask  
+Ability: Sturdy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Horn Leech  
+- Low Kick  
+
+Pecharunt @ Rocky Helmet  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Malignant Chain  
+- Shadow Ball  
+- Parting Shot  
+- Recover

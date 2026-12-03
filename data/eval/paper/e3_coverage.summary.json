@@ -1,0 +1,114 @@
+{
+ "decisions": 1199,
+ "views": 1200,
+ "skipped": {
+  "unreadable": 0,
+  "no_decision": 1,
+  "turn_mismatch": 0,
+  "no_team": 0
+ },
+ "moves.coverage": {
+  "setmodel": 0.8384,
+  "base": 0.8414,
+  "difference": {
+   "mean": -0.003,
+   "ci95": [
+    -0.0069,
+    0.0006
+   ],
+   "n": 1199
+  }
+ },
+ "moves.mass": {
+  "setmodel": 0.5503,
+  "base": 0.5401,
+  "difference": {
+   "mean": 0.0103,
+   "ci95": [
+    0.0074,
+    0.0131
+   ],
+   "n": 1199
+  }
+ },
+ "key.coverage": {
+  "setmodel": 0.8936,
+  "base": 0.8931,
+  "difference": {
+   "mean": 0.0005,
+   "ci95": [
+    -0.0074,
+    0.0088
+   ],
+   "n": 1064
+  }
+ },
+ "key.mass": {
+  "setmodel": 0.6397,
+  "base": 0.623,
+  "difference": {
+   "mean": 0.0167,
+   "ci95": [
+    0.009,
+    0.0245
+   ],
+   "n": 1064
+  }
+ },
+ "item.coverage": {
+  "setmodel": 0.8558,
+  "base": 0.8776,
+  "difference": {
+   "mean": -0.0218,
+   "ci95": [
+    -0.0319,
+    -0.0121
+   ],
+   "n": 1197
+  }
+ },
+ "item.mass": {
+  "setmodel": 0.4912,
+  "base": 0.4304,
+  "difference": {
+   "mean": 0.0608,
+   "ci95": [
+    0.0538,
+    0.0676
+   ],
+   "n": 1197
+  }
+ },
+ "tera.coverage": {
+  "setmodel": 0.8254,
+  "base": 0.871,
+  "difference": {
+   "mean": -0.0457,
+   "ci95": [
+    -0.0548,
+    -0.0369
+   ],
+   "n": 1199
+  }
+ },
+ "tera.mass": {
+  "setmodel": 0.34,
+  "base": 0.3247,
+  "difference": {
+   "mean": 0.0152,
+   "ci95": [
+    0.0102,
+    0.0201
+   ],
+   "n": 1199
+  }
+ },
+ "root_action_differs": {
+  "mean": 0.6606,
+  "ci95": [
+   0.6333,
+   0.6875
+  ],
+  "n": 1199
+ }
+}

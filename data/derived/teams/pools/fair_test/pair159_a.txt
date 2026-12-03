@@ -1,0 +1,59 @@
+Tyranitar @ Assault Vest  
+Ability: Sand Stream  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Def / 252 SpD  
+Adamant Nature  
+- Knock Off  
+- Rock Slide  
+- Ice Punch  
+- Ice Beam  
+
+Excadrill @ Focus Sash  
+Ability: Sand Rush  
+Tera Type: Ground  
+EVs: 252 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Rock Slide  
+- Rapid Spin  
+- Protect  
+
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dragon Darts  
+- Hex  
+- Flamethrower  
+- Shadow Ball  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Outrage  
+- Grass Knot  
+- Rock Tomb  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Calm Mind  
+- Spirit Break  
+- Encore  
+
+Clodsire @ Black Sludge  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 248 HP / 8 Atk / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Poison Jab  
+- Recover  
+- Toxic

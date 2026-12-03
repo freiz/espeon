@@ -1,0 +1,59 @@
+Cresselia @ Leftovers  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 248 HP / 208 Def / 52 Spe  
+Bold Nature  
+- Moonblast  
+- Calm Mind  
+- Psychic  
+- Thunderbolt  
+
+Samurott-Hisui @ Black Glasses  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Aqua Jet  
+- Ceaseless Edge  
+- Knock Off  
+- Razor Shell  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Steel Beam  
+- Earthquake  
+- Stealth Rock  
+
+Enamorus-Therian @ Quick Claw  
+Ability: Overcoat  
+Tera Type: Ground  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Earth Power  
+- Calm Mind  
+- Moonblast  
+- Psychic  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 HP / 88 Atk / 96 Def / 72 Spe  
+Impish Nature  
+- Crunch  
+- Iron Defense  
+- Close Combat  
+- Ice Fang  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- Thunder Wave  
+- Make It Rain  
+- Dazzling Gleam

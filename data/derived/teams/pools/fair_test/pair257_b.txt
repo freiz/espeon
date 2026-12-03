@@ -1,0 +1,59 @@
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Ice Shard  
+- Knock Off  
+- Low Kick  
+
+Blaziken @ Heavy-Duty Boots  
+Ability: Speed Boost  
+Tera Type: Fighting  
+EVs: 252 Atk / 252 Spe  
+Adamant Nature  
+- Close Combat  
+- Flare Blitz  
+- Aura Sphere  
+- Protect  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Poison  
+EVs: 196 HP / 252 SpA / 60 Spe  
+Modest Nature  
+- Moonblast  
+- Aqua Jet  
+- Surf  
+- Flip Turn  
+
+Hydrapple @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 240 Def / 16 Spe  
+Bold Nature  
+- Earth Power  
+- Giga Drain  
+- Leaf Storm  
+- Dragon Tail  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- U-turn  
+- Roost  
+- Iron Head  
+- Defog  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Malignant Chain  
+- Recover  
+- Venoshock  
+- Shadow Ball

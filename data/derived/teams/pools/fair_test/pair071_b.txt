@@ -1,0 +1,59 @@
+Kingambit @ Focus Sash  
+Ability: Supreme Overlord  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Kowtow Cleave  
+- Iron Head  
+- Brick Break  
+- Low Kick  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Earthquake  
+- Stealth Rock  
+- Rapid Spin  
+- Earth Power  
+
+Kyurem @ Leftovers  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Freeze-Dry  
+- Draco Meteor  
+- Icicle Spear  
+- Earth Power  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fighting  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Iron Defense  
+- Roar  
+- Crunch  
+- Body Press  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+- Flamethrower  
+- Thunder Wave  
+- Ice Beam  
+- Psychic Noise  
+
+Latios @ Choice Specs  
+Ability: Levitate  
+Tera Type: Fighting  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Thunderbolt  
+- Trick  
+- Aura Sphere

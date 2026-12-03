@@ -1,0 +1,59 @@
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Bullet Punch  
+- U-turn  
+- Knock Off  
+- Close Combat  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 Spe  
+Relaxed Nature  
+- Scald  
+- Flip Turn  
+- Wish  
+- Protect  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Fairy  
+EVs: 248 HP / 246 Def / 14 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Hurricane  
+- Volt Switch  
+- Thunder Wave  
+- Roost  
+
+Meowscarada @ Choice Scarf  
+Ability: Protean  
+Shiny: Yes  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Flower Trick  
+- Play Rough  
+- U-turn  
+- Knock Off  
+
+Landorus-Therian (M) @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 252 HP / 240 Def / 8 SpD / 8 Spe  
+- Earthquake  
+- Stealth Rock  
+- U-turn  
+- Protect  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+- Court Change  
+- Gunk Shot  
+- Pyro Ball  
+- U-turn

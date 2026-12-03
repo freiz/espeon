@@ -1,0 +1,59 @@
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Avalanche  
+- Body Slam  
+- Close Combat  
+- Facade  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpD / 252 Spe  
+Jolly Nature  
+- Roar  
+- Body Press  
+- Bulk Up  
+- Headlong Rush  
+
+Lokix @ Choice Band  
+Ability: Tinted Lens  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- U-turn  
+- First Impression  
+- Leech Life  
+- Sucker Punch  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 200 Def / 56 SpD  
+Relaxed Nature  
+- Chilly Reception  
+- Sludge Wave  
+- Sludge Bomb  
+- Thunder Wave  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Focus Blast  
+- Knock Off  
+- Dark Pulse  
+- Sludge Bomb  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Thunderbolt  
+- Dark Pulse  
+- Knock Off  
+- Hyperspace Fury

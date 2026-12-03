@@ -1,0 +1,59 @@
+Cobalion @ Air Balloon  
+Ability: Justified  
+Tera Type: Fighting  
+EVs: 208 HP / 72 Def / 180 SpA / 48 SpD  
+Modest Nature  
+- Stealth Rock  
+- Volt Switch  
+- Body Press  
+- Thunder Wave  
+
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Trick  
+- Knock Off  
+- Flower Trick  
+
+Great Tusk @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 164 HP / 92 Atk / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Flip Turn  
+- Wish  
+- Protect  
+- Scald  
+
+Slowking-Galar @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Trick  
+- Chilly Reception  
+- Sludge Bomb  
+- Flamethrower  
+
+Enamorus @ Choice Specs  
+Ability: Contrary  
+Tera Type: Flying  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Moonblast  
+- Psychic  
+- Mystical Fire

@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Fairy  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Timid Nature  
+- Aurora Veil  
+- Encore  
+- Freeze-Dry  
+- Roar  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Swords Dance  
+- Kowtow Cleave  
+- Low Kick  
+- Iron Head  
+
+Cloyster @ Never-Melt Ice  
+Ability: Skill Link  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Shell Smash  
+- Icicle Spear  
+- Drill Run  
+- Spikes  
+
+Ceruledge @ Life Orb  
+Ability: Weak Armor  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Bitter Blade  
+- Poltergeist  
+- Shadow Sneak  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- Earth Power  
+- Steel Beam  
+- Stealth Rock  
+- Rapid Spin  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 240 HP / 252 SpA / 16 Spe  
+Modest Nature  
+- Weather Ball  
+- Solar Beam  
+- Thunderbolt  
+- Dragon Pulse

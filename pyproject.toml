@@ -1,0 +1,63 @@
+[project]
+name = "alpha-poke"
+version = "0.1.0"
+description = "A Pokémon Showdown Gen 9 OU AI: ISMCTS over belief-sampled worlds with a policy / value network"
+license = "MIT"
+authors = [{ name = "freiz" }]
+requires-python = ">=3.12"
+dependencies = [
+    "alpha-search",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "poke-engine==0.0.48",
+    "poke-env>=0.16.1",
+    "pyarrow>=25.0.1",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.16,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-xdist>=3.8.0",
+    "ruff>=0.16.10",
+]
+knowledge = [
+    "scikit-learn>=1.9.1",
+]
+train = [
+    "safetensors>=0.8.0",
+    "torch>=2.14.1",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# line length is the formatter's (ruff format, 100); the lines it leaves long are the hand-aligned
+# `# fmt: skip` ones
+ignore = ["E501"]
+# PLW1514 (a preview rule, enabled alone): text files opened with an explicit encoding -- the
+# Windows app read and wrote them in cp1252 (2026-10-30)
+preview = true
+explicit-preview-rules = true
+extend-select = ["PLW1514"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv.config-settings-package]
+# poke-engine (MIT, Rust): build the Gen 9 engine with terastallization
+poke-engine = { "build-args" = "--features poke-engine/terastallization --no-default-features" }
+
+[tool.uv.sources]
+# our Rust search crate (design D12), built with maturin; poke-engine comes from crates.io
+alpha-search = { path = "rust/alpha_search" }
+# poke-engine's Python binding, built from our patched engine (rust/patches)
+poke-engine = { path = "rust/patches/poke-engine-py-0.0.48" }

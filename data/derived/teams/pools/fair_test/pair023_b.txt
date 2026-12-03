@@ -1,0 +1,59 @@
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Ivy Cudgel  
+- Rock Tomb  
+- Encore  
+
+Landorus-Therian @ Choice Specs  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Stone Edge  
+- Earthquake  
+- U-turn  
+- Earth Power  
+
+Garchomp @ Clear Amulet  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Dragon Tail  
+- Earthquake  
+- Outrage  
+
+Pecharunt @ Heavy-Duty Boots  
+Ability: Poison Puppeteer  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Nasty Plot  
+- Shadow Ball  
+- Malignant Chain  
+- Recover  
+
+Skarmory @ Leftovers  
+Ability: Sturdy  
+Tera Type: Fighting  
+EVs: 248 HP / 252 Def / 8 Spe  
+Impish Nature  
+- Spikes  
+- Iron Defense  
+- Body Press  
+- Roost  
+
+Hatterene @ Assault Vest  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 80 SpA / 120 SpD / 60 Spe  
+Modest Nature  
+- Psychic Noise  
+- Nuzzle  
+- Dazzling Gleam  
+- Mystical Fire

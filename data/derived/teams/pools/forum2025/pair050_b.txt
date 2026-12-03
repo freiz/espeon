@@ -1,0 +1,63 @@
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Shiny: Yes  
+Tera Type: Stellar  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Close Combat  
+- Spirit Break  
+- Agility  
+- Swords Dance  
+
+Pincurchin @ Terrain Extender  
+Ability: Electric Surge  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Memento  
+- Pain Split  
+- Toxic Spikes  
+- Sucker Punch  
+
+Iron Moth @ Choice Scarf  
+Ability: Quark Drive  
+Shiny: Yes  
+Tera Type: Flying  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Sludge Wave  
+- Fire Blast  
+- U-turn  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Rock  
+EVs: 252 HP / 4 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Spikes  
+- Stealth Rock  
+- Memento  
+- Sludge Bomb  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ground  
+EVs: 252 HP / 184 Def / 72 Spe  
+Impish Nature  
+- Protect  
+- Toxic  
+- Knock Off  
+- Earthquake  
+
+Whimsicott @ Focus Sash  
+Ability: Prankster  
+Tera Type: Grass  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Tailwind  
+- Leech Seed  
+- Memento  
+- Encore

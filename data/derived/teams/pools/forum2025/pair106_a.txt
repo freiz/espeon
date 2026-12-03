@@ -1,0 +1,65 @@
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Ice Spinner  
+- Stealth Rock  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 80 HP / 252 SpA / 176 Spe  
+Modest Nature  
+- Flip Turn  
+- Moonblast  
+- Psychic Noise  
+- Surf  
+
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Shiny: Yes  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Knock Off  
+- Ice Shard  
+- Swords Dance  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Shiny: Yes  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Sucker Punch  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Hex  
+- Will-O-Wisp  
+- U-turn  
+
+Corviknight @ Heavy-Duty Boots  
+Ability: Mirror Armor  
+Shiny: Yes  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Body Press  
+- Iron Defense  
+- Roost  
+- U-turn

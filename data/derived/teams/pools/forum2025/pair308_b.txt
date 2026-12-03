@@ -1,0 +1,61 @@
+Glimmora @ Choice Scarf  
+Ability: Toxic Debris  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dazzling Gleam  
+- Earth Power  
+- Sludge Wave  
+- Mortal Spin  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Calm Mind  
+- Moonblast  
+- Taunt  
+
+Kyurem @ Assault Vest  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 120 HP / 40 Def / 252 SpA / 96 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Body Press  
+- Ice Beam  
+- Earth Power  
+- Freeze-Dry  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Earth Power  
+- U-turn  
+- Taunt  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Court Change  
+- Sucker Punch  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Kowtow Cleave  
+- Low Kick  
+- Sucker Punch  
+- Swords Dance

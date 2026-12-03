@@ -1,0 +1,59 @@
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Blizzard  
+- Icicle Spear  
+- Earth Power  
+- Freeze-Dry  
+
+Corviknight @ Covert Cloak  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 248 HP / 8 Atk / 252 Def  
+Impish Nature  
+- U-turn  
+- Defog  
+- Brave Bird  
+- Roost  
+
+Ting-Lu @ Custap Berry  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Ruination  
+- Earthquake  
+- Whirlwind  
+
+Dondozo @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 Spe  
+Impish Nature  
+- Rest  
+- Curse  
+- Liquidation  
+- Body Press  
+
+Slowking-Galar @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Toxic  
+- Sludge Bomb  
+- Chilly Reception  
+- Psychic Noise  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Sucker Punch  
+- Court Change  
+- Will-O-Wisp

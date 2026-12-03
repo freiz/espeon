@@ -1,0 +1,59 @@
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Scorching Sands  
+- Memento  
+- Will-O-Wisp  
+- Healing Wish  
+
+Walking Wake @ Wise Glasses  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Flamethrower  
+- Dragon Pulse  
+- Surf  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Bug  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Thunderbolt  
+- Thunderclap  
+- Calm Mind  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Acrobatics  
+- Dragon Claw  
+- Outrage  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Quiet Nature  
+- Trick Room  
+- Nuzzle  
+- Psyshock  
+- Pain Split  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 88 HP / 252 Atk / 4 SpD / 164 Spe  
+Adamant Nature  
+- Stealth Rock  
+- Ice Spinner  
+- Head Smash  
+- Headlong Rush

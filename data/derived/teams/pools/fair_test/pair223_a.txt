@@ -1,0 +1,59 @@
+Dragonite @ Leftovers  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Fire Punch  
+- Earthquake  
+- Dragon Dance  
+- Extreme Speed  
+
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- U-turn  
+- Weather Ball  
+- Ice Beam  
+- Surf  
+
+Hatterene @ Custap Berry  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 184 Def / 76 Spe  
+Bold Nature  
+- Nuzzle  
+- Mystical Fire  
+- Psychic Noise  
+- Healing Wish  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Play Rough  
+- Horn Leech  
+- Ivy Cudgel  
+- Spiky Shield  
+
+Iron Treads @ Assault Vest  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 88 SpD / 168 Spe  
+Jolly Nature  
+- Volt Switch  
+- Earth Power  
+- Rapid Spin  
+- Knock Off  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 32 Def / 224 Spe  
+Adamant Nature  
+- Flip Turn  
+- Waterfall  
+- Aqua Jet  
+- Close Combat

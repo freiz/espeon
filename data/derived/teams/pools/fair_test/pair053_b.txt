@@ -1,0 +1,59 @@
+Empoleon @ Leftovers  
+Ability: Competitive  
+Tera Type: Fighting  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Surf  
+- Roost  
+- Vacuum Wave  
+- Ice Beam  
+
+Smeargle @ Focus Sash  
+Ability: Technician  
+Tera Type: Normal  
+EVs: 248 HP / 180 Def / 80 SpD  
+Calm Nature  
+- Sticky Web  
+- Court Change  
+- False Swipe  
+- Sketch  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Ghost  
+EVs: 224 HP / 32 Atk / 252 Spe  
+Jolly Nature  
+- Sucker Punch  
+- U-turn  
+- Court Change  
+- Will-O-Wisp  
+
+Serperior @ Wide Lens  
+Ability: Contrary  
+Tera Type: Grass  
+EVs: 68 Def / 252 SpA / 76 SpD / 112 Spe  
+Modest Nature  
+- Leaf Storm  
+- Leech Seed  
+- Substitute  
+- Glare  
+
+Kingambit @ Leftovers  
+Ability: Defiant  
+Tera Type: Dark  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Iron Head  
+- Swords Dance  
+- Sucker Punch  
+- Low Kick  
+
+Landorus-Therian @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Jolly Nature  
+- U-turn  
+- Stone Edge  
+- Earthquake  
+- Earth Power

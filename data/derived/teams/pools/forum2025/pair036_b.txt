@@ -1,0 +1,63 @@
+Spoink @ Eviolite  
+Ability: Thick Fat  
+Tera Type: Ghost  
+EVs: 68 Def / 252 SpA / 188 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Taunt  
+- Stored Power  
+- Calm Mind  
+- Psyshock  
+
+Primeape @ Eviolite  
+Ability: Anger Point  
+Tera Type: Ghost  
+EVs: 248 HP / 252 Atk / 4 Def / 4 SpD  
+Adamant Nature  
+- Bulk Up  
+- Taunt  
+- Rage Fist  
+- Drain Punch  
+
+Girafarig @ Lum Berry  
+Ability: Sap Sipper  
+Tera Type: Ghost  
+EVs: 120 HP / 28 Def / 252 SpA / 108 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Hyper Voice  
+- Guard Swap  
+- Stored Power  
+
+Misdreavus @ Leftovers  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 240 HP / 252 SpA / 16 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Taunt  
+- Calm Mind  
+- Mean Look  
+- Stored Power  
+
+Cranidos @ Scope Lens  
+Ability: Mold Breaker  
+Tera Type: Ghost  
+EVs: 252 Atk / 24 Def / 232 Spe  
+Jolly Nature  
+- Swords Dance  
+- Rock Slide  
+- Focus Energy  
+- Substitute  
+
+Haunter @ Eviolite  
+Ability: Levitate  
+Tera Type: Poison  
+EVs: 112 Def / 252 SpA / 144 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Taunt  
+- Sludge Bomb  
+- Shadow Ball

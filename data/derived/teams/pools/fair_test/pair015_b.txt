@@ -1,0 +1,59 @@
+Persian-Alola @ Rocky Helmet  
+Ability: Fur Coat  
+Tera Type: Dark  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Foul Play  
+- Knock Off  
+- Parting Shot  
+- Roar  
+
+Alomomola @ Rocky Helmet  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 4 Def / 252 SpD  
+Calm Nature  
+- Wish  
+- Scald  
+- Mirror Coat  
+- Tickle  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 232 HP / 24 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- U-turn  
+- Gunk Shot  
+- Sucker Punch  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Facade  
+- Fire Punch  
+- Curse  
+- Ice Punch  
+
+Iron Treads @ Heavy-Duty Boots  
+Ability: Quark Drive  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earthquake  
+- Rapid Spin  
+- Stealth Rock  
+- Earth Power  
+
+Tornadus-Therian @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 176 HP / 92 SpD / 240 Spe  
+Timid Nature  
+- Bleakwind Storm  
+- Icy Wind  
+- U-turn  
+- Knock Off

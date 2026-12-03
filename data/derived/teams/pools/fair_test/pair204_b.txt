@@ -1,0 +1,59 @@
+Dragapult @ Heavy-Duty Boots  
+Ability: Clear Body  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Flamethrower  
+- Curse  
+- U-turn  
+- Will-O-Wisp  
+
+Garchomp @ Rocky Helmet  
+Ability: Rough Skin  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Spikes  
+- Stealth Rock  
+- Dragon Claw  
+- Earthquake  
+
+Keldeo-Resolute @ Heavy-Duty Boots  
+Ability: Justified  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Secret Sword  
+- Vacuum Wave  
+- Icy Wind  
+- Surf  
+
+Cresselia @ Covert Cloak  
+Ability: Levitate  
+Tera Type: Electric  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Calm Mind  
+- Moonlight  
+- Stored Power  
+- Ice Beam  
+
+Kingambit @ Leftovers  
+Ability: Defiant  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Iron Head  
+- Low Kick  
+- Swords Dance  
+- Stealth Rock  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+- Moonblast  
+- Flip Turn  
+- Energy Ball  
+- Draining Kiss

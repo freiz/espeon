@@ -1,0 +1,59 @@
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Grass  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Flower Trick  
+- Knock Off  
+- U-turn  
+- Triple Axel  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Sludge Bomb  
+- Future Sight  
+- Chilly Reception  
+- Thunder Wave  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Will-O-Wisp  
+- U-turn  
+- High Jump Kick  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Ground  
+EVs: 156 HP / 100 Def / 252 SpA  
+Modest Nature  
+- Dragon Dance  
+- Freeze-Dry  
+- Earth Power  
+- Icicle Spear  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+- Brave Bird  
+- U-turn  
+- Roost  
+- Iron Head  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 252 SpD  
+Sassy Nature  
+- Ruination  
+- Stealth Rock  
+- Whirlwind  
+- Earthquake

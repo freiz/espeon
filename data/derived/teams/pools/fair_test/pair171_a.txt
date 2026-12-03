@@ -1,0 +1,59 @@
+Grimmsnarl @ Light Clay  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Taunt  
+- Reflect  
+- Light Screen  
+- Parting Shot  
+
+Gholdengo @ Custap Berry  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Hex  
+- Recover  
+- Nasty Plot  
+- Trick  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Agility  
+- Swords Dance  
+- Earthquake  
+- Facade  
+
+Zamazenta @ Chesto Berry  
+Ability: Dauntless Shield  
+Tera Type: Dark  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Iron Defense  
+- Rest  
+- Body Press  
+- Close Combat  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Knock Off  
+- Ivy Cudgel  
+- U-turn  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 200 HP / 252 SpA / 56 Spe  
+Modest Nature  
+- Calm Mind  
+- Dragon Pulse  
+- Thunderbolt  
+- Thunderclap

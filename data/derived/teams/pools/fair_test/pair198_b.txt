@@ -1,0 +1,59 @@
+Comfey @ Life Orb  
+Ability: Triage  
+Tera Type: Steel  
+EVs: 40 HP / 216 Def / 252 SpA  
+Modest Nature  
+- Growth  
+- Stored Power  
+- Synthesis  
+- Draining Kiss  
+
+Walking Wake @ Expert Belt  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Knock Off  
+- Hydro Steam  
+- Draco Meteor  
+- Snarl  
+
+Great Tusk @ Rocky Helmet  
+Ability: Protosynthesis  
+Tera Type: Poison  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Rapid Spin  
+- Stealth Rock  
+- Ice Spinner  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 192 HP / 72 SpA / 244 Spe  
+Timid Nature  
+- Will-O-Wisp  
+- Weather Ball  
+- Overheat  
+- Healing Wish  
+
+Whimsicott @ Life Orb  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpD / 252 Spe  
+Jolly Nature  
+- Growth  
+- Giga Drain  
+- Shadow Ball  
+- Tailwind  
+
+Iron Moth @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Fiery Dance  
+- Sludge Wave  
+- Bug Buzz  
+- Solar Beam

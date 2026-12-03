@@ -1,0 +1,62 @@
+Zamazenta @ Light Clay  
+Ability: Dauntless Shield  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 Spe  
+Jolly Nature  
+- Reflect  
+- Light Screen  
+- Close Combat  
+- Roar  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Ghost  
+EVs: 64 HP / 252 Atk / 192 Spe  
+Adamant Nature  
+- Swords Dance  
+- Agility  
+- Earthquake  
+- Dual Wingbeat  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Kowtow Cleave  
+- Sucker Punch  
+- Iron Head  
+- Swords Dance  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Draining Kiss  
+- Psychic Noise  
+- Mystical Fire  
+
+Gholdengo @ Salac Berry  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 20 HP / 236 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Substitute  
+- Nasty Plot  
+- Shadow Ball  
+- Focus Blast  
+
+Manaphy @ Salac Berry  
+Ability: Hydration  
+Tera Type: Fairy  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Tail Glow  
+- Surf  
+- Substitute  
+- Alluring Voice

@@ -1,0 +1,62 @@
+Kleavor (M) @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stone Axe  
+- X-Scissor  
+- U-turn  
+- Close Combat  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Knock Off  
+- Spikes  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fairy  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Make It Rain  
+- Dazzling Gleam  
+- Nasty Plot  
+
+Dragonite (F) @ Covert Cloak  
+Ability: Multiscale  
+Shiny: Yes  
+Tera Type: Fairy  
+EVs: 248 HP / 156 SpD / 104 Spe  
+Careful Nature  
+- Dragon Dance  
+- Earthquake  
+- Outrage  
+- Roost  
+
+Hatterene (F) @ Assault Vest  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 252 HP / 128 SpA / 128 SpD  
+Modest Nature  
+- Draining Kiss  
+- Mystical Fire  
+- Nuzzle  
+- Psyshock  
+
+Darkrai @ Black Glasses  
+Ability: Bad Dreams  
+Shiny: Yes  
+Tera Type: Dark  
+EVs: 100 Atk / 156 SpA / 252 Spe  
+Naive Nature  
+- Dark Pulse  
+- Knock Off  
+- Sucker Punch  
+- Ice Beam

@@ -1,0 +1,59 @@
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+Tera Type: Ice  
+EVs: 248 HP / 8 SpD / 252 Spe  
+Timid Nature  
+- Moonblast  
+- Snowscape  
+- Aurora Veil  
+- Freeze-Dry  
+
+Rillaboom @ Choice Band  
+Ability: Grassy Surge  
+Tera Type: Grass  
+EVs: 144 HP / 252 Atk / 112 Spe  
+Adamant Nature  
+- U-turn  
+- Knock Off  
+- Grassy Glide  
+- High Horsepower  
+
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Fighting  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+- Thunder Wave  
+- Shadow Ball  
+- Make It Rain  
+- Trick  
+
+Reuniclus @ Grassy Seed  
+Ability: Magic Guard  
+Tera Type: Fighting  
+EVs: 248 HP / 204 Def / 56 Spe  
+Bold Nature  
+- Calm Mind  
+- Recover  
+- Focus Blast  
+- Knock Off  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Blaze  
+Tera Type: Fire  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Will-O-Wisp  
+- Pyro Ball  
+- Court Change  
+- High Jump Kick  
+
+Deoxys-Speed @ Light Clay  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Teleport  
+- Ice Beam  
+- Calm Mind  
+- Stealth Rock

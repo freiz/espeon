@@ -1,0 +1,59 @@
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Electric  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Extreme Speed  
+- Dragon Dance  
+- Earthquake  
+- Scale Shot  
+
+Entei @ Heavy-Duty Boots  
+Ability: Inner Focus  
+Tera Type: Steel  
+EVs: 252 Atk / 200 Def / 56 Spe  
+Adamant Nature  
+- Stomping Tantrum  
+- Sacred Fire  
+- Extreme Speed  
+- Double-Edge  
+
+Conkeldurr @ Assault Vest  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Knock Off  
+- Facade  
+- Drain Punch  
+- Mach Punch  
+
+Gengar @ Focus Sash  
+Ability: Cursed Body  
+Tera Type: Fairy  
+EVs: 248 HP / 124 Def / 136 Spe  
+Timid Nature  
+- Sludge Bomb  
+- Destiny Bond  
+- Shadow Ball  
+- Focus Blast  
+
+Snorlax @ Chople Berry  
+Ability: Thick Fat  
+Tera Type: Ghost  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Body Slam  
+- Rest  
+- Trailblaze  
+- Ice Punch  
+
+Suicune @ Metronome  
+Ability: Pressure  
+Tera Type: Poison  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+- Mirror Coat  
+- Scald  
+- Substitute  
+- Calm Mind

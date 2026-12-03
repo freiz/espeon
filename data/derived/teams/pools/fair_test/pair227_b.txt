@@ -1,0 +1,59 @@
+Weavile @ Heavy-Duty Boots  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Triple Axel  
+- Icicle Crash  
+- Knock Off  
+- Low Kick  
+
+Raging Bolt @ Magnet  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 200 HP / 252 SpA / 56 Spe  
+Modest Nature  
+- Draco Meteor  
+- Thunderbolt  
+- Calm Mind  
+- Weather Ball  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Fighting  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Defog  
+- Bulk Up  
+- Roost  
+- Iron Defense  
+
+Alomomola @ Eject Button  
+Ability: Regenerator  
+Tera Type: Fairy  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+- Acrobatics  
+- Wish  
+- Protect  
+- Scald  
+
+Iron Treads @ Leftovers  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 HP / 248 SpD / 8 Spe  
+Careful Nature  
+- Stealth Rock  
+- Knock Off  
+- Rapid Spin  
+- Earthquake  
+
+Primarina @ Choice Specs  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Moonblast  
+- Psychic Noise  
+- Flip Turn  
+- Energy Ball

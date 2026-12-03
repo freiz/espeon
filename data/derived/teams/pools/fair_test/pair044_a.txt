@@ -1,0 +1,59 @@
+Gholdengo @ Heavy-Duty Boots  
+Ability: Good as Gold  
+Tera Type: Ghost  
+EVs: 200 HP / 56 SpA / 252 Spe  
+Timid Nature  
+- Hex  
+- Psyshock  
+- Recover  
+- Trick  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Ghost  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Ruination  
+- Whirlwind  
+- Taunt  
+- Earthquake  
+
+Deoxys-Speed @ Focus Sash  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Psycho Boost  
+- Superpower  
+- Taunt  
+- Reflect  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Water  
+EVs: 252 HP / 52 Def / 204 SpD  
+Careful Nature  
+- Stealth Rock  
+- Salt Cure  
+- Recover  
+- Protect  
+
+Ogerpon @ Heavy-Duty Boots  
+Ability: Defiant  
+Tera Type: Grass  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Encore  
+- Knock Off  
+- Ivy Cudgel  
+- Swords Dance  
+
+Gliscor @ Toxic Orb  
+Ability: Poison Heal  
+Tera Type: Normal  
+EVs: 244 HP / 36 Def / 228 SpD  
+Careful Nature  
+- U-turn  
+- Toxic  
+- Earthquake  
+- Protect

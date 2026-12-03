@@ -1,0 +1,61 @@
+Scizor @ Choice Band  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 252 Atk / 8 SpD / 248 Spe  
+Adamant Nature  
+- Bullet Punch  
+- U-turn  
+- Dual Wingbeat  
+- Knock Off  
+
+Raging Bolt @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Dragon  
+EVs: 176 HP / 252 SpA / 4 SpD / 76 Spe  
+Modest Nature  
+IVs: 20 Atk  
+- Volt Switch  
+- Thunderbolt  
+- Draco Meteor  
+- Dragon Pulse  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Court Change  
+- U-turn  
+- Pyro Ball  
+- Sucker Punch  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 168 Def / 4 SpA / 84 SpD  
+Sassy Nature  
+IVs: 0 Atk / 0 Spe  
+- Psychic Noise  
+- Chilly Reception  
+- Flamethrower  
+- Toxic  
+
+Rillaboom @ Assault Vest  
+Ability: Grassy Surge  
+Tera Type: Rock  
+EVs: 40 HP / 252 Atk / 4 SpD / 212 Spe  
+Adamant Nature  
+- Grassy Glide  
+- High Horsepower  
+- U-turn  
+- Knock Off  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Rash Nature  
+- Dragon Dance  
+- Freeze-Dry  
+- Scale Shot  
+- Earth Power

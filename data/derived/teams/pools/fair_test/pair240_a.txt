@@ -1,0 +1,59 @@
+Landorus-Therian @ Leftovers  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 Spe  
+Jolly Nature  
+- Taunt  
+- U-turn  
+- Scorching Sands  
+- Rock Tomb  
+
+Zamazenta @ Leftovers  
+Ability: Dauntless Shield  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Heavy Slam  
+- Close Combat  
+- Stone Edge  
+- Crunch  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+Tera Type: Dark  
+EVs: 4 HP / 252 Atk / 252 SpD  
+Adamant Nature  
+- Drain Punch  
+- Gunk Shot  
+- Zen Headbutt  
+- Thunderbolt  
+
+Glimmora @ Focus Sash  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Stealth Rock  
+- Mortal Spin  
+- Earth Power  
+- Sludge Wave  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- U-turn  
+- Thunderbolt  
+- Fire Blast  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- U-turn  
+- Knock Off  
+- Power Whip

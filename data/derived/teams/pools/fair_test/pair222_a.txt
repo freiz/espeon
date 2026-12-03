@@ -1,0 +1,59 @@
+Hoopa-Unbound @ Psychic Seed  
+Ability: Magician  
+Tera Type: Fairy  
+EVs: 252 HP / 252 Def  
+Impish Nature  
+- Substitute  
+- Drain Punch  
+- Gunk Shot  
+- Psychic Noise  
+
+Vikavolt @ Heavy-Duty Boots  
+Ability: Levitate  
+Tera Type: Bug  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Sticky Web  
+- Thunderbolt  
+- Volt Switch  
+- Energy Ball  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+Tera Type: Ice  
+EVs: 56 HP / 196 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Earth Power  
+- Ice Beam  
+- Freeze-Dry  
+- Scale Shot  
+
+Sinistcha-Masterpiece @ Heavy-Duty Boots  
+Ability: Heatproof  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Matcha Gotcha  
+- Shadow Ball  
+- Calm Mind  
+- Strength Sap  
+
+Great Tusk @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ice Spinner  
+- Rapid Spin  
+- Close Combat  
+- Headlong Rush  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Close Combat  
+- Swords Dance  
+- Knock Off  
+- Dual Wingbeat

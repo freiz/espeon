@@ -1,0 +1,59 @@
+Indeedee @ Terrain Extender  
+Ability: Psychic Surge  
+Tera Type: Fairy  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Expanding Force  
+- Dazzling Gleam  
+- Healing Wish  
+- Shadow Ball  
+
+Hatterene @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Water  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Quiet Nature  
+- Expanding Force  
+- Draining Kiss  
+- Mystical Fire  
+- Psychic Noise  
+
+Ursaluna @ Flame Orb  
+Ability: Guts  
+Tera Type: Normal  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Brave Nature  
+- Supercell Slam  
+- Ice Punch  
+- Headlong Rush  
+- Earthquake  
+
+Azumarill @ Assault Vest  
+Ability: Huge Power  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Knock Off  
+- Aqua Jet  
+- Play Rough  
+- Liquidation  
+
+Hoopa-Unbound @ Psychic Seed  
+Ability: Magician  
+Tera Type: Psychic  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Lonely Nature  
+- Trick Room  
+- Focus Blast  
+- Expanding Force  
+- Psychic Noise  
+
+Mimikyu @ Red Card  
+Ability: Disguise  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Trick Room  
+- Play Rough  
+- Destiny Bond  
+- Swords Dance

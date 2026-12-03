@@ -1,0 +1,59 @@
+Scizor @ Metal Coat  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- U-turn  
+- Bullet Punch  
+- Close Combat  
+- Knock Off  
+
+Glimmora @ Power Herb  
+Ability: Toxic Debris  
+Tera Type: Ghost  
+EVs: 228 HP / 28 SpA / 252 Spe  
+Timid Nature  
+- Meteor Beam  
+- Power Gem  
+- Mortal Spin  
+- Toxic  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Electric  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Vacuum Wave  
+- Close Combat  
+- Psyshock  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Ghost  
+EVs: 248 HP / 8 Def / 252 Spe  
+Timid Nature  
+- Psycho Boost  
+- Nasty Plot  
+- Stealth Rock  
+- Taunt  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Horn Leech  
+- Power Whip  
+- Substitute  
+
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 24 HP / 228 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Roost  
+- Knock Off  
+- Taunt  
+- U-turn

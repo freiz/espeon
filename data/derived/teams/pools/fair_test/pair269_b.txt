@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 168 HP / 144 Atk / 52 Def / 144 Spe  
+Adamant Nature  
+- Jaw Lock  
+- Crunch  
+- Dragon Claw  
+- Earthquake  
+
+Ogerpon-Wellspring @ Wellspring Mask  
+Ability: Water Absorb  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Ivy Cudgel  
+- Play Rough  
+- Encore  
+- Knock Off  
+
+Magnezone @ Choice Specs  
+Ability: Magnet Pull  
+Tera Type: Fighting  
+EVs: 248 HP / 252 SpA / 8 SpD  
+Modest Nature  
+- Zap Cannon  
+- Charge Beam  
+- Thunderbolt  
+- Volt Switch  
+
+Kyurem @ Loaded Dice  
+Ability: Pressure  
+Tera Type: Fairy  
+EVs: 32 HP / 252 Atk / 224 Spe  
+Naughty Nature  
+- Ice Beam  
+- Freeze-Dry  
+- Earth Power  
+- Draco Meteor  
+
+Slowking-Galar @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 16 Def / 240 SpD  
+Sassy Nature  
+- Future Sight  
+- Chilly Reception  
+- Sludge Bomb  
+- Psychic Noise  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 64 HP / 4 Def / 188 SpD / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Ice Spinner  
+- Close Combat

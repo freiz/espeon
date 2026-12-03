@@ -1,0 +1,59 @@
+Roaring Moon @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Ground  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Acrobatics  
+- Dragon Dance  
+- Earthquake  
+- Knock Off  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Modest Nature  
+- Moonblast  
+- Thunderbolt  
+- Destiny Bond  
+- Trick  
+
+Kingambit @ Sitrus Berry  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Kowtow Cleave  
+- Low Kick  
+
+Kyurem @ Expert Belt  
+Ability: Pressure  
+Tera Type: Steel  
+EVs: 52 HP / 204 SpA / 252 Spe  
+Timid Nature  
+- Dragon Dance  
+- Scale Shot  
+- Icicle Spear  
+- Earth Power  
+
+Ceruledge @ Focus Sash  
+Ability: Flash Fire  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Bitter Blade  
+- Poltergeist  
+- Swords Dance  
+- Shadow Sneak  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+Tera Type: Normal  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Roost  
+- Dragon Dance  
+- Earthquake  
+- Extreme Speed

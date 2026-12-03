@@ -1,0 +1,59 @@
+Pelipper @ Damp Rock  
+Ability: Drizzle  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpA  
+Bold Nature  
+- U-turn  
+- Hurricane  
+- Weather Ball  
+- Roost  
+
+Overqwil @ Life Orb  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 28 HP / 252 Atk / 228 Spe  
+Adamant Nature  
+- Gunk Shot  
+- Swords Dance  
+- Crunch  
+- Liquidation  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Liquidation  
+- Flip Turn  
+- Aqua Jet  
+- Close Combat  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Flying  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+- Weather Ball  
+- Dragon Pulse  
+- Thunderclap  
+- Draco Meteor  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Ghost  
+EVs: 64 HP / 252 Atk / 192 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Stealth Rock  
+- Steel Beam  
+- Earthquake  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Sucker Punch  
+- Kowtow Cleave  
+- Low Kick  
+- Swords Dance

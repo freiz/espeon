@@ -1,0 +1,60 @@
+Meowscarada @ Choice Band  
+Ability: Protean  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Flower Trick  
+- Triple Axel  
+- Knock Off  
+- U-turn  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+Tera Type: Grass  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- Sucker Punch  
+- U-turn  
+- Court Change  
+
+Primarina @ Assault Vest  
+Ability: Liquid Voice  
+Tera Type: Poison  
+EVs: 248 HP / 252 SpA / 8 Spe  
+Modest Nature  
+- Psychic Noise  
+- Moonblast  
+- Flip Turn  
+- Whirlpool  
+
+Landorus-Therian @ Rocky Helmet  
+Ability: Intimidate  
+Tera Type: Water  
+EVs: 248 HP / 8 Atk / 252 Spe  
+Naive Nature  
+- Earthquake  
+- Grass Knot  
+- Stone Edge  
+- U-turn  
+
+Raging Bolt @ Leftovers  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 HP / 252 SpA / 4 SpD  
+Modest Nature  
+IVs: 20 Atk  
+- Thunderbolt  
+- Dragon Pulse  
+- Thunderclap  
+- Calm Mind  
+
+Iron Valiant @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Dark  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Close Combat  
+- Moonblast  
+- Knock Off  
+- Encore

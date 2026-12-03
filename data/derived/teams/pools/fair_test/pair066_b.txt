@@ -1,0 +1,59 @@
+Pelipper @ Choice Scarf  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+- U-turn  
+- Hurricane  
+- Weather Ball  
+- Knock Off  
+
+Basculegion @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Psychic Fangs  
+- Aqua Jet  
+- Wave Crash  
+- Head Smash  
+
+Tatsugiri @ Heavy-Duty Boots  
+Ability: Storm Drain  
+Tera Type: Steel  
+EVs: 252 Atk / 252 Spe  
+Jolly Nature  
+- Mirror Coat  
+- Rapid Spin  
+- Surf  
+- Hyper Beam  
+
+Tornadus-Therian @ Life Orb  
+Ability: Regenerator  
+Tera Type: Steel  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Mild Nature  
+- Hurricane  
+- Bleakwind Storm  
+- Grass Knot  
+- Heat Wave  
+
+Raging Bolt @ Booster Energy  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 192 HP / 4 Def / 252 SpA / 60 Spe  
+Modest Nature  
+- Dragon Pulse  
+- Thunderbolt  
+- Thunderclap  
+- Draco Meteor  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Swords Dance  
+- Iron Head  
+- Low Kick  
+- Sucker Punch

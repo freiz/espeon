@@ -1,0 +1,44 @@
+{
+ "commit": "c5b44c72",
+ "dirty": false,
+ "env": {
+  "ALPHA_BELIEF": "setmodel",
+  "ALPHA_GAME_TIMEOUT": "7200",
+  "ALPHA_LEAD_SEARCH_MS": "1000",
+  "ALPHA_ML": "0.005,0.03,0.5,0",
+  "ALPHA_MODEL_A": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_MODEL_B": "data/train/v75/runs/r2-gen1-spall",
+  "ALPHA_OPP_MIX_A": "0.5",
+  "ALPHA_SEARCH_MS": "1000",
+  "ALPHA_SEARCH_THREADS": "4",
+  "ALPHA_SETMODEL": "data/derived/setmodel/v1.pt",
+  "ALPHA_YIELD_LADDER": "1"
+ },
+ "args": {
+  "opp": {
+   "kind": "metamon",
+   "agent": "Kakuna",
+   "temperature": null,
+   "gpu": true,
+   "login_wait": 45,
+   "attention": "flash"
+  },
+  "n_pairs": 300,
+  "pool": "data/derived/teams/pools/fair_test",
+  "ports": [
+   8000,
+   8001,
+   8002,
+   8003
+  ],
+  "lanes": 4,
+  "seed": 0,
+  "pairs": true,
+  "resume": "",
+  "run_dir": "data/eval/paper/E2-metamon/external/20261126-231746_s_ismcts_ma_vs_metamon_Kakuna"
+ },
+ "bots": {
+  "s_ismcts_ma": "('search', {'worlds': 32, 'net_policy': 'both', 'model': 'data/train/v75/runs/r2-gen1-spall', 'belief': None, 'progress': None, 'progress_margin': None, 'opp_mix': '0.5'})",
+  "external": "'baseline'"
+ }
+}

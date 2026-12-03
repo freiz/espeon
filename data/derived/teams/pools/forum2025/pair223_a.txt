@@ -1,0 +1,62 @@
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Steel  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+- Bullet Punch  
+- U-turn  
+- Close Combat  
+- Knock Off  
+
+Clefable @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Steel  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Wish  
+- Protect  
+- Thunder Wave  
+- Moonblast  
+
+Landorus-Therian (M) @ Choice Scarf  
+Ability: Intimidate  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Earthquake  
+- U-turn  
+- Stone Edge  
+- Stealth Rock  
+
+Raging Bolt @ Magnet  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 240 HP / 124 Def / 144 SpA  
+Modest Nature  
+IVs: 20 Atk  
+- Thunderclap  
+- Dragon Pulse  
+- Calm Mind  
+- Thunderbolt  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Rapid Spin  
+- Headlong Rush  
+- Ice Spinner  
+
+Darkrai @ Focus Sash  
+Ability: Bad Dreams  
+Tera Type: Ice  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Hasty Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Ice Beam  
+- Taunt  
+- Focus Blast

@@ -1,0 +1,59 @@
+Walking Wake @ Life Orb  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Flamethrower  
+- Flip Turn  
+- Knock Off  
+
+Hatterene @ Eject Button  
+Ability: Magic Bounce  
+Tera Type: Dark  
+EVs: 248 HP / 204 Def / 56 Spe  
+Bold Nature  
+- Nuzzle  
+- Psychic Noise  
+- Pain Split  
+- Mystical Fire  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+Tera Type: Ghost  
+EVs: 248 HP / 8 SpA / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Encore  
+- Scorching Sands  
+- Will-O-Wisp  
+
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Close Combat  
+- Temper Flare  
+- Rapid Spin  
+
+Venusaur @ Life Orb  
+Ability: Chlorophyll  
+Tera Type: Fire  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Weather Ball  
+- Earth Power  
+- Sludge Bomb  
+- Growth  
+
+Ceruledge @ Focus Sash  
+Ability: Flash Fire  
+Tera Type: Fairy  
+EVs: 72 HP / 216 Atk / 40 Def / 180 Spe  
+Adamant Nature  
+- Bitter Blade  
+- Shadow Sneak  
+- Poltergeist  
+- Solar Blade

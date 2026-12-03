@@ -1,0 +1,59 @@
+Okidogi @ Leftovers  
+Ability: Toxic Chain  
+Tera Type: Water  
+EVs: 240 HP / 252 Atk / 16 Spe  
+Adamant Nature  
+- Drain Punch  
+- Knock Off  
+- Bulk Up  
+- Ice Punch  
+
+Kingambit @ Black Glasses  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Sucker Punch  
+- Iron Head  
+- Low Kick  
+- Kowtow Cleave  
+
+Darkrai @ Choice Scarf  
+Ability: Bad Dreams  
+Tera Type: Dark  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+- Dark Pulse  
+- Ice Beam  
+- Trick  
+- Sludge Bomb  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Whirlwind  
+- Stealth Rock  
+- Earthquake  
+- Ruination  
+
+Great Tusk @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Rapid Spin  
+- Headlong Rush  
+- Close Combat  
+- Ice Spinner  
+
+Dragapult @ Heavy-Duty Boots  
+Ability: Infiltrator  
+Tera Type: Ghost  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+- Shadow Ball  
+- U-turn  
+- Phantom Force  
+- Dragon Darts
